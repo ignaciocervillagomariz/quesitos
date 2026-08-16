@@ -1,0 +1,4230 @@
+[
+  {
+    "id": "geo_001",
+    "question": "¿Qué estrecho separa Asia de América del Norte?",
+    "answer": "El estrecho de Bering.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_002",
+    "question": "¿Qué país está completamente rodeado por Sudáfrica?",
+    "answer": "Lesoto.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_003",
+    "question": "¿Cuál es la isla más grande del mundo, sin contar Australia como continente?",
+    "answer": "Groenlandia.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_004",
+    "question": "¿Qué río atraviesa Budapest?",
+    "answer": "El Danubio.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_005",
+    "question": "¿En qué dos países se encuentra el lago Titicaca?",
+    "answer": "Perú y Bolivia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_006",
+    "question": "¿Cuál es el desierto cálido más grande del mundo?",
+    "answer": "El Sáhara.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_007",
+    "question": "¿Qué cordillera se considera tradicionalmente parte de la frontera entre Europa y Asia?",
+    "answer": "Los montes Urales.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_008",
+    "question": "¿Cuál es la capital de Etiopía?",
+    "answer": "Adís Abeba.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_009",
+    "question": "¿Qué país tiene la costa más larga del mundo?",
+    "answer": "Canadá.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_010",
+    "question": "¿Qué río forma gran parte de la frontera entre México y Estados Unidos?",
+    "answer": "El río Bravo, llamado río Grande en Estados Unidos.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_011",
+    "question": "¿A qué país pertenece el archipiélago de Zanzíbar?",
+    "answer": "Tanzania.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_012",
+    "question": "¿Qué dos países comparten la isla de La Española?",
+    "answer": "Haití y la República Dominicana.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_013",
+    "question": "¿Qué mar separa la península arábiga del noreste de África?",
+    "answer": "El mar Rojo.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_014",
+    "question": "¿En qué país se encuentra principalmente el desierto de Atacama?",
+    "answer": "Chile.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_015",
+    "question": "¿Cuál es el punto más occidental de la Europa continental?",
+    "answer": "El cabo da Roca, en Portugal.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_016",
+    "question": "¿Cuál es el lago más profundo del mundo?",
+    "answer": "El lago Baikal.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_017",
+    "question": "¿Cuál es la capital de Mongolia?",
+    "answer": "Ulán Bator.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_018",
+    "question": "¿Qué río atraviesa Praga?",
+    "answer": "El Moldava o Vltava.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_019",
+    "question": "¿Cuál es la montaña más alta de África?",
+    "answer": "El Kilimanjaro.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_020",
+    "question": "¿Qué península comparten principalmente Noruega y Suecia?",
+    "answer": "La península escandinava.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_021",
+    "question": "¿Cuál es la capital de Eslovenia?",
+    "answer": "Liubliana.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_022",
+    "question": "¿Qué cordillera recorre el borde occidental de América del Sur?",
+    "answer": "Los Andes.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_023",
+    "question": "¿Cuál es el Estado soberano más pequeño del mundo?",
+    "answer": "La Ciudad del Vaticano.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_024",
+    "question": "¿Cuál es el país sin salida al mar más grande del mundo?",
+    "answer": "Kazajistán.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_025",
+    "question": "¿Cuál es el lago más grande del mundo por superficie?",
+    "answer": "El mar Caspio.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_026",
+    "question": "¿Cuál es el punto terrestre emergido situado a menor altitud?",
+    "answer": "La orilla del mar Muerto.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_027",
+    "question": "¿Cuál es la catarata más alta del mundo?",
+    "answer": "El Salto Ángel, en Venezuela.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_028",
+    "question": "¿A qué país pertenece la isla de Córcega?",
+    "answer": "Francia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_029",
+    "question": "¿Cuál es la capital de Chipre?",
+    "answer": "Nicosia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_030",
+    "question": "¿Qué río atraviesa Bagdad?",
+    "answer": "El Tigris.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_031",
+    "question": "¿Qué país africano se encuentra al otro lado del estrecho de Gibraltar desde España?",
+    "answer": "Marruecos.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_032",
+    "question": "¿Cuál es la capital de Tanzania?",
+    "answer": "Dodoma.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_033",
+    "question": "¿Qué río atraviesa París?",
+    "answer": "El Sena.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_034",
+    "question": "¿Qué tres países comparten el lago Victoria?",
+    "answer": "Uganda, Kenia y Tanzania.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_035",
+    "question": "¿Cómo se llama el mayor sistema de arrecifes de coral del mundo?",
+    "answer": "La Gran Barrera de Coral.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_036",
+    "question": "¿Cuál es la capital de Honduras?",
+    "answer": "Tegucigalpa.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_037",
+    "question": "¿Cuál es la meseta más alta y extensa del mundo?",
+    "answer": "La meseta del Tíbet.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_038",
+    "question": "¿Qué canal marítimo separa Gran Bretaña de Francia?",
+    "answer": "El canal de la Mancha.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_039",
+    "question": "¿Cuál es la península más grande del mundo?",
+    "answer": "La península arábiga.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_040",
+    "question": "¿Cuál es la capital de Namibia?",
+    "answer": "Windhoek.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_041",
+    "question": "¿Qué país tiene costa tanto en el mar Caspio como en el golfo Pérsico?",
+    "answer": "Irán.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_042",
+    "question": "¿Qué dos Estados soberanos están completamente rodeados por Italia?",
+    "answer": "San Marino y la Ciudad del Vaticano.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_043",
+    "question": "¿Qué país se extiende a ambos lados del estrecho del Bósforo?",
+    "answer": "Turquía.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_044",
+    "question": "¿En qué mar desemboca el Danubio?",
+    "answer": "En el mar Negro.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_045",
+    "question": "¿Cuál es la capital de Mozambique?",
+    "answer": "Maputo.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_046",
+    "question": "¿Cuál es la isla más grande del mar Mediterráneo?",
+    "answer": "Sicilia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_047",
+    "question": "¿Qué río atraviesa Viena, Bratislava, Budapest y Belgrado?",
+    "answer": "El Danubio.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_048",
+    "question": "¿Qué dos países comparten la región de la Patagonia?",
+    "answer": "Argentina y Chile.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_049",
+    "question": "¿Cuál es la capital de Burkina Faso?",
+    "answer": "Uagadugú.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_050",
+    "question": "¿Por qué tres países se extiende principalmente el desierto del Kalahari?",
+    "answer": "Botsuana, Namibia y Sudáfrica.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_051",
+    "question": "¿Cuál es el lago de agua dulce más grande del mundo por superficie?",
+    "answer": "El lago Superior.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_052",
+    "question": "¿Cuál es la capital de Surinam?",
+    "answer": "Paramaribo.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_053",
+    "question": "¿Qué cordillera forma la frontera natural entre España y Francia?",
+    "answer": "Los Pirineos.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_054",
+    "question": "¿En qué ciudad confluyen el Nilo Azul y el Nilo Blanco?",
+    "answer": "Jartum.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_055",
+    "question": "¿Qué país fue conocido antiguamente como Ceilán?",
+    "answer": "Sri Lanka.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_056",
+    "question": "¿Cuál es el único país africano donde el español es lengua oficial?",
+    "answer": "Guinea Ecuatorial.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_057",
+    "question": "¿Cuál es el país más grande situado íntegramente en el hemisferio sur?",
+    "answer": "Australia.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_058",
+    "question": "¿Cuál es la capital de Kirguistán?",
+    "answer": "Biskek.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_059",
+    "question": "¿Cómo se llama el gran delta interior situado en Botsuana?",
+    "answer": "El delta del Okavango.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_060",
+    "question": "¿Qué río atraviesa El Cairo?",
+    "answer": "El Nilo.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_061",
+    "question": "¿Qué gran isla se encuentra al este de Mozambique?",
+    "answer": "Madagascar.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_062",
+    "question": "¿Cuál es la capital de Georgia?",
+    "answer": "Tiflis.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_063",
+    "question": "¿Cuál es la capital soberana situada más al sur del mundo?",
+    "answer": "Wellington, en Nueva Zelanda.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_064",
+    "question": "¿Cuál es la capital administrativa de Sudáfrica?",
+    "answer": "Pretoria.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_065",
+    "question": "¿Qué continente no tiene población permanente?",
+    "answer": "La Antártida.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_066",
+    "question": "¿Cuál es la capital de Brunéi?",
+    "answer": "Bandar Seri Begawan.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_067",
+    "question": "¿Cuál es la montaña más alta del mundo fuera de Asia?",
+    "answer": "El Aconcagua.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_068",
+    "question": "¿En qué país se encuentra el lago Bled?",
+    "answer": "Eslovenia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_069",
+    "question": "¿Cuál es la bahía más grande del mundo?",
+    "answer": "La bahía de Bengala.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_070",
+    "question": "¿Qué mar está delimitado por corrientes oceánicas y no por costas?",
+    "answer": "El mar de los Sargazos.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_071",
+    "question": "¿Cuál es la capital de Armenia?",
+    "answer": "Ereván.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_072",
+    "question": "¿Qué estrecho separa las islas Norte y Sur de Nueva Zelanda?",
+    "answer": "El estrecho de Cook.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_073",
+    "question": "¿Cuál es el lago más grande de Europa por superficie?",
+    "answer": "El lago Ládoga.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_074",
+    "question": "¿Qué río atraviesa Roma?",
+    "answer": "El Tíber.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_075",
+    "question": "¿Cuál es la capital de Madagascar?",
+    "answer": "Antananarivo.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_076",
+    "question": "¿Cuál es el volcán activo más alto del mundo?",
+    "answer": "El Nevado Ojos del Salado, en la frontera entre Chile y Argentina.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_077",
+    "question": "¿Cuál es la capital de Papúa Nueva Guinea?",
+    "answer": "Puerto Moresby.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_078",
+    "question": "¿Cuál es el salar más grande del mundo?",
+    "answer": "El salar de Uyuni, en Bolivia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_079",
+    "question": "¿Qué cordillera se extiende por Marruecos, Argelia y Túnez?",
+    "answer": "La cordillera del Atlas.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_080",
+    "question": "¿Cuál es la capital de Laos?",
+    "answer": "Vientián.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_081",
+    "question": "¿Qué país africano tiene costa en los océanos Atlántico e Índico?",
+    "answer": "Sudáfrica.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_082",
+    "question": "¿En qué isla italiana se encuentra el volcán Etna?",
+    "answer": "Sicilia.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_083",
+    "question": "¿Cuál es la capital de Maldivas?",
+    "answer": "Malé.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_084",
+    "question": "¿Cuál es la isla más grande de Japón?",
+    "answer": "Honshu.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_085",
+    "question": "¿Qué corriente oceánica contribuye a suavizar el clima de Europa occidental?",
+    "answer": "La corriente del Golfo y su prolongación noratlántica.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_086",
+    "question": "¿Cuál es la capital de Tayikistán?",
+    "answer": "Dusambé.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_087",
+    "question": "¿Qué río atraviesa Salamanca?",
+    "answer": "El Tormes.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_088",
+    "question": "¿En qué isla española se encuentra el Teide?",
+    "answer": "Tenerife.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_089",
+    "question": "¿Cuál es el río más largo que discurre íntegramente por España?",
+    "answer": "El Ebro.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_090",
+    "question": "¿Cuál es la capital de Galicia?",
+    "answer": "Santiago de Compostela.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_091",
+    "question": "¿Qué comunidad autónoma española tiene costa tanto en el océano Atlántico como en el mar Mediterráneo?",
+    "answer": "Andalucía.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_092",
+    "question": "¿Qué río atraviesa Córdoba y Sevilla?",
+    "answer": "El Guadalquivir.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_093",
+    "question": "¿Cuál es la montaña más alta de la península ibérica?",
+    "answer": "El Mulhacén.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_094",
+    "question": "¿Qué tres países comparten la isla de Borneo?",
+    "answer": "Indonesia, Malasia y Brunéi.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_095",
+    "question": "¿Qué dos países comparten la isla de Nueva Guinea?",
+    "answer": "Indonesia y Papúa Nueva Guinea.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_096",
+    "question": "¿Cuál es la capital de Bután?",
+    "answer": "Timbu.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_097",
+    "question": "¿Cuál es la capital de Botsuana?",
+    "answer": "Gaborone.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_098",
+    "question": "¿Qué río atraviesa Lisboa antes de desembocar en el Atlántico?",
+    "answer": "El Tajo.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_099",
+    "question": "¿Cuál es la capital de Belice?",
+    "answer": "Belmopán.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_100",
+    "question": "¿Qué país sudamericano tiene por capital Asunción?",
+    "answer": "Paraguay.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_101",
+    "question": "¿Cuántos habitantes tiene Corea del Sur?",
+    "answer": "51,6 millones",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+      "id": "his_001",
+      "question": "¿En qué año cayó el Imperio romano de Occidente?",
+      "answer": "En el año 476.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_002",
+      "question": "¿Qué ciudad fue sepultada por la erupción del Vesubio en el año 79?",
+      "answer": "Pompeya.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_003",
+      "question": "¿Quién fue el primer emperador romano?",
+      "answer": "Augusto.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_004",
+      "question": "¿Qué dos potencias se enfrentaron en las guerras médicas?",
+      "answer": "Las ciudades griegas y el Imperio persa.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_005",
+      "question": "¿Qué general cartaginés cruzó los Alpes con elefantes durante la segunda guerra púnica?",
+      "answer": "Aníbal Barca.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_006",
+      "question": "¿Qué ciudades-estado protagonizaron la guerra del Peloponeso?",
+      "answer": "Atenas y Esparta.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_007",
+      "question": "¿Qué rey macedonio creó un imperio que llegó hasta la India?",
+      "answer": "Alejandro Magno.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_008",
+      "question": "¿En qué ciudad murió Alejandro Magno?",
+      "answer": "En Babilonia.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_009",
+      "question": "¿Qué faraón impulsó el culto al dios Atón?",
+      "answer": "Akenatón.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_010",
+      "question": "¿Qué piedra permitió avanzar en el desciframiento de los jeroglíficos egipcios?",
+      "answer": "La piedra de Rosetta.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_011",
+      "question": "¿A qué rey babilonio se atribuye uno de los códigos legales más antiguos conservados?",
+      "answer": "A Hammurabi.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_012",
+      "question": "¿Qué rey persa dirigió la invasión de Grecia en la batalla de las Termópilas?",
+      "answer": "Jerjes I.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_013",
+      "question": "¿En qué batalla naval derrotaron los griegos a la flota persa en el año 480 a. C.?",
+      "answer": "En la batalla de Salamina.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_014",
+      "question": "¿Qué emperador romano está especialmente asociado al Edicto de Milán de 313?",
+      "answer": "Constantino I.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_015",
+      "question": "¿Cómo se llamó la capital del Imperio bizantino?",
+      "answer": "Constantinopla.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_016",
+      "question": "¿Qué emperador bizantino ordenó compilar el Corpus Iuris Civilis?",
+      "answer": "Justiniano I.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_017",
+      "question": "¿En qué año se produjo tradicionalmente el Cisma de Oriente entre las Iglesias de Roma y Constantinopla?",
+      "answer": "En 1054.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_018",
+      "question": "¿Qué rey inglés firmó la Carta Magna en 1215?",
+      "answer": "Juan Sin Tierra.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_019",
+      "question": "¿En qué batalla de 1066 venció Guillermo el Conquistador al rey Haroldo II?",
+      "answer": "En la batalla de Hastings.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_020",
+      "question": "¿Qué enfermedad causó la gran pandemia europea conocida como la Peste Negra?",
+      "answer": "La peste, causada por la bacteria Yersinia pestis.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_021",
+      "question": "¿Qué dos reinos se enfrentaron principalmente en la guerra de los Cien Años?",
+      "answer": "Inglaterra y Francia.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_022",
+      "question": "¿Qué heroína francesa fue ejecutada en Ruan en 1431?",
+      "answer": "Juana de Arco.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_023",
+      "question": "¿Qué sultán otomano conquistó Constantinopla en 1453?",
+      "answer": "Mehmed II.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_024",
+      "question": "¿Quién perfeccionó la imprenta de tipos móviles en Europa durante el siglo XV?",
+      "answer": "Johannes Gutenberg.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_025",
+      "question": "¿Qué ciudad italiana fue uno de los principales centros del Renacimiento?",
+      "answer": "Florencia.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_026",
+      "question": "¿Qué acuerdo de 1494 dividió las zonas de expansión ultramarina entre Castilla y Portugal?",
+      "answer": "El Tratado de Tordesillas.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_027",
+      "question": "¿Qué reino musulmán de la península ibérica fue conquistado por los Reyes Católicos en 1492?",
+      "answer": "El reino nazarí de Granada.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_028",
+      "question": "¿Quién inició la Reforma protestante al publicar sus 95 tesis en 1517?",
+      "answer": "Martín Lutero.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_029",
+      "question": "¿En qué ciudad publicó Martín Lutero sus 95 tesis según la tradición?",
+      "answer": "En Wittenberg.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_030",
+      "question": "¿Qué concilio católico, celebrado entre 1545 y 1563, fue clave en la Contrarreforma?",
+      "answer": "El Concilio de Trento.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_031",
+      "question": "¿Qué monarca español reinaba durante la batalla de Lepanto de 1571?",
+      "answer": "Felipe II.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_032",
+      "question": "¿Quién comandó la flota de la Liga Santa en la batalla de Lepanto?",
+      "answer": "Juan de Austria.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_033",
+      "question": "¿Qué conflicto europeo concluyó con la Paz de Westfalia en 1648?",
+      "answer": "La guerra de los Treinta Años.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_034",
+      "question": "¿Qué rey inglés fue ejecutado tras la guerra civil inglesa?",
+      "answer": "Carlos I.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_035",
+      "question": "¿Cómo se conoce la revolución inglesa de 1688 que depuso a Jacobo II?",
+      "answer": "La Revolución Gloriosa.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_036",
+      "question": "¿Qué dinastía comenzó a reinar en España tras la guerra de Sucesión española?",
+      "answer": "La dinastía borbónica.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_037",
+      "question": "¿Qué tratado de 1713 puso fin a gran parte de la guerra de Sucesión española?",
+      "answer": "El Tratado de Utrecht.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_038",
+      "question": "¿Qué guerra del siglo XVIII enfrentó a potencias europeas entre 1756 y 1763 y tuvo alcance mundial?",
+      "answer": "La guerra de los Siete Años.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_039",
+      "question": "¿En qué año comenzó la Revolución francesa con la toma de la Bastilla?",
+      "answer": "En 1789.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_040",
+      "question": "¿Qué monarca francés fue ejecutado durante la Revolución francesa?",
+      "answer": "Luis XVI.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_041",
+      "question": "¿Qué documento proclamó la independencia de las trece colonias británicas en 1776?",
+      "answer": "La Declaración de Independencia de los Estados Unidos.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_042",
+      "question": "¿Quién fue el primer presidente de Estados Unidos?",
+      "answer": "George Washington.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_043",
+      "question": "¿A qué país compró Estados Unidos el territorio de Luisiana en 1803?",
+      "answer": "A Francia.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_044",
+      "question": "¿En qué batalla fue derrotado definitivamente Napoleón Bonaparte en 1815?",
+      "answer": "En la batalla de Waterloo.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_045",
+      "question": "¿Qué congreso redibujó el mapa europeo tras las guerras napoleónicas?",
+      "answer": "El Congreso de Viena.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_046",
+      "question": "¿Qué levantamiento iniciado en 1810 por Miguel Hidalgo impulsó la independencia de México?",
+      "answer": "El Grito de Dolores.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_047",
+      "question": "¿Qué líder sudamericano fue conocido como el Libertador?",
+      "answer": "Simón Bolívar.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_048",
+      "question": "¿Quién proclamó la independencia de Brasil y se convirtió en su primer emperador?",
+      "answer": "Pedro I de Brasil.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_049",
+      "question": "¿Qué líder proclamó la independencia de Haití en 1804?",
+      "answer": "Jean-Jacques Dessalines.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_050",
+      "question": "¿Qué constitución española de 1812 fue conocida popularmente como La Pepa?",
+      "answer": "La Constitución de Cádiz.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_051",
+      "question": "¿Qué revolución de 1868 provocó el exilio de Isabel II de España?",
+      "answer": "La Revolución Gloriosa o La Gloriosa.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_052",
+      "question": "¿Qué breve régimen político se proclamó en España en 1873?",
+      "answer": "La Primera República.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_053",
+      "question": "¿Qué restauración política japonesa comenzó en 1868?",
+      "answer": "La Restauración Meiji.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_054",
+      "question": "¿Qué guerras enfrentaron principalmente al Imperio británico y la China Qing por el comercio del opio?",
+      "answer": "Las guerras del Opio.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_055",
+      "question": "¿Qué rebelión sacudió China entre 1850 y 1864 bajo el liderazgo de Hong Xiuquan?",
+      "answer": "La rebelión Taiping.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_056",
+      "question": "¿En qué año se inauguró el canal de Suez?",
+      "answer": "En 1869.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_057",
+      "question": "¿Qué conferencia de 1884-1885 reguló el reparto colonial europeo de África?",
+      "answer": "La Conferencia de Berlín.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_058",
+      "question": "¿Qué conflicto enfrentó al Imperio británico con las repúblicas bóeres entre 1899 y 1902?",
+      "answer": "La segunda guerra bóer.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_059",
+      "question": "¿Qué acontecimiento desencadenó de forma inmediata la Primera Guerra Mundial?",
+      "answer": "El asesinato del archiduque Francisco Fernando en Sarajevo.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_060",
+      "question": "¿Qué batalla de 1916 se convirtió en símbolo de la guerra de desgaste en el frente occidental?",
+      "answer": "La batalla de Verdún.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_061",
+      "question": "¿Qué tratado de 1919 impuso las condiciones de paz a Alemania tras la Primera Guerra Mundial?",
+      "answer": "El Tratado de Versalles.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_062",
+      "question": "¿Quién lideró a los bolcheviques durante la Revolución de Octubre de 1917?",
+      "answer": "Vladímir Lenin.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_063",
+      "question": "¿En qué año se constituyó oficialmente la Unión Soviética?",
+      "answer": "En 1922.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_064",
+      "question": "¿Qué crisis económica mundial comenzó con el crac bursátil de 1929?",
+      "answer": "La Gran Depresión.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_065",
+      "question": "¿Qué marcha organizada por Gandhi en 1930 desafió el monopolio británico sobre la sal?",
+      "answer": "La Marcha de la Sal.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_066",
+      "question": "¿En qué años se desarrolló la Guerra Civil española?",
+      "answer": "Entre 1936 y 1939.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_067",
+      "question": "¿Qué localidad vasca fue bombardeada en 1937 por la Legión Cóndor y la Aviación Legionaria italiana?",
+      "answer": "Guernica.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_068",
+      "question": "¿Qué acuerdo de 1938 permitió a Alemania anexionarse los Sudetes?",
+      "answer": "El Acuerdo de Múnich.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_069",
+      "question": "¿Qué invasión inició la Segunda Guerra Mundial en Europa?",
+      "answer": "La invasión alemana de Polonia en 1939.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_070",
+      "question": "¿Cómo se llamó la invasión alemana de la Unión Soviética iniciada en 1941?",
+      "answer": "Operación Barbarroja.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_071",
+      "question": "¿Qué ataque provocó la entrada de Estados Unidos en la Segunda Guerra Mundial?",
+      "answer": "El ataque japonés a Pearl Harbor.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_072",
+      "question": "¿Qué batalla se considera un punto de inflexión decisivo en el frente oriental europeo durante la Segunda Guerra Mundial?",
+      "answer": "La batalla de Stalingrado.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_073",
+      "question": "¿En qué región francesa tuvo lugar el desembarco aliado del Día D?",
+      "answer": "En Normandía.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_074",
+      "question": "¿Qué dos ciudades japonesas sufrieron bombardeos atómicos en agosto de 1945?",
+      "answer": "Hiroshima y Nagasaki.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_075",
+      "question": "¿Cómo se llamaron los procesos judiciales contra los principales dirigentes nazis tras la Segunda Guerra Mundial?",
+      "answer": "Los juicios de Núremberg.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_076",
+      "question": "¿En qué ciudad se firmó la Carta de las Naciones Unidas en 1945?",
+      "answer": "En San Francisco.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_077",
+      "question": "¿Qué doctrina estadounidense de 1947 prometía apoyo a países amenazados por la expansión comunista?",
+      "answer": "La Doctrina Truman.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_078",
+      "question": "¿Cómo respondió Occidente al bloqueo soviético de Berlín de 1948-1949?",
+      "answer": "Mediante el puente aéreo de Berlín.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_079",
+      "question": "¿En qué año se fundó la OTAN?",
+      "answer": "En 1949.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_080",
+      "question": "¿Qué guerra enfrentó a Corea del Norte y Corea del Sur entre 1950 y 1953?",
+      "answer": "La guerra de Corea.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_081",
+      "question": "¿Qué movimiento revolucionario derrocó a Fulgencio Batista en 1959?",
+      "answer": "La Revolución cubana.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_082",
+      "question": "¿En qué año comenzó la construcción del Muro de Berlín?",
+      "answer": "En 1961.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_083",
+      "question": "¿Qué crisis de 1962 llevó a Estados Unidos y la Unión Soviética al borde de una guerra nuclear?",
+      "answer": "La crisis de los misiles de Cuba.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_084",
+      "question": "¿Qué ofensiva lanzada en 1968 marcó un giro político y militar en la guerra de Vietnam?",
+      "answer": "La ofensiva del Tet.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_085",
+      "question": "¿Cómo se llamó el intento de liberalización política en Checoslovaquia reprimido en 1968?",
+      "answer": "La Primavera de Praga.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_086",
+      "question": "¿Qué presidente chileno fue derrocado por el golpe militar de 1973?",
+      "answer": "Salvador Allende.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_087",
+      "question": "¿Qué revolución portuguesa de 1974 puso fin al Estado Novo?",
+      "answer": "La Revolución de los Claveles.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_088",
+      "question": "¿En qué año fue aprobada por referéndum la actual Constitución española?",
+      "answer": "En 1978.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_089",
+      "question": "¿Qué intento de golpe de Estado tuvo lugar en España el 23 de febrero de 1981?",
+      "answer": "El golpe del 23-F.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_090",
+      "question": "¿En qué año cayó el Muro de Berlín?",
+      "answer": "En 1989.",
+      "category": "historia",
+      "difficulty": "facil"
+    },
+    {
+      "id": "his_091",
+      "question": "¿En qué año se disolvió oficialmente la Unión Soviética?",
+      "answer": "En 1991.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_092",
+      "question": "¿Qué tratado firmado en 1992 creó la Unión Europea?",
+      "answer": "El Tratado de Maastricht.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_093",
+      "question": "¿Quién se convirtió en 1994 en el primer presidente negro de Sudáfrica?",
+      "answer": "Nelson Mandela.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+      "id": "his_094",
+      "question": "¿Qué acuerdos de 1995 pusieron fin a la guerra de Bosnia?",
+      "answer": "Los Acuerdos de Dayton.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_095",
+      "question": "¿Qué emperador romano gobernaba cuando el Vesubio entró en erupción en el año 79?",
+      "answer": "Tito.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_096",
+      "question": "¿Qué papa se enfrentó al emperador Enrique IV durante la querella de las investiduras?",
+      "answer": "Gregorio VII.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_097",
+      "question": "¿Qué dinastía china gobernaba cuando Marco Polo afirmó haber llegado a la corte de Kublai Kan?",
+      "answer": "La dinastía Yuan.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_098",
+      "question": "¿Qué tratado de 1648 reconoció formalmente la independencia de las Provincias Unidas respecto de España?",
+      "answer": "La Paz de Münster, integrada en la Paz de Westfalia.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_099",
+      "question": "¿Qué rey visigodo fue derrotado en la batalla de Guadalete en 711?",
+      "answer": "Rodrigo.",
+      "category": "historia",
+      "difficulty": "dificil"
+    },
+    {
+      "id": "his_100",
+      "question": "¿Qué batalla de 1212 supuso una importante victoria cristiana sobre los almohades en la península ibérica?",
+      "answer": "La batalla de Las Navas de Tolosa.",
+      "category": "historia",
+      "difficulty": "media"
+    },
+    {
+        "id": "cie_001",
+        "question": "¿Qué partícula subatómica tiene carga eléctrica negativa?",
+        "answer": "El electrón.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_002",
+        "question": "¿Cuál es el planeta más grande del sistema solar?",
+        "answer": "Júpiter.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_003",
+        "question": "¿Qué gas absorben principalmente las plantas durante la fotosíntesis?",
+        "answer": "Dióxido de carbono.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_004",
+        "question": "¿Cuál es la unidad básica de los seres vivos?",
+        "answer": "La célula.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_005",
+        "question": "¿Qué órgano bombea la sangre por el cuerpo humano?",
+        "answer": "El corazón.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_006",
+        "question": "¿Cuál es el símbolo químico del sodio?",
+        "answer": "Na.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_007",
+        "question": "¿Cómo se llama el proceso por el que un líquido pasa a estado gaseoso?",
+        "answer": "Vaporización.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_008",
+        "question": "¿Qué planeta es conocido como el planeta rojo?",
+        "answer": "Marte.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_009",
+        "question": "¿Qué vitamina produce principalmente la piel al exponerse a la luz solar?",
+        "answer": "Vitamina D.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_010",
+        "question": "¿Qué fuerza mantiene a los planetas en órbita alrededor del Sol?",
+        "answer": "La gravedad.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_011",
+        "question": "¿Cuál es el órgano más grande del cuerpo humano?",
+        "answer": "La piel.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_012",
+        "question": "¿Qué metal es líquido a temperatura ambiente?",
+        "answer": "El mercurio.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_013",
+        "question": "¿Cuál es el gas más abundante de la atmósfera terrestre?",
+        "answer": "El nitrógeno.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_014",
+        "question": "¿Cómo se llama la estrella más cercana a la Tierra?",
+        "answer": "El Sol.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_015",
+        "question": "¿Qué molécula contiene la información genética de la mayoría de los seres vivos?",
+        "answer": "El ADN.",
+        "category": "ciencia",
+        "difficulty": "facil"
+      },
+      {
+        "id": "cie_016",
+        "question": "¿Qué orgánulo celular es conocido como la central energética de la célula?",
+        "answer": "La mitocondria.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_017",
+        "question": "¿Cuál es el número atómico del carbono?",
+        "answer": "6.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_018",
+        "question": "¿Qué científico formuló las tres leyes del movimiento clásico?",
+        "answer": "Isaac Newton.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_019",
+        "question": "¿Cómo se llama la escala utilizada para medir la dureza de los minerales?",
+        "answer": "La escala de Mohs.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_020",
+        "question": "¿Qué tipo de enlace químico se forma cuando dos átomos comparten electrones?",
+        "answer": "Un enlace covalente.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_021",
+        "question": "¿Cuál es el pH aproximado de una disolución neutra a 25 °C?",
+        "answer": "7.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_022",
+        "question": "¿Qué parte del cerebro coordina principalmente el equilibrio y los movimientos precisos?",
+        "answer": "El cerebelo.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_023",
+        "question": "¿Cómo se llama la división celular que produce dos células hijas genéticamente iguales?",
+        "answer": "Mitosis.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_024",
+        "question": "¿Qué elemento químico tiene el símbolo K?",
+        "answer": "El potasio.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_025",
+        "question": "¿En qué capa de la atmósfera se encuentra la mayor parte de la capa de ozono?",
+        "answer": "En la estratosfera.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_026",
+        "question": "¿Qué vasos sanguíneos transportan la sangre desde el corazón hacia los tejidos?",
+        "answer": "Las arterias.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_027",
+        "question": "¿Qué ley relaciona la presión y el volumen de un gas a temperatura constante?",
+        "answer": "La ley de Boyle-Mariotte.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_028",
+        "question": "¿Cómo se llama el pigmento responsable del color verde de las plantas?",
+        "answer": "La clorofila.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_029",
+        "question": "¿Cuál es el satélite natural más grande del sistema solar?",
+        "answer": "Ganímedes.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_030",
+        "question": "¿Qué unidad del Sistema Internacional se utiliza para medir la frecuencia?",
+        "answer": "El hercio o hertz (Hz).",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_031",
+        "question": "¿Qué científico propuso la teoría de la evolución por selección natural?",
+        "answer": "Charles Darwin.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_032",
+        "question": "¿Qué nombre recibe el cambio directo de sólido a gas?",
+        "answer": "Sublimación.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_033",
+        "question": "¿Cuál es el mineral natural más duro?",
+        "answer": "El diamante.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_034",
+        "question": "¿Qué células sanguíneas participan principalmente en la defensa inmunitaria?",
+        "answer": "Los leucocitos o glóbulos blancos.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_035",
+        "question": "¿Cómo se llama la región situada en el centro de un átomo?",
+        "answer": "El núcleo atómico.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_036",
+        "question": "¿Qué planeta tiene el día más largo del sistema solar medido por su rotación sobre el eje?",
+        "answer": "Venus.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_037",
+        "question": "¿Qué tipo de roca se forma por el enfriamiento y solidificación del magma o la lava?",
+        "answer": "La roca ígnea o magmática.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_038",
+        "question": "¿Qué hormona pancreática ayuda a disminuir la concentración de glucosa en sangre?",
+        "answer": "La insulina.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_039",
+        "question": "¿Cuál es la velocidad aproximada de la luz en el vacío?",
+        "answer": "Unos 300.000 kilómetros por segundo.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_040",
+        "question": "¿Qué elemento es el más abundante del universo?",
+        "answer": "El hidrógeno.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_041",
+        "question": "¿Cómo se llama el proceso mediante el cual las plantas pierden agua en forma de vapor a través de sus hojas?",
+        "answer": "Transpiración.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_042",
+        "question": "¿Qué científico desarrolló la primera vacuna contra la viruela?",
+        "answer": "Edward Jenner.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_043",
+        "question": "¿Qué estructura del ojo regula la cantidad de luz que entra?",
+        "answer": "El iris, al modificar el tamaño de la pupila.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_044",
+        "question": "¿Cómo se denomina la resistencia de un cuerpo a cambiar su estado de movimiento?",
+        "answer": "Inercia.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_045",
+        "question": "¿Qué planeta posee la Gran Mancha Roja?",
+        "answer": "Júpiter.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_046",
+        "question": "¿Qué grupo sanguíneo se considera donante universal de glóbulos rojos?",
+        "answer": "O negativo.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_047",
+        "question": "¿Qué científico descubrió la penicilina en 1928?",
+        "answer": "Alexander Fleming.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_048",
+        "question": "¿Qué nombre recibe la cantidad de materia de un cuerpo?",
+        "answer": "Masa.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_049",
+        "question": "¿Qué órgano del cuerpo humano produce la bilis?",
+        "answer": "El hígado.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_050",
+        "question": "¿Cuál es la fórmula química del amoníaco?",
+        "answer": "NH₃.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_051",
+        "question": "¿Qué capa sólida de la Tierra está fragmentada en placas tectónicas?",
+        "answer": "La litosfera.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_052",
+        "question": "¿Qué tipo de radiación electromagnética tiene una longitud de onda menor que la luz visible y mayor que los rayos X?",
+        "answer": "La radiación ultravioleta.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_053",
+        "question": "¿Cómo se llaman las estructuras celulares donde se sintetizan las proteínas?",
+        "answer": "Los ribosomas.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_054",
+        "question": "¿Qué científico enunció el principio de flotación que lleva su nombre?",
+        "answer": "Arquímedes.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_055",
+        "question": "¿Qué gas noble tiene el símbolo Ne?",
+        "answer": "El neón.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_056",
+        "question": "¿Qué fenómeno óptico explica la separación de la luz blanca en colores al atravesar un prisma?",
+        "answer": "La dispersión de la luz.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_057",
+        "question": "¿Cómo se llama la ciencia que estudia los hongos?",
+        "answer": "Micología.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_058",
+        "question": "¿Qué parte de la neurona recibe normalmente señales de otras células?",
+        "answer": "Las dendritas.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_059",
+        "question": "¿Cuál es el planeta más cercano al Sol?",
+        "answer": "Mercurio.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_060",
+        "question": "¿Qué elemento químico es esencial en la hemoglobina para transportar oxígeno?",
+        "answer": "El hierro.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_061",
+        "question": "¿Cómo se llama el proceso por el que una célula engloba partículas sólidas?",
+        "answer": "Fagocitosis.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_062",
+        "question": "¿Qué nombre recibe la capa gaseosa exterior del Sol visible durante un eclipse total?",
+        "answer": "La corona solar.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_063",
+        "question": "¿Qué hueso es el más largo del cuerpo humano?",
+        "answer": "El fémur.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_064",
+        "question": "¿Cuál es la unidad del Sistema Internacional para medir la resistencia eléctrica?",
+        "answer": "El ohmio (Ω).",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_065",
+        "question": "¿Qué molécula actúa como principal moneda energética inmediata de las células?",
+        "answer": "El ATP, adenosín trifosfato.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_066",
+        "question": "¿Qué tipo de animal es un axolote?",
+        "answer": "Un anfibio.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_067",
+        "question": "¿Qué científico propuso el modelo heliocéntrico renacentista del sistema solar?",
+        "answer": "Nicolás Copérnico.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_068",
+        "question": "¿Cómo se denomina el límite a partir del cual nada puede escapar de un agujero negro?",
+        "answer": "Horizonte de sucesos.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_069",
+        "question": "¿Qué ácido se encuentra principalmente en el jugo gástrico?",
+        "answer": "Ácido clorhídrico.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_070",
+        "question": "¿Qué estructura del oído interno es esencial para la audición?",
+        "answer": "La cóclea o caracol.",
+        "category": "ciencia",
+        "difficulty": "media"
+      },
+      {
+        "id": "cie_071",
+        "question": "¿Qué principio establece que no se pueden conocer simultáneamente con precisión arbitraria la posición y el momento de una partícula?",
+        "answer": "El principio de incertidumbre de Heisenberg.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_072",
+        "question": "¿Qué orgánulo celular modifica, clasifica y empaqueta proteínas para su transporte?",
+        "answer": "El aparato de Golgi.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_073",
+        "question": "¿Qué número cuántico determina principalmente la forma de un orbital atómico?",
+        "answer": "El número cuántico azimutal o secundario, l.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_074",
+        "question": "¿Qué proceso estelar convierte hidrógeno en helio en el núcleo del Sol?",
+        "answer": "La fusión nuclear.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_075",
+        "question": "¿Qué enzima separa las dos cadenas de ADN durante la replicación?",
+        "answer": "La helicasa.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_076",
+        "question": "¿Qué ley de la termodinámica introduce el concepto de entropía y establece su aumento en procesos espontáneos de sistemas aislados?",
+        "answer": "La segunda ley de la termodinámica.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_077",
+        "question": "¿Qué partícula media la interacción electromagnética en el modelo estándar?",
+        "answer": "El fotón.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_078",
+        "question": "¿Qué escala mineralógica clasifica la resistencia de los minerales al rayado del 1 al 10?",
+        "answer": "La escala de Mohs.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_079",
+        "question": "¿Qué capa terrestre líquida genera principalmente el campo magnético de la Tierra mediante movimientos convectivos?",
+        "answer": "El núcleo externo.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_080",
+        "question": "¿Cómo se llama la síntesis de ARN a partir de una plantilla de ADN?",
+        "answer": "Transcripción.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_081",
+        "question": "¿Qué tipo de simetría presenta aproximadamente una molécula de metano, CH₄?",
+        "answer": "Simetría tetraédrica.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_082",
+        "question": "¿Qué fenómeno explica el cambio aparente de frecuencia de una onda debido al movimiento relativo entre la fuente y el observador?",
+        "answer": "El efecto Doppler.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_083",
+        "question": "¿Cuál es el nombre del límite de masa por encima del cual una enana blanca no puede mantenerse estable?",
+        "answer": "El límite de Chandrasekhar.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_084",
+        "question": "¿Qué células del páncreas producen insulina?",
+        "answer": "Las células beta de los islotes de Langerhans.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_085",
+        "question": "¿Qué científico formuló las ecuaciones que unifican electricidad y magnetismo?",
+        "answer": "James Clerk Maxwell.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_086",
+        "question": "¿Qué compuesto constituye la mayor parte de la concha de muchos moluscos?",
+        "answer": "Carbonato de calcio.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_087",
+        "question": "¿Qué tipo de ARN transporta aminoácidos hasta el ribosoma durante la traducción?",
+        "answer": "El ARN de transferencia o ARNt.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_088",
+        "question": "¿Qué discontinuidad separa la corteza terrestre del manto?",
+        "answer": "La discontinuidad de Mohorovičić o Moho.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_089",
+        "question": "¿Qué ciclo metabólico genera la mayor parte de los transportadores de electrones durante la respiración aeróbica?",
+        "answer": "El ciclo de Krebs o ciclo del ácido cítrico.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_090",
+        "question": "¿Qué unidad del Sistema Internacional mide la actividad radiactiva?",
+        "answer": "El becquerel (Bq).",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_091",
+        "question": "¿Qué tipo de enlace mantiene unidas las bases complementarias de las dos cadenas del ADN?",
+        "answer": "Puentes de hidrógeno.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_092",
+        "question": "¿Cómo se llama el proceso por el que los núcleos inestables emiten partículas o radiación espontáneamente?",
+        "answer": "Desintegración radiactiva.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_093",
+        "question": "¿Qué estructura cerebral conecta los dos hemisferios cerebrales?",
+        "answer": "El cuerpo calloso.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_094",
+        "question": "¿Qué mineral es la principal mena de aluminio?",
+        "answer": "La bauxita.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_095",
+        "question": "¿Qué nombre recibe la muerte celular programada?",
+        "answer": "Apoptosis.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_096",
+        "question": "¿Qué físico explicó el efecto fotoeléctrico mediante cuantos de luz?",
+        "answer": "Albert Einstein.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_097",
+        "question": "¿Qué ley establece que el flujo eléctrico neto a través de una superficie cerrada depende de la carga encerrada?",
+        "answer": "La ley de Gauss.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_098",
+        "question": "¿Qué proceso geológico transforma sedimentos sueltos en roca sedimentaria mediante compactación y cementación?",
+        "answer": "Litificación.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_099",
+        "question": "¿Qué complejo proteico celular degrada proteínas marcadas con ubiquitina?",
+        "answer": "El proteasoma.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+        "id": "cie_100",
+        "question": "¿Qué constante relaciona la energía de un fotón con su frecuencia en la ecuación E = h·f?",
+        "answer": "La constante de Planck.",
+        "category": "ciencia",
+        "difficulty": "dificil"
+      },
+      {
+          "id": "art_001",
+          "question": "¿Quién pintó la Mona Lisa?",
+          "answer": "Leonardo da Vinci.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_002",
+          "question": "¿Quién escribió Hamlet?",
+          "answer": "William Shakespeare.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_003",
+          "question": "¿Qué pintor español creó el Guernica?",
+          "answer": "Pablo Picasso.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_004",
+          "question": "¿A qué autor se atribuye tradicionalmente La Odisea?",
+          "answer": "A Homero.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_005",
+          "question": "¿Quién escribió Romeo y Julieta?",
+          "answer": "William Shakespeare.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_006",
+          "question": "¿Qué arquitecto diseñó la Sagrada Familia de Barcelona?",
+          "answer": "Antoni Gaudí.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_007",
+          "question": "¿Qué escultor renacentista creó el David conservado en Florencia?",
+          "answer": "Miguel Ángel.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_008",
+          "question": "¿Quién escribió El principito?",
+          "answer": "Antoine de Saint-Exupéry.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_009",
+          "question": "¿Quién pintó Las meninas?",
+          "answer": "Diego Velázquez.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_010",
+          "question": "¿Quién escribió la Divina comedia?",
+          "answer": "Dante Alighieri.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_011",
+          "question": "¿Quién escribió la saga de Harry Potter?",
+          "answer": "J. K. Rowling.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_012",
+          "question": "¿Qué pintor español creó La persistencia de la memoria, famosa por sus relojes blandos?",
+          "answer": "Salvador Dalí.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_013",
+          "question": "¿Quién escribió Cien años de soledad?",
+          "answer": "Gabriel García Márquez.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_014",
+          "question": "¿Quién pintó El nacimiento de Venus?",
+          "answer": "Sandro Botticelli.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_015",
+          "question": "¿A qué autor se atribuye La Celestina?",
+          "answer": "A Fernando de Rojas.",
+          "category": "arte_literatura",
+          "difficulty": "facil"
+        },
+        {
+          "id": "art_016",
+          "question": "¿Quién escribió La Regenta?",
+          "answer": "Leopoldo Alas «Clarín».",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_017",
+          "question": "¿A qué movimiento artístico perteneció Claude Monet?",
+          "answer": "Al impresionismo.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_018",
+          "question": "¿Qué arquitecto diseñó el Museo Guggenheim de Bilbao?",
+          "answer": "Frank Gehry.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_019",
+          "question": "¿Quién pintó El jardín de las delicias?",
+          "answer": "El Bosco.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_020",
+          "question": "¿Quién escribió El proceso?",
+          "answer": "Franz Kafka.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_021",
+          "question": "¿Quién escribió Pedro Páramo?",
+          "answer": "Juan Rulfo.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_022",
+          "question": "¿Qué escultor creó El pensador?",
+          "answer": "Auguste Rodin.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_023",
+          "question": "¿Qué poeta español escribió Romancero gitano?",
+          "answer": "Federico García Lorca.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_024",
+          "question": "¿Quién escribió El nombre de la rosa?",
+          "answer": "Umberto Eco.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_025",
+          "question": "¿Quién pintó El 3 de mayo en Madrid?",
+          "answer": "Francisco de Goya.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_026",
+          "question": "¿Quién escribió Madame Bovary?",
+          "answer": "Gustave Flaubert.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_027",
+          "question": "¿Qué emperador mogol mandó construir el Taj Mahal?",
+          "answer": "Shah Jahan.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_028",
+          "question": "¿A qué estilo arquitectónico pertenece principalmente la catedral de Notre Dame de París?",
+          "answer": "Al estilo gótico.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_029",
+          "question": "¿Quién escribió El extranjero?",
+          "answer": "Albert Camus.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_030",
+          "question": "¿Quién pintó La joven de la perla?",
+          "answer": "Johannes Vermeer.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_031",
+          "question": "¿Quién escribió La casa de Bernarda Alba?",
+          "answer": "Federico García Lorca.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_032",
+          "question": "¿Quién escribió Crimen y castigo?",
+          "answer": "Fiódor Dostoievski.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_033",
+          "question": "¿Qué pintor realizó la serie de Los girasoles?",
+          "answer": "Vincent van Gogh.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_034",
+          "question": "¿Quién escribió Orgullo y prejuicio?",
+          "answer": "Jane Austen.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_035",
+          "question": "¿Qué artista mexicano pintó numerosos autorretratos y la obra Las dos Fridas?",
+          "answer": "Frida Kahlo.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_036",
+          "question": "¿Quién escribió La metamorfosis?",
+          "answer": "Franz Kafka.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_037",
+          "question": "¿Qué pintor creó La ronda de noche?",
+          "answer": "Rembrandt.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_038",
+          "question": "¿Quién escribió Los miserables?",
+          "answer": "Victor Hugo.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_039",
+          "question": "¿Qué artista esculpió el Moisés de la tumba del papa Julio II?",
+          "answer": "Miguel Ángel.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_040",
+          "question": "¿Quién escribió El retrato de Dorian Gray?",
+          "answer": "Oscar Wilde.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_041",
+          "question": "¿Qué pintor noruego creó El grito?",
+          "answer": "Edvard Munch.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_042",
+          "question": "¿Quién escribió La colmena?",
+          "answer": "Camilo José Cela.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_043",
+          "question": "¿Qué arquitecto diseñó la Casa de la Cascada o Fallingwater?",
+          "answer": "Frank Lloyd Wright.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_044",
+          "question": "¿Quién escribió Rayuela?",
+          "answer": "Julio Cortázar.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_045",
+          "question": "¿Qué pintor francés creó Impresión, sol naciente?",
+          "answer": "Claude Monet.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_046",
+          "question": "¿Quién escribió El señor de las moscas?",
+          "answer": "William Golding.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_047",
+          "question": "¿Qué escultor realizó la estatua de David situada frente al Palazzo Vecchio antes de ser trasladada a la Galería de la Academia?",
+          "answer": "Miguel Ángel.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_048",
+          "question": "¿Quién escribió El amor en los tiempos del cólera?",
+          "answer": "Gabriel García Márquez.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_049",
+          "question": "¿Qué pintor barroco italiano es conocido por su uso dramático del claroscuro?",
+          "answer": "Caravaggio.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_050",
+          "question": "¿Quién escribió Bodas de sangre?",
+          "answer": "Federico García Lorca.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_051",
+          "question": "¿En qué museo se conserva la Mona Lisa?",
+          "answer": "En el Museo del Louvre, en París.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_052",
+          "question": "¿Quién escribió El viejo y el mar?",
+          "answer": "Ernest Hemingway.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_053",
+          "question": "¿Qué pintor creó La libertad guiando al pueblo?",
+          "answer": "Eugène Delacroix.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_054",
+          "question": "¿Quién escribió La sombra del viento?",
+          "answer": "Carlos Ruiz Zafón.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_055",
+          "question": "¿Qué obra de arquitectura romana es célebre por su gran cúpula y su óculo central?",
+          "answer": "El Panteón de Roma.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_056",
+          "question": "¿Quién escribió El guardián entre el centeno?",
+          "answer": "J. D. Salinger.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_057",
+          "question": "¿Qué pintor español fue uno de los principales representantes del cubismo junto con Georges Braque?",
+          "answer": "Pablo Picasso.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_058",
+          "question": "¿Quién escribió La isla del tesoro?",
+          "answer": "Robert Louis Stevenson.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_059",
+          "question": "¿Qué arquitecto renacentista diseñó la cúpula de la catedral de Florencia?",
+          "answer": "Filippo Brunelleschi.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_060",
+          "question": "¿Quién escribió La montaña mágica?",
+          "answer": "Thomas Mann.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_061",
+          "question": "¿Qué pintor realizó Los fusilamientos del 3 de mayo?",
+          "answer": "Francisco de Goya.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_062",
+          "question": "¿Quién escribió El perfume?",
+          "answer": "Patrick Süskind.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_063",
+          "question": "¿Qué artista creó las latas de sopa Campbell como motivo de una famosa serie?",
+          "answer": "Andy Warhol.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_064",
+          "question": "¿Quién escribió El túnel?",
+          "answer": "Ernesto Sabato.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_065",
+          "question": "¿Qué escritor creó al detective Sherlock Holmes?",
+          "answer": "Arthur Conan Doyle.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_066",
+          "question": "¿Quién pintó Las espigadoras?",
+          "answer": "Jean-François Millet.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_067",
+          "question": "¿Quién escribió Ensayo sobre la ceguera?",
+          "answer": "José Saramago.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_068",
+          "question": "¿Qué arquitecto diseñó la pirámide de cristal del Museo del Louvre?",
+          "answer": "I. M. Pei.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_069",
+          "question": "¿Quién escribió El conde de Montecristo?",
+          "answer": "Alexandre Dumas.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_070",
+          "question": "¿Qué pintor realizó Las señoritas de Aviñón?",
+          "answer": "Pablo Picasso.",
+          "category": "arte_literatura",
+          "difficulty": "media"
+        },
+        {
+          "id": "art_071",
+          "question": "¿Quién pintó El matrimonio Arnolfini?",
+          "answer": "Jan van Eyck.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_072",
+          "question": "¿Quién escribió El hombre sin atributos?",
+          "answer": "Robert Musil.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_073",
+          "question": "¿Quién escribió Fortunata y Jacinta?",
+          "answer": "Benito Pérez Galdós.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_074",
+          "question": "¿Qué pintor francés creó La balsa de la Medusa?",
+          "answer": "Théodore Géricault.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_075",
+          "question": "¿Quién escribió La muerte de Artemio Cruz?",
+          "answer": "Carlos Fuentes.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_076",
+          "question": "¿Quién pintó El entierro del conde de Orgaz?",
+          "answer": "El Greco.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_077",
+          "question": "¿Quién escribió El Aleph?",
+          "answer": "Jorge Luis Borges.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_078",
+          "question": "¿Qué pintor francés creó Olympia?",
+          "answer": "Édouard Manet.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_079",
+          "question": "¿Quién escribió El jardín de los cerezos?",
+          "answer": "Antón Chéjov.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_080",
+          "question": "¿Qué escultor barroco creó El éxtasis de Santa Teresa?",
+          "answer": "Gian Lorenzo Bernini.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_081",
+          "question": "¿Quién escribió Vida y opiniones del caballero Tristram Shandy?",
+          "answer": "Laurence Sterne.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_082",
+          "question": "¿Quién escribió El ruido y la furia?",
+          "answer": "William Faulkner.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_083",
+          "question": "¿Qué pintor británico creó El Temerario remolcado a su último atraque para el desguace?",
+          "answer": "J. M. W. Turner.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_084",
+          "question": "¿Quién escribió El maestro y Margarita?",
+          "answer": "Mijaíl Bulgákov.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_085",
+          "question": "¿Qué arquitecto diseñó la Villa Savoye?",
+          "answer": "Le Corbusier.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_086",
+          "question": "¿Quién escribió La familia de Pascual Duarte?",
+          "answer": "Camilo José Cela.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_087",
+          "question": "¿Quién pintó Los embajadores?",
+          "answer": "Hans Holbein el Joven.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_088",
+          "question": "¿Quién escribió El Gatopardo?",
+          "answer": "Giuseppe Tomasi di Lampedusa.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_089",
+          "question": "¿Qué escultor creó el conjunto monumental La puerta del Infierno?",
+          "answer": "Auguste Rodin.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_090",
+          "question": "¿Quién escribió El libro del desasosiego?",
+          "answer": "Fernando Pessoa.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_091",
+          "question": "¿Quién escribió El tambor de hojalata?",
+          "answer": "Günter Grass.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_092",
+          "question": "¿Quién pintó La lección de anatomía del doctor Tulp?",
+          "answer": "Rembrandt.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_093",
+          "question": "¿Quién escribió Si una noche de invierno un viajero?",
+          "answer": "Italo Calvino.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_094",
+          "question": "¿Qué arquitecto diseñó el Pabellón de Barcelona de 1929?",
+          "answer": "Ludwig Mies van der Rohe.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_095",
+          "question": "¿Quién escribió Las olas?",
+          "answer": "Virginia Woolf.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_096",
+          "question": "¿Qué pintor flamenco creó El descendimiento conservado en el Museo del Prado?",
+          "answer": "Rogier van der Weyden.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_097",
+          "question": "¿Quién escribió Los detectives salvajes?",
+          "answer": "Roberto Bolaño.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_098",
+          "question": "¿Qué arquitecto proyectó la iglesia de San Carlo alle Quattro Fontane en Roma?",
+          "answer": "Francesco Borromini.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_099",
+          "question": "¿Quién escribió Memorias de Adriano?",
+          "answer": "Marguerite Yourcenar.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_100",
+          "question": "¿Qué pintor creó La batalla de San Romano?",
+          "answer": "Paolo Uccello.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+          "id": "art_101",
+          "question": "¿Qué famoso escritor irlandes era conocido por encarna la figura del dandi?",
+          "answer": "Oscar Wilde.",
+          "category": "arte_literatura",
+          "difficulty": "dificil"
+        },
+        {
+            "id": "ent_001",
+            "question": "¿Qué director creó la saga cinematográfica de Star Wars?",
+            "answer": "George Lucas.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_002",
+            "question": "¿Cómo se llama el colegio de magia al que asiste Harry Potter?",
+            "answer": "Hogwarts.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_003",
+            "question": "¿Qué cantante fue el vocalista principal de Queen?",
+            "answer": "Freddie Mercury.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_004",
+            "question": "¿Cómo se llama el padre de la familia protagonista de Los Simpson?",
+            "answer": "Homer Simpson.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_005",
+            "question": "¿Quién dirigió la película E.T., el extraterrestre?",
+            "answer": "Steven Spielberg.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_006",
+            "question": "¿Qué actor interpreta a Jack Sparrow en Piratas del Caribe?",
+            "answer": "Johnny Depp.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_007",
+            "question": "¿Qué banda interpretó la canción Bohemian Rhapsody?",
+            "answer": "Queen.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_008",
+            "question": "¿Cómo se llama el fontanero protagonista de numerosos videojuegos de Nintendo?",
+            "answer": "Mario.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_009",
+            "question": "¿Qué actriz interpreta a Hermione Granger en las películas de Harry Potter?",
+            "answer": "Emma Watson.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_010",
+            "question": "¿Qué grupo español popularizó la canción La flaca?",
+            "answer": "Jarabe de Palo.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_011",
+            "question": "¿Cómo se llama el muñeco vaquero de Toy Story?",
+            "answer": "Woody.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_012",
+            "question": "¿Qué actor protagonizó Titanic junto a Kate Winslet?",
+            "answer": "Leonardo DiCaprio.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_013",
+            "question": "¿Qué cantante es conocida como la Reina del Pop?",
+            "answer": "Madonna.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_014",
+            "question": "¿Cómo se llama el reino en el que viven Anna y Elsa en Frozen?",
+            "answer": "Arendelle.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_015",
+            "question": "¿Qué serie tiene como protagonistas a Rachel, Ross, Monica, Chandler, Joey y Phoebe?",
+            "answer": "Friends.",
+            "category": "entretenimiento",
+            "difficulty": "facil"
+          },
+          {
+            "id": "ent_016",
+            "question": "¿Quién dirigió Pulp Fiction?",
+            "answer": "Quentin Tarantino.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_017",
+            "question": "¿Qué actor interpretó a Walter White en Breaking Bad?",
+            "answer": "Bryan Cranston.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_018",
+            "question": "¿Qué cantante publicó el álbum Back to Black?",
+            "answer": "Amy Winehouse.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_019",
+            "question": "¿Cómo se llama el continente principal en el que transcurre Juego de tronos?",
+            "answer": "Poniente.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_020",
+            "question": "¿Qué director rodó El laberinto del fauno?",
+            "answer": "Guillermo del Toro.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_021",
+            "question": "¿Qué banda publicó el álbum The Dark Side of the Moon?",
+            "answer": "Pink Floyd.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_022",
+            "question": "¿Cómo se llama el protagonista de la saga de videojuegos The Legend of Zelda?",
+            "answer": "Link.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_023",
+            "question": "¿Qué actriz interpretó a Katniss Everdeen en Los juegos del hambre?",
+            "answer": "Jennifer Lawrence.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_024",
+            "question": "¿Quién compuso la banda sonora principal de la trilogía cinematográfica de El señor de los anillos?",
+            "answer": "Howard Shore.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_025",
+            "question": "¿Qué grupo español publicó el álbum El espíritu del vino?",
+            "answer": "Héroes del Silencio.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_026",
+            "question": "¿Cómo se llama la empresa ficticia en la que trabajan los protagonistas de The Office en Estados Unidos?",
+            "answer": "Dunder Mifflin.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_027",
+            "question": "¿Qué actor interpretó al Joker en El caballero oscuro?",
+            "answer": "Heath Ledger.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_028",
+            "question": "¿Qué cantante lanzó el álbum Thriller?",
+            "answer": "Michael Jackson.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_029",
+            "question": "¿Qué director realizó la película Parásitos?",
+            "answer": "Bong Joon-ho.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_030",
+            "question": "¿Qué videojuego enfrenta a terroristas y antiterroristas en partidas por equipos y nació como una modificación de Half-Life?",
+            "answer": "Counter-Strike.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_031",
+            "question": "¿Qué actriz protagonizó Pretty Woman junto a Richard Gere?",
+            "answer": "Julia Roberts.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_032",
+            "question": "¿Qué banda lideró Kurt Cobain?",
+            "answer": "Nirvana.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_033",
+            "question": "¿Cómo se llama el pueblo ficticio en el que transcurre Stranger Things?",
+            "answer": "Hawkins.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_034",
+            "question": "¿Quién dirigió la película Psicosis de 1960?",
+            "answer": "Alfred Hitchcock.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_035",
+            "question": "¿Qué cantante española publicó el álbum El mal querer?",
+            "answer": "Rosalía.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_036",
+            "question": "¿Qué actor interpretó a Neo en Matrix?",
+            "answer": "Keanu Reeves.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_037",
+            "question": "¿Qué estudio de animación creó Mi vecino Totoro y El viaje de Chihiro?",
+            "answer": "Studio Ghibli.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_038",
+            "question": "¿Cómo se llama la nave de Han Solo en Star Wars?",
+            "answer": "Halcón Milenario.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_039",
+            "question": "¿Qué grupo irlandés está liderado por Bono?",
+            "answer": "U2.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_040",
+            "question": "¿Quién dirigió Volver y Todo sobre mi madre?",
+            "answer": "Pedro Almodóvar.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_041",
+            "question": "¿Qué saga de videojuegos tiene como protagonista al arqueólogo y aventurero Nathan Drake?",
+            "answer": "Uncharted.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_042",
+            "question": "¿Qué actriz interpretó a Daenerys Targaryen en Juego de tronos?",
+            "answer": "Emilia Clarke.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_043",
+            "question": "¿Qué cantante publicó el álbum 21?",
+            "answer": "Adele.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_044",
+            "question": "¿Quién dirigió Origen e Interstellar?",
+            "answer": "Christopher Nolan.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_045",
+            "question": "¿Cómo se llama el café frecuentado por los protagonistas de Friends?",
+            "answer": "Central Perk.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_046",
+            "question": "¿Qué grupo español estaba formado originalmente por Ana Torroja y los hermanos José María y Nacho Cano?",
+            "answer": "Mecano.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_047",
+            "question": "¿Quién interpretó a Forrest Gump en la película del mismo nombre?",
+            "answer": "Tom Hanks.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_048",
+            "question": "¿Qué videojuego de Mojang permite construir con bloques en un mundo generado proceduralmente?",
+            "answer": "Minecraft.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_049",
+            "question": "¿Qué cantante fue conocida como la Reina del Soul?",
+            "answer": "Aretha Franklin.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_050",
+            "question": "¿Quién dirigió La naranja mecánica?",
+            "answer": "Stanley Kubrick.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_051",
+            "question": "¿Cómo se llama el protagonista de la serie Peaky Blinders?",
+            "answer": "Thomas Shelby.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_052",
+            "question": "¿Qué banda publicó el álbum Nevermind?",
+            "answer": "Nirvana.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_053",
+            "question": "¿Qué actor español interpretó a Ramón Sampedro en Mar adentro?",
+            "answer": "Javier Bardem.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_054",
+            "question": "¿Qué saga de videojuegos está protagonizada por Kratos?",
+            "answer": "God of War.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_055",
+            "question": "¿Quién compuso la banda sonora de Star Wars, Tiburón y Parque Jurásico?",
+            "answer": "John Williams.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_056",
+            "question": "¿Cómo se llama la prisión de la serie Prison Break?",
+            "answer": "Fox River.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_057",
+            "question": "¿Qué cantante cubano-estadounidense popularizó Conga con Miami Sound Machine?",
+            "answer": "Gloria Estefan.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_058",
+            "question": "¿Quién dirigió la película El club de la lucha?",
+            "answer": "David Fincher.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_059",
+            "question": "¿Qué personaje de ficción es conocido como el Caballero Oscuro?",
+            "answer": "Batman.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_060",
+            "question": "¿Qué banda británica publicó el álbum A Night at the Opera?",
+            "answer": "Queen.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_061",
+            "question": "¿Qué actriz protagonizó Cisne negro?",
+            "answer": "Natalie Portman.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_062",
+            "question": "¿Qué videojuego presenta a los personajes Ryu, Ken y Chun-Li?",
+            "answer": "Street Fighter.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_063",
+            "question": "¿Cómo se llama el alter ego del cantante David Bowie asociado a su etapa de glam rock?",
+            "answer": "Ziggy Stardust.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_064",
+            "question": "¿Quién dirigió El padrino?",
+            "answer": "Francis Ford Coppola.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_065",
+            "question": "¿Qué actriz interpretó a Eleven en Stranger Things?",
+            "answer": "Millie Bobby Brown.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_066",
+            "question": "¿Qué grupo español interpretó Devuélveme a mi chica?",
+            "answer": "Hombres G.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_067",
+            "question": "¿Cómo se llama la ciudad submarina en la que transcurre el primer BioShock?",
+            "answer": "Rapture.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_068",
+            "question": "¿Qué director japonés realizó Los siete samuráis?",
+            "answer": "Akira Kurosawa.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_069",
+            "question": "¿Qué cantante publicó Purple Rain?",
+            "answer": "Prince.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_070",
+            "question": "¿Cómo se llama el protagonista principal de la saga Metal Gear Solid?",
+            "answer": "Solid Snake.",
+            "category": "entretenimiento",
+            "difficulty": "media"
+          },
+          {
+            "id": "ent_071",
+            "question": "¿Quién dirigió la película Stalker de 1979?",
+            "answer": "Andréi Tarkovski.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_072",
+            "question": "¿Qué productor musical fue conocido como el quinto Beatle por su estrecha colaboración con la banda?",
+            "answer": "George Martin.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_073",
+            "question": "¿Cómo se llama el planeta natal de Superman?",
+            "answer": "Krypton.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_074",
+            "question": "¿Qué cineasta dirigió Rashomon?",
+            "answer": "Akira Kurosawa.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_075",
+            "question": "¿Qué cantante y compositor publicó el álbum Songs in the Key of Life?",
+            "answer": "Stevie Wonder.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_076",
+            "question": "¿Cómo se llama el replicante interpretado por Rutger Hauer en Blade Runner?",
+            "answer": "Roy Batty.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_077",
+            "question": "¿Qué estudio desarrolló originalmente el videojuego Portal?",
+            "answer": "Valve.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_078",
+            "question": "¿Quién compuso la banda sonora de El bueno, el feo y el malo?",
+            "answer": "Ennio Morricone.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_079",
+            "question": "¿Cómo se llama la familia mafiosa protagonista de Los Soprano?",
+            "answer": "La familia Soprano.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_080",
+            "question": "¿Qué banda publicó el álbum In the Court of the Crimson King?",
+            "answer": "King Crimson.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_081",
+            "question": "¿Quién dirigió la película Deseando amar?",
+            "answer": "Wong Kar-wai.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_082",
+            "question": "¿Qué actriz interpretó a Norma Desmond en El crepúsculo de los dioses?",
+            "answer": "Gloria Swanson.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_083",
+            "question": "¿Qué compositor creó la música del videojuego Final Fantasy VII?",
+            "answer": "Nobuo Uematsu.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_084",
+            "question": "¿Qué grupo británico publicó el álbum Unknown Pleasures?",
+            "answer": "Joy Division.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_085",
+            "question": "¿Cómo se llama el ordenador de a bordo de la nave Discovery One en 2001: Una odisea del espacio?",
+            "answer": "HAL 9000.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_086",
+            "question": "¿Quién dirigió la película española El espíritu de la colmena?",
+            "answer": "Víctor Erice.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_087",
+            "question": "¿Qué cantante fue el líder de la banda The Velvet Underground?",
+            "answer": "Lou Reed.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_088",
+            "question": "¿Cómo se llama la inteligencia artificial antagonista de Portal?",
+            "answer": "GLaDOS.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_089",
+            "question": "¿Qué director filmó La dolce vita y Ocho y medio?",
+            "answer": "Federico Fellini.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_090",
+            "question": "¿Qué músico publicó el álbum Kind of Blue?",
+            "answer": "Miles Davis.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_091",
+            "question": "¿Qué actor interpretó a Travis Bickle en Taxi Driver?",
+            "answer": "Robert De Niro.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_092",
+            "question": "¿Qué diseñador de videojuegos creó las sagas Metal Gear y Death Stranding?",
+            "answer": "Hideo Kojima.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_093",
+            "question": "¿Qué banda publicó el álbum Marquee Moon?",
+            "answer": "Television.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_094",
+            "question": "¿Quién dirigió la película La cinta blanca?",
+            "answer": "Michael Haneke.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_095",
+            "question": "¿Cómo se llama el protagonista de la serie de videojuegos Half-Life?",
+            "answer": "Gordon Freeman.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_096",
+            "question": "¿Qué cantante y compositora publicó el álbum Blue en 1971?",
+            "answer": "Joni Mitchell.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_097",
+            "question": "¿Qué director rodó la trilogía Tres colores?",
+            "answer": "Krzysztof Kieślowski.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_098",
+            "question": "¿Qué compositor japonés creó gran parte de la música de las películas de Hayao Miyazaki?",
+            "answer": "Joe Hisaishi.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_099",
+            "question": "¿Cómo se llama la agencia publicitaria en la que trabaja Don Draper al comienzo de Mad Men?",
+            "answer": "Sterling Cooper.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_100",
+            "question": "¿Qué director alemán realizó las películas Aguirre, la cólera de Dios y Fitzcarraldo?",
+            "answer": "Werner Herzog.",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_101",
+            "question": "¿En qué año se abrió el famoso youtuber Wismichu su cuenta de YouTube?",
+            "answer": "2012",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+            "id": "ent_102",
+            "question": "¿Cómo se llama el último album de Rusowsky?",
+            "answer": "DAISY",
+            "category": "entretenimiento",
+            "difficulty": "dificil"
+          },
+          {
+              "id": "dep_001",
+              "question": "¿Cuántos jugadores tiene un equipo de fútbol sobre el campo al comenzar un partido?",
+              "answer": "Once jugadores.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_002",
+              "question": "¿En qué deporte se utiliza una raqueta y un volante?",
+              "answer": "En bádminton.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_003",
+              "question": "¿Qué país ganó el primer Mundial de fútbol, celebrado en 1930?",
+              "answer": "Uruguay.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_004",
+              "question": "¿Cuántos torneos forman el Grand Slam de tenis?",
+              "answer": "Cuatro.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_005",
+              "question": "¿Qué color identifica al líder del Tour de Francia?",
+              "answer": "El amarillo.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_006",
+              "question": "¿En qué deporte se utiliza una canasta situada a 3,05 metros de altura?",
+              "answer": "En baloncesto.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_007",
+              "question": "¿Cómo se llama el golpe inicial de cada punto en tenis?",
+              "answer": "Saque o servicio.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_008",
+              "question": "¿Qué selección ganó el Mundial de fútbol de 2010?",
+              "answer": "España.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_009",
+              "question": "¿Cuántos aros aparecen en el símbolo olímpico?",
+              "answer": "Cinco.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_010",
+              "question": "¿En qué deporte compiten los pilotos en circuitos como Mónaco, Monza o Silverstone?",
+              "answer": "En automovilismo, especialmente en Fórmula 1.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_011",
+              "question": "¿Qué parte del cuerpo no puede utilizar deliberadamente un jugador de campo en fútbol?",
+              "answer": "Las manos y los brazos.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_012",
+              "question": "¿En qué deporte se disputa el torneo de Wimbledon?",
+              "answer": "En tenis.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_013",
+              "question": "¿Cuánto mide oficialmente una maratón?",
+              "answer": "42,195 kilómetros.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_014",
+              "question": "¿Qué deporte practicaba Michael Jordan profesionalmente?",
+              "answer": "Baloncesto.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_015",
+              "question": "¿Cómo se llama la competición ciclista por etapas más famosa de Francia?",
+              "answer": "El Tour de Francia.",
+              "category": "deportes",
+              "difficulty": "facil"
+            },
+            {
+              "id": "dep_016",
+              "question": "¿Quién marcó el gol que dio a España el Mundial de fútbol de 2010?",
+              "answer": "Andrés Iniesta.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_017",
+              "question": "¿En qué ciudad se celebraron los Juegos Olímpicos de verano de 1992?",
+              "answer": "Barcelona.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_018",
+              "question": "¿Qué selección perdió la final del Mundial de fútbol de 2010 contra España?",
+              "answer": "Países Bajos.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_019",
+              "question": "¿Quién inventó el baloncesto en 1891?",
+              "answer": "James Naismith.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_020",
+              "question": "¿Sobre qué superficie se juega tradicionalmente Wimbledon?",
+              "answer": "Sobre hierba.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_021",
+              "question": "¿Qué ciclista español ganó cinco veces consecutivas el Tour de Francia entre 1991 y 1995?",
+              "answer": "Miguel Induráin.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_022",
+              "question": "¿Cuántos jugadores de cada equipo participan simultáneamente en un partido de baloncesto?",
+              "answer": "Cinco.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_023",
+              "question": "¿En qué país nació el judo?",
+              "answer": "Japón.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_024",
+              "question": "¿Qué atleta jamaicano ganó las pruebas de 100 y 200 metros en tres Juegos Olímpicos consecutivos?",
+              "answer": "Usain Bolt.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_025",
+              "question": "¿Cómo se llama la zona de tres puntos situada detrás del aro en baloncesto?",
+              "answer": "La línea o arco de triple.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_026",
+              "question": "¿Qué país organiza la carrera ciclista conocida como Giro?",
+              "answer": "Italia.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_027",
+              "question": "¿Cuántos jugadores tiene un equipo de balonmano sobre la pista, incluido el portero?",
+              "answer": "Siete.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_028",
+              "question": "¿Quién fue la primera gimnasta en recibir un 10 perfecto en unos Juegos Olímpicos?",
+              "answer": "Nadia Comăneci.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_029",
+              "question": "¿Qué trofeo recibe el campeón de la liga profesional de fútbol americano NFL?",
+              "answer": "El trofeo Vince Lombardi.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_030",
+              "question": "¿Cuántos puntos vale normalmente un ensayo en rugby union?",
+              "answer": "Cinco puntos.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_031",
+              "question": "¿En qué deporte se disputa la Copa Davis?",
+              "answer": "En tenis masculino por selecciones.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_032",
+              "question": "¿Qué piloto español fue campeón del mundo de Fórmula 1 en 2005 y 2006?",
+              "answer": "Fernando Alonso.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_033",
+              "question": "¿Qué selección ganó la Eurocopa de fútbol de 2008?",
+              "answer": "España.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_034",
+              "question": "¿Cómo se llama la competición anual de rugby entre las principales selecciones europeas?",
+              "answer": "El Torneo de las Seis Naciones.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_035",
+              "question": "¿Qué nadador estadounidense ganó ocho medallas de oro en los Juegos Olímpicos de Pekín 2008?",
+              "answer": "Michael Phelps.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_036",
+              "question": "¿Cuántas bases debe recorrer un bateador para completar una carrera en béisbol?",
+              "answer": "Cuatro bases.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_037",
+              "question": "¿En qué deporte se utiliza el término birdie para indicar un golpe bajo par?",
+              "answer": "En golf.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_038",
+              "question": "¿Qué selección ganó el primer Mundial de rugby, celebrado en 1987?",
+              "answer": "Nueva Zelanda.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_039",
+              "question": "¿Qué boxeador fue conocido como The Greatest y anteriormente como Cassius Clay?",
+              "answer": "Muhammad Ali.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_040",
+              "question": "¿Qué torneo de tenis sobre tierra batida se celebra en París?",
+              "answer": "Roland Garros.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_041",
+              "question": "¿Cuántas pruebas componen un decatlón?",
+              "answer": "Diez pruebas.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_042",
+              "question": "¿Qué país ganó el Mundial de fútbol de 1986?",
+              "answer": "Argentina.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_043",
+              "question": "¿Qué jugador argentino marcó el llamado gol de la Mano de Dios?",
+              "answer": "Diego Armando Maradona.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_044",
+              "question": "¿Cómo se llama la carrera de resistencia automovilística de 24 horas celebrada en Francia?",
+              "answer": "Las 24 Horas de Le Mans.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_045",
+              "question": "¿Qué selección ganó el Campeonato Europeo de baloncesto masculino de 2009?",
+              "answer": "España.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_046",
+              "question": "¿Cuántos sets debe ganar un tenista para vencer un partido masculino al mejor de cinco sets?",
+              "answer": "Tres sets.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_047",
+              "question": "¿En qué disciplina atlética se popularizó la técnica conocida como Fosbury Flop?",
+              "answer": "En salto de altura.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_048",
+              "question": "¿Qué país acoge la competición ciclista conocida como la Vuelta?",
+              "answer": "España.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_049",
+              "question": "¿Qué selección ganó el Mundial femenino de fútbol de 2023?",
+              "answer": "España.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_050",
+              "question": "¿Cómo se llama el torneo final de la liga universitaria estadounidense de baloncesto disputado cada primavera?",
+              "answer": "March Madness.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_051",
+              "question": "¿Qué piloto brasileño de Fórmula 1 ganó tres campeonatos mundiales antes de fallecer en Imola en 1994?",
+              "answer": "Ayrton Senna.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_052",
+              "question": "¿Qué deporte combina esquí de fondo y tiro con rifle?",
+              "answer": "Biatlón.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_053",
+              "question": "¿Cuántos golpes por debajo del par representa un eagle en un hoyo de golf?",
+              "answer": "Dos golpes por debajo del par.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_054",
+              "question": "¿Qué tenista española ganó Wimbledon en 1994 y 1998?",
+              "answer": "Conchita Martínez.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_055",
+              "question": "¿Cómo se denomina en voleibol el jugador especializado en defensa que viste una camiseta diferente?",
+              "answer": "Líbero.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_056",
+              "question": "¿Qué equipo ganó la primera Copa de Europa de fútbol, disputada en 1956?",
+              "answer": "El Real Madrid.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_057",
+              "question": "¿Cuántos periodos reglamentarios tiene un partido de hockey sobre hielo?",
+              "answer": "Tres periodos.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_058",
+              "question": "¿Qué deportista español ganó dos títulos de la NBA con Los Angeles Lakers en 2009 y 2010?",
+              "answer": "Pau Gasol.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_059",
+              "question": "¿Cómo se llama el principal torneo internacional de selecciones de críquet en la modalidad de un día?",
+              "answer": "La Copa Mundial de Críquet.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_060",
+              "question": "¿Qué selección de fútbol es conocida como la Canarinha?",
+              "answer": "Brasil.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_061",
+              "question": "¿Cuántos estilos diferentes se nadan en una prueba individual de estilos?",
+              "answer": "Cuatro: mariposa, espalda, braza y libre.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_062",
+              "question": "¿Quién fue el primer español en ganar el Tour de Francia?",
+              "answer": "Federico Martín Bahamontes, en 1959.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_063",
+              "question": "¿Qué arte marcial coreano es deporte olímpico y destaca por sus técnicas de patada?",
+              "answer": "Taekwondo.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_064",
+              "question": "¿Qué selección ganó el Mundial de fútbol de 1998 como país anfitrión?",
+              "answer": "Francia.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_065",
+              "question": "¿Qué piloto español ganó el campeonato del mundo de motociclismo de 500 cc en 1999?",
+              "answer": "Álex Crivillé.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_066",
+              "question": "¿Qué jugadora española ganó Roland Garros en 1998?",
+              "answer": "Arantxa Sánchez Vicario.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_067",
+              "question": "¿Qué deporte se practica en un velódromo?",
+              "answer": "Ciclismo en pista.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_068",
+              "question": "¿Cómo se llama la técnica de boxeo que consiste en abrazar o sujetar al rival para frenar el intercambio?",
+              "answer": "Clinch.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_069",
+              "question": "¿Qué equipo nacional realizó la danza haka antes de sus partidos de rugby?",
+              "answer": "Nueva Zelanda, especialmente los All Blacks.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_070",
+              "question": "¿En qué deporte se disputa la Ryder Cup?",
+              "answer": "En golf.",
+              "category": "deportes",
+              "difficulty": "media"
+            },
+            {
+              "id": "dep_071",
+              "question": "¿Qué atleta estadounidense ganó cuatro medallas de oro en los Juegos Olímpicos de Berlín de 1936?",
+              "answer": "Jesse Owens.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_072",
+              "question": "¿Qué club portugués ganó la Copa de Europa de fútbol en 1987 con un famoso gol de tacón de Rabah Madjer?",
+              "answer": "El FC Porto.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_073",
+              "question": "¿Qué tenista completó el llamado Golden Slam en un mismo año, 1988?",
+              "answer": "Steffi Graf.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_074",
+              "question": "¿Quién fue el primer piloto español en ganar una carrera de Fórmula 1?",
+              "answer": "Fernando Alonso.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_075",
+              "question": "¿Qué selección ganó la primera Eurocopa de fútbol, celebrada en 1960?",
+              "answer": "La Unión Soviética.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_076",
+              "question": "¿Cómo se llama la prueba ciclista de un día conocida como el Infierno del Norte?",
+              "answer": "París-Roubaix.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_077",
+              "question": "¿Qué boxeador protagonizó junto a Joe Frazier el combate conocido como Thrilla in Manila?",
+              "answer": "Muhammad Ali.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_078",
+              "question": "¿Qué país ganó el primer Campeonato Mundial de baloncesto masculino, celebrado en 1950?",
+              "answer": "Argentina.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_079",
+              "question": "¿Qué atleta checo ganó en los mismos Juegos Olímpicos las pruebas de 5.000 metros, 10.000 metros y maratón?",
+              "answer": "Emil Zátopek, en Helsinki 1952.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_080",
+              "question": "¿Cómo se llama la competición internacional de vela cuyo trofeo es el más antiguo del deporte mundial?",
+              "answer": "La Copa América.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_081",
+              "question": "¿Qué selección ganó el Mundial de fútbol de 1954 tras derrotar a Hungría en el llamado Milagro de Berna?",
+              "answer": "Alemania Occidental.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_082",
+              "question": "¿Qué ciclista belga, apodado el Caníbal, ganó cinco veces el Tour de Francia?",
+              "answer": "Eddy Merckx.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_083",
+              "question": "¿Qué jugador de baloncesto anotó 100 puntos en un partido de la NBA en 1962?",
+              "answer": "Wilt Chamberlain.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_084",
+              "question": "¿Qué piloto ganó el primer Campeonato Mundial de Fórmula 1, celebrado en 1950?",
+              "answer": "Giuseppe Farina.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_085",
+              "question": "¿Qué país ganó la primera Copa Mundial femenina de fútbol, celebrada en 1991?",
+              "answer": "Estados Unidos.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_086",
+              "question": "¿Cómo se llama la competición por equipos femeninos de tenis equivalente histórico de la Copa Davis?",
+              "answer": "La Billie Jean King Cup, anteriormente Copa Federación.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_087",
+              "question": "¿Qué atleta británico fue el primero en correr una milla en menos de cuatro minutos?",
+              "answer": "Roger Bannister.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_088",
+              "question": "¿Qué selección ganó la primera Copa del Mundo de hockey sobre hierba masculino, disputada en 1971?",
+              "answer": "Pakistán.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_089",
+              "question": "¿Qué portero soviético fue conocido como la Araña Negra?",
+              "answer": "Lev Yashin.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_090",
+              "question": "¿Qué tenista australiano logró dos veces el Grand Slam de calendario en individuales masculinos?",
+              "answer": "Rod Laver.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_091",
+              "question": "¿Qué piloto finlandés fue campeón del mundo de Fórmula 1 en 1998 y 1999?",
+              "answer": "Mika Häkkinen.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_092",
+              "question": "¿Qué selección ganó el primer Mundial de balonmano masculino, disputado bajo techo en 1938?",
+              "answer": "Alemania.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_093",
+              "question": "¿En qué prueba atlética se entrega tradicionalmente una campana al líder al comenzar la última vuelta?",
+              "answer": "En las carreras de pista de varias vueltas.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_094",
+              "question": "¿Qué piloto español ganó el Rally Dakar en la categoría de coches en 2010?",
+              "answer": "Carlos Sainz.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_095",
+              "question": "¿Qué equipo de la NBA seleccionó a Kobe Bryant en el draft de 1996 antes de traspasarlo a Los Angeles Lakers?",
+              "answer": "Charlotte Hornets.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_096",
+              "question": "¿Qué futbolista marcó el gol decisivo de la final de la Eurocopa de 1964 para España?",
+              "answer": "Marcelino Martínez.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_097",
+              "question": "¿Qué equipo ganó la primera edición del Super Bowl, disputada en enero de 1967?",
+              "answer": "Green Bay Packers.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_098",
+              "question": "¿Qué atleta estadounidense popularizó la técnica del salto de altura de espaldas al listón en los Juegos de 1968?",
+              "answer": "Dick Fosbury.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_099",
+              "question": "¿Qué selección ganó el torneo olímpico de baloncesto masculino de 1972 tras derrotar a Estados Unidos en una final controvertida?",
+              "answer": "La Unión Soviética.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            },
+            {
+              "id": "dep_100",
+              "question": "¿Qué corredor español ganó la medalla de oro olímpica de 1.500 metros en Barcelona 1992?",
+              "answer": "Fermín Cacho.",
+              "category": "deportes",
+              "difficulty": "dificil"
+            }
+]
