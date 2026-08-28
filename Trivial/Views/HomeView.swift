@@ -2,8 +2,7 @@
 //  HomeView.swift
 //  Trivial
 //
-//  Home screen: "Trivial Clásico" at the top, then "Mis Trivials" with
-//  any user-created packs and a create button.
+//  Home screen: Classic Trivia card at the top, My Trivials section below.
 //
 
 import SwiftUI
@@ -18,6 +17,7 @@ struct HomeView: View {
 
     @State private var showCreation      = false
     @State private var showFileImporter  = false
+    @State private var showSettings      = false
     @State private var packToRename: TriviaPack? = nil
     @State private var packToDelete: TriviaPack? = nil
     @State private var renameText        = ""
@@ -30,13 +30,11 @@ struct HomeView: View {
                 VStack(alignment: .leading, spacing: 32) {
                     header
 
-                    // ── Trivial Clásico ──────────────────────────────────
-                    packSection(title: "Trivial Clásico") {
+                    packSection(title: "CLASSIC TRIVIA") {
                         packCard(store.classicPack)
                     }
 
-                    // ── Mis Trivials ─────────────────────────────────────
-                    packSection(title: "Mis Trivials") {
+                    packSection(title: "MY TRIVIALS") {
                         if store.customPacks.isEmpty {
                             emptyCustomState
                         } else {
@@ -47,13 +45,13 @@ struct HomeView: View {
                                             renameText   = pack.name
                                             packToRename = pack
                                         } label: {
-                                            Label("Renombrar", systemImage: "pencil")
+                                            Label("Rename", systemImage: "pencil")
                                         }
                                         Divider()
                                         Button(role: .destructive) {
                                             packToDelete = pack
                                         } label: {
-                                            Label("Eliminar", systemImage: "trash")
+                                            Label("Delete", systemImage: "trash")
                                         }
                                     }
                             }
@@ -68,10 +66,23 @@ struct HomeView: View {
                 .frame(maxWidth: .infinity)
             }
         }
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button {
+                    showSettings = true
+                } label: {
+                    Image(systemName: "gearshape")
+                }
+                .accessibilityLabel("Settings")
+            }
+        }
         .sheet(isPresented: $showCreation) {
             TriviaCreationView { name, cats, type in
                 store.createPack(name: name, categoryNames: cats, packType: type)
             }
+        }
+        .sheet(isPresented: $showSettings) {
+            SettingsView()
         }
         .fileImporter(
             isPresented: $showFileImporter,
@@ -81,35 +92,35 @@ struct HomeView: View {
             guard case .success(let urls) = result, let url = urls.first else { return }
             onImportFile?(url)
         }
-        .alert("Renombrar trivial", isPresented: Binding(
+        .alert("Rename trivia", isPresented: Binding(
             get: { packToRename != nil },
             set: { if !$0 { packToRename = nil } }
         )) {
-            TextField("Nombre", text: $renameText)
-            Button("Guardar") {
+            TextField("Name", text: $renameText)
+            Button("Save") {
                 let name = renameText.trimmingCharacters(in: .whitespaces)
                 if !name.isEmpty, let pack = packToRename {
                     store.rename(packID: pack.id, to: name)
                 }
                 packToRename = nil
             }
-            Button("Cancelar", role: .cancel) { packToRename = nil }
+            Button("Cancel", role: .cancel) { packToRename = nil }
         }
-        .alert("Eliminar trivial", isPresented: Binding(
+        .alert("Delete trivia", isPresented: Binding(
             get: { packToDelete != nil },
             set: { if !$0 { packToDelete = nil } }
         )) {
-            Button("Eliminar", role: .destructive) {
+            Button("Delete", role: .destructive) {
                 if let pack = packToDelete {
                     store.delete(packID: pack.id)
                     questionStore.deleteAll(forPackID: pack.id)
                 }
                 packToDelete = nil
             }
-            Button("Cancelar", role: .cancel) { packToDelete = nil }
+            Button("Cancel", role: .cancel) { packToDelete = nil }
         } message: {
             if let pack = packToDelete {
-                Text("¿Eliminar \"\(pack.name)\"? Esta acción no se puede deshacer.")
+                Text("Delete \"\(pack.name)\"? This action cannot be undone.")
             }
         }
     }
@@ -121,7 +132,7 @@ struct HomeView: View {
             Text("Quesitos")
                 .font(.largeTitle.bold())
                 .foregroundStyle(AppTheme.primaryText)
-            Text("Elige un trivial para jugar")
+            Text("Choose a trivia to play")
                 .font(.headline)
                 .foregroundStyle(AppTheme.secondaryText)
         }
@@ -129,11 +140,12 @@ struct HomeView: View {
     }
 
     private func packSection<Content: View>(
-        title: String,
+        title: LocalizedStringKey,
         @ViewBuilder content: () -> Content
     ) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(title.uppercased())
+            Text(title)
+                .textCase(.uppercase)
                 .font(.caption.bold())
                 .foregroundStyle(AppTheme.secondaryText)
                 .tracking(1.2)
@@ -153,17 +165,17 @@ struct HomeView: View {
                     .background(Color.white.opacity(0.15), in: Circle())
 
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(pack.name)
+                    Text(LocalizedStringKey(pack.name))
                         .font(.title3.bold())
                         .foregroundStyle(AppTheme.primaryText)
                     if !pack.subtitle.isEmpty {
-                        Text(pack.subtitle)
+                        Text(LocalizedStringKey(pack.subtitle))
                             .font(.subheadline)
                             .foregroundStyle(AppTheme.secondaryText)
                             .lineLimit(2)
                     }
                     if !pack.isBuiltIn {
-                        Text(pack.packType == .classicBased ? "Basado en el clásico" : "Personalizado")
+                        Text(pack.packType == .classicBased ? "Based on the classic" : "Custom")
                             .font(.caption)
                             .foregroundStyle(AppTheme.secondaryText.opacity(0.7))
                     }
@@ -184,13 +196,16 @@ struct HomeView: View {
             )
         }
         .buttonStyle(.plain)
-        .accessibilityLabel(pack.name)
+        .accessibilityLabel(pack.isBuiltIn
+            ? Text(LocalizedStringKey(pack.name))
+            : Text(verbatim: pack.name)
+        )
     }
 
     // MARK: - Empty state
 
     private var emptyCustomState: some View {
-        Text("Aún no has creado ningún trivial")
+        Text("You haven't created any trivia yet")
             .font(.subheadline)
             .foregroundStyle(AppTheme.secondaryText)
             .multilineTextAlignment(.center)
@@ -205,7 +220,7 @@ struct HomeView: View {
             HStack(spacing: 10) {
                 Image(systemName: "plus.circle.fill")
                     .font(.title3)
-                Text("Crear nuevo trivial")
+                Text("Create new trivia")
                     .font(.headline)
             }
             .foregroundStyle(AppTheme.secondaryText)
@@ -219,7 +234,7 @@ struct HomeView: View {
             )
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("Crear nuevo trivial")
+        .accessibilityLabel("Create new trivia")
     }
 
     private var importButton: some View {
@@ -227,7 +242,7 @@ struct HomeView: View {
             HStack(spacing: 10) {
                 Image(systemName: "square.and.arrow.down.fill")
                     .font(.title3)
-                Text("Importar trivial")
+                Text("Import trivia")
                     .font(.headline)
             }
             .foregroundStyle(AppTheme.secondaryText)
@@ -241,6 +256,6 @@ struct HomeView: View {
             )
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("Importar trivial")
+        .accessibilityLabel("Import trivia")
     }
 }

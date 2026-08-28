@@ -12,11 +12,7 @@ struct GameSettingsView: View {
 
     @Binding var settings: GameSettings
     let supportsDifficulty: Bool
-    /// True only for user-created classic-based packs. Controls visibility of
-    /// the custom-question frequency section.
     let isClassicBased: Bool
-    /// Whether the pack has at least one custom question. Used to surface a
-    /// hint when "Solo personalizadas" is selected on an empty pack.
     let hasCustomQuestions: Bool
 
     @Environment(\.dismiss) private var dismiss
@@ -27,7 +23,7 @@ struct GameSettingsView: View {
                 VStack(alignment: .leading, spacing: 28) {
 
                     if supportsDifficulty {
-                        settingsSection("Dificultad", icon: "slider.horizontal.3") {
+                        settingsSection("Difficulty", icon: "slider.horizontal.3") {
                             ForEach(Difficulty.allCases) { d in
                                 optionRow(d.displayName,
                                           isSelected: settings.difficulty == d) {
@@ -37,7 +33,7 @@ struct GameSettingsView: View {
                         }
                     }
 
-                    settingsSection("Tiempo por pregunta", icon: "timer") {
+                    settingsSection("Time per question", icon: "timer") {
                         ForEach(TimerOption.allCases) { t in
                             optionRow(t.displayName,
                                       isSelected: settings.timer == t) {
@@ -47,7 +43,7 @@ struct GameSettingsView: View {
                     }
 
                     if isClassicBased {
-                        settingsSection("Preguntas personalizadas", icon: "star.fill") {
+                        settingsSection("Custom questions", icon: "star.fill") {
                             ForEach(CustomQuestionFrequency.allCases) { freq in
                                 optionRow(freq.displayName,
                                           subtitle: freq.description,
@@ -57,7 +53,7 @@ struct GameSettingsView: View {
                             }
 
                             if settings.customFrequency == .customOnly && !hasCustomQuestions {
-                                Text("Añade preguntas propias para usar este modo.")
+                                Text("Add your own questions to use this mode.")
                                     .font(.footnote)
                                     .foregroundStyle(AppTheme.secondaryText)
                                     .padding(.horizontal, 4)
@@ -71,12 +67,12 @@ struct GameSettingsView: View {
                 .frame(maxWidth: .infinity)
             }
             .background(AppTheme.backgroundGradient.ignoresSafeArea())
-            .navigationTitle("Ajustes")
+            .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbarColorScheme(.dark, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("Listo") { dismiss() }
+                    Button("Done") { dismiss() }
                         .fontWeight(.semibold)
                 }
             }
@@ -86,7 +82,7 @@ struct GameSettingsView: View {
     // MARK: - Section builder
 
     private func settingsSection<Content: View>(
-        _ title: String,
+        _ title: LocalizedStringKey,
         icon: String,
         @ViewBuilder content: () -> Content
     ) -> some View {

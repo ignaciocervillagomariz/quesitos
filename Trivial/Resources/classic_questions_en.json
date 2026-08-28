@@ -1,0 +1,4230 @@
+[
+  {
+    "id": "geo_en_001",
+    "question": "What is the capital of France?",
+    "answer": "Paris.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_002",
+    "question": "What is the largest continent by area?",
+    "answer": "Asia.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_003",
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_004",
+    "question": "What is the largest ocean on Earth?",
+    "answer": "The Pacific Ocean.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_005",
+    "question": "What is the longest river in the world?",
+    "answer": "The Nile.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_006",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_007",
+    "question": "How many continents are there on Earth?",
+    "answer": "Seven.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_008",
+    "question": "What is the capital of Brazil?",
+    "answer": "Brasília.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_009",
+    "question": "What is the most populous country in the world?",
+    "answer": "China.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_010",
+    "question": "What is the capital of the United States?",
+    "answer": "Washington, D.C.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_011",
+    "question": "What is the smallest country in the world by area?",
+    "answer": "Vatican City.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_012",
+    "question": "What is the capital of Canada?",
+    "answer": "Ottawa.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_013",
+    "question": "What is the largest hot desert in the world?",
+    "answer": "The Sahara Desert.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_014",
+    "question": "What is the capital of Germany?",
+    "answer": "Berlin.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_015",
+    "question": "What is the capital of Italy?",
+    "answer": "Rome.",
+    "category": "geografia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "geo_en_016",
+    "question": "What is the capital of Argentina?",
+    "answer": "Buenos Aires.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_017",
+    "question": "What is the highest mountain in the world?",
+    "answer": "Mount Everest.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_018",
+    "question": "What is the capital of India?",
+    "answer": "New Delhi.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_019",
+    "question": "Which country does the Amazon River flow through the most?",
+    "answer": "Brazil.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_020",
+    "question": "What is the capital of Egypt?",
+    "answer": "Cairo.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_021",
+    "question": "What is the longest river in Europe?",
+    "answer": "The Volga River.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_022",
+    "question": "What is the administrative capital of South Africa?",
+    "answer": "Pretoria.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_023",
+    "question": "What sea separates Europe from Africa at their closest point?",
+    "answer": "The Mediterranean Sea.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_024",
+    "question": "What is the capital of China?",
+    "answer": "Beijing.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_025",
+    "question": "What is the largest country in the world by land area?",
+    "answer": "Russia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_026",
+    "question": "What is the capital of Mexico?",
+    "answer": "Mexico City.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_027",
+    "question": "What is the capital of Kenya?",
+    "answer": "Nairobi.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_028",
+    "question": "What is the largest lake in Africa?",
+    "answer": "Lake Victoria.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_029",
+    "question": "What is the capital of Turkey?",
+    "answer": "Ankara.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_030",
+    "question": "What is the tallest waterfall in the world by height?",
+    "answer": "Angel Falls, in Venezuela.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_031",
+    "question": "What is the capital of Saudi Arabia?",
+    "answer": "Riyadh.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_032",
+    "question": "How many countries are there in Africa?",
+    "answer": "54.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_033",
+    "question": "What is the capital of Thailand?",
+    "answer": "Bangkok.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_034",
+    "question": "What is the deepest lake in the world?",
+    "answer": "Lake Baikal, in Russia.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_035",
+    "question": "What is the capital of Peru?",
+    "answer": "Lima.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_036",
+    "question": "What is the largest island in the world?",
+    "answer": "Greenland.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_037",
+    "question": "What is the capital of Nigeria?",
+    "answer": "Abuja.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_038",
+    "question": "What is the capital of Pakistan?",
+    "answer": "Islamabad.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_039",
+    "question": "What ocean borders South America to the east?",
+    "answer": "The Atlantic Ocean.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_040",
+    "question": "What is the capital of South Korea?",
+    "answer": "Seoul.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_041",
+    "question": "What is the capital of Poland?",
+    "answer": "Warsaw.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_042",
+    "question": "What is the largest country in South America?",
+    "answer": "Brazil.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_043",
+    "question": "What is the capital of Iran?",
+    "answer": "Tehran.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_044",
+    "question": "What mountain range forms the boundary between Europe and Asia in Russia?",
+    "answer": "The Ural Mountains.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_045",
+    "question": "What is the capital of Colombia?",
+    "answer": "Bogotá.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_046",
+    "question": "What is the capital of Portugal?",
+    "answer": "Lisbon.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_047",
+    "question": "What is the capital of the Netherlands?",
+    "answer": "Amsterdam.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_048",
+    "question": "What is the capital of Sweden?",
+    "answer": "Stockholm.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_049",
+    "question": "What is the capital of Ukraine?",
+    "answer": "Kyiv.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_050",
+    "question": "What is the capital of Vietnam?",
+    "answer": "Hanoi.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_051",
+    "question": "What is the capital of Morocco?",
+    "answer": "Rabat.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_052",
+    "question": "What is the capital of Chile?",
+    "answer": "Santiago.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_053",
+    "question": "What is the capital of New Zealand?",
+    "answer": "Wellington.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_054",
+    "question": "What is the longest mountain range in the world?",
+    "answer": "The Andes.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_055",
+    "question": "What is the capital of Bangladesh?",
+    "answer": "Dhaka.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_056",
+    "question": "What ocean lies between Africa and Australia?",
+    "answer": "The Indian Ocean.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_057",
+    "question": "What is the capital of Ethiopia?",
+    "answer": "Addis Ababa.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_058",
+    "question": "What is the capital of the Philippines?",
+    "answer": "Manila.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_059",
+    "question": "What is the world's smallest ocean?",
+    "answer": "The Arctic Ocean.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_060",
+    "question": "What is the capital of Venezuela?",
+    "answer": "Caracas.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_061",
+    "question": "Which country has the most lakes in the world?",
+    "answer": "Canada.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_062",
+    "question": "What is the capital of Cuba?",
+    "answer": "Havana.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_063",
+    "question": "What is the capital of Ghana?",
+    "answer": "Accra.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_064",
+    "question": "What is the capital of Indonesia?",
+    "answer": "Jakarta.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_065",
+    "question": "What is the name of the strait between Alaska and Russia?",
+    "answer": "The Bering Strait.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_066",
+    "question": "What is the capital of Romania?",
+    "answer": "Bucharest.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_067",
+    "question": "What is the capital of Algeria?",
+    "answer": "Algiers.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_068",
+    "question": "What is the capital of Kazakhstan?",
+    "answer": "Astana.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_069",
+    "question": "What is the highest plateau in the world?",
+    "answer": "The Tibetan Plateau.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_070",
+    "question": "What is the capital of Iraq?",
+    "answer": "Baghdad.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_071",
+    "question": "What is the isthmus that connects North and South America?",
+    "answer": "The Isthmus of Panama.",
+    "category": "geografia",
+    "difficulty": "media"
+  },
+  {
+    "id": "geo_en_072",
+    "question": "What is the capital of Bhutan?",
+    "answer": "Thimphu.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_073",
+    "question": "What is the world's largest archipelago by number of islands?",
+    "answer": "Indonesia.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_074",
+    "question": "What is the capital of Burkina Faso?",
+    "answer": "Ouagadougou.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_075",
+    "question": "What is the deepest point in the ocean?",
+    "answer": "Challenger Deep, in the Mariana Trench.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_076",
+    "question": "What is the capital of Kyrgyzstan?",
+    "answer": "Bishkek.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_077",
+    "question": "What is the capital of Vanuatu?",
+    "answer": "Port Vila.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_078",
+    "question": "What is the largest lake in North America?",
+    "answer": "Lake Superior.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_079",
+    "question": "What is the capital of Laos?",
+    "answer": "Vientiane.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_080",
+    "question": "What is the driest non-polar desert in the world?",
+    "answer": "The Atacama Desert.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_081",
+    "question": "What is the capital of Eritrea?",
+    "answer": "Asmara.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_082",
+    "question": "Which African country has the Skeleton Coast?",
+    "answer": "Namibia.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_083",
+    "question": "What is the capital of Djibouti?",
+    "answer": "Djibouti City.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_084",
+    "question": "What is the capital of Papua New Guinea?",
+    "answer": "Port Moresby.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_085",
+    "question": "What is the name of the world's largest coral reef system?",
+    "answer": "The Great Barrier Reef.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_086",
+    "question": "What is the capital of Turkmenistan?",
+    "answer": "Ashgabat.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_087",
+    "question": "What is the capital of Tajikistan?",
+    "answer": "Dushanbe.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_088",
+    "question": "What body of water lies between Sweden and Finland?",
+    "answer": "The Gulf of Bothnia.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_089",
+    "question": "What is the capital of the Solomon Islands?",
+    "answer": "Honiara.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_090",
+    "question": "Which country has the most time zones in the world?",
+    "answer": "France.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_091",
+    "question": "What is the capital of Suriname?",
+    "answer": "Paramaribo.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_092",
+    "question": "What is the world's highest navigable lake?",
+    "answer": "Lake Titicaca, on the border of Peru and Bolivia.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_093",
+    "question": "What is the capital of Chad?",
+    "answer": "N'Djamena.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_094",
+    "question": "What is the second longest river in the world?",
+    "answer": "The Amazon River.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_095",
+    "question": "What is the capital of the Federated States of Micronesia?",
+    "answer": "Palikir.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_096",
+    "question": "What natural feature forms the border between Zimbabwe and Zambia?",
+    "answer": "The Zambezi River, with Victoria Falls.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_097",
+    "question": "What is the capital of Comoros?",
+    "answer": "Moroni.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_098",
+    "question": "What is the name of the strait separating the North and South Islands of New Zealand?",
+    "answer": "Cook Strait.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_099",
+    "question": "What is the capital of Equatorial Guinea?",
+    "answer": "Malabo.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_100",
+    "question": "What landlocked country is completely surrounded by South Africa?",
+    "answer": "Lesotho.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "geo_en_101",
+    "question": "What is the name of the large region covering northern Canada and parts of Russia with permafrost?",
+    "answer": "The tundra.",
+    "category": "geografia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_001",
+    "question": "In what year did World War II end?",
+    "answer": "1945.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_002",
+    "question": "Who was the first President of the United States?",
+    "answer": "George Washington.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_003",
+    "question": "In what year did the Berlin Wall fall?",
+    "answer": "1989.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_004",
+    "question": "What civilization built the pyramids of Giza?",
+    "answer": "The ancient Egyptians.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_005",
+    "question": "Who was the first man to walk on the Moon?",
+    "answer": "Neil Armstrong.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_006",
+    "question": "In what year did Columbus reach the Americas?",
+    "answer": "1492.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_007",
+    "question": "What war was fought between the North and South of the United States?",
+    "answer": "The American Civil War.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_008",
+    "question": "In what year did World War I begin?",
+    "answer": "1914.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_009",
+    "question": "What ship sank on its maiden voyage in 1912?",
+    "answer": "The Titanic.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_010",
+    "question": "What country did Napoleon Bonaparte rule?",
+    "answer": "France.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_011",
+    "question": "Who was Cleopatra?",
+    "answer": "The last active pharaoh of ancient Egypt.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_012",
+    "question": "In what year did the French Revolution begin?",
+    "answer": "1789.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_013",
+    "question": "What civilization built the Colosseum in Rome?",
+    "answer": "The Romans.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_014",
+    "question": "What wall did the Roman emperor Hadrian build in Britain?",
+    "answer": "Hadrian's Wall.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_015",
+    "question": "What empire was Julius Caesar a part of?",
+    "answer": "The Roman Empire.",
+    "category": "historia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "his_en_016",
+    "question": "In what year was the Magna Carta signed?",
+    "answer": "1215.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_017",
+    "question": "Who was the first Emperor of China?",
+    "answer": "Qin Shi Huang.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_018",
+    "question": "What civilization built Machu Picchu?",
+    "answer": "The Inca.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_019",
+    "question": "What was the first artificial satellite launched into space?",
+    "answer": "Sputnik 1, launched by the Soviet Union in 1957.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_020",
+    "question": "In what year did the Russian Revolution take place?",
+    "answer": "1917.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_021",
+    "question": "What event triggered World War I?",
+    "answer": "The assassination of Archduke Franz Ferdinand of Austria.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_022",
+    "question": "What was the ancient trading network connecting Asia and Europe?",
+    "answer": "The Silk Road.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_023",
+    "question": "In what year was the United Nations founded?",
+    "answer": "1945.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_024",
+    "question": "Who wrote the Communist Manifesto?",
+    "answer": "Karl Marx and Friedrich Engels.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_025",
+    "question": "What empire was the largest in history by land area?",
+    "answer": "The Mongol Empire.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_026",
+    "question": "What was the code name for the D-Day landings in Normandy?",
+    "answer": "Operation Overlord.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_027",
+    "question": "In what year did India gain independence from Britain?",
+    "answer": "1947.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_028",
+    "question": "What ancient city was buried by the eruption of Mount Vesuvius in 79 AD?",
+    "answer": "Pompeii.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_029",
+    "question": "Who is considered the first Prime Minister of Great Britain?",
+    "answer": "Robert Walpole.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_030",
+    "question": "What treaty officially ended World War I?",
+    "answer": "The Treaty of Versailles.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_031",
+    "question": "What country was Genghis Khan from?",
+    "answer": "Mongolia.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_032",
+    "question": "Who was Mahatma Gandhi?",
+    "answer": "The leader of India's independence movement, known for nonviolent resistance.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_033",
+    "question": "What was apartheid?",
+    "answer": "A system of racial segregation enforced in South Africa from 1948 to 1991.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_034",
+    "question": "In what year did the Soviet Union collapse?",
+    "answer": "1991.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_035",
+    "question": "What was the Black Death?",
+    "answer": "A devastating plague pandemic that killed tens of millions in 14th-century Europe.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_036",
+    "question": "In what year was the American Declaration of Independence signed?",
+    "answer": "1776.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_037",
+    "question": "Who was Catherine the Great?",
+    "answer": "Empress of Russia who greatly expanded the empire and modernized the country in the 18th century.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_038",
+    "question": "What was the Manhattan Project?",
+    "answer": "The secret US program to develop atomic weapons during World War II.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_039",
+    "question": "Which Viking explorer is credited with reaching North America around 1000 AD?",
+    "answer": "Leif Erikson.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_040",
+    "question": "In what year did Nelson Mandela become President of South Africa?",
+    "answer": "1994.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_041",
+    "question": "Who was the first female Prime Minister of the United Kingdom?",
+    "answer": "Margaret Thatcher.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_042",
+    "question": "In what year was the Eiffel Tower completed?",
+    "answer": "1889.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_043",
+    "question": "Who invented the printing press with movable type?",
+    "answer": "Johannes Gutenberg.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_044",
+    "question": "What was the Boston Tea Party?",
+    "answer": "A 1773 colonial protest in which Americans dumped British tea into Boston Harbor to oppose taxation.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_045",
+    "question": "Who was Mao Zedong?",
+    "answer": "The founding leader of the People's Republic of China.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_046",
+    "question": "What was the Hundred Years' War?",
+    "answer": "A series of conflicts between England and France lasting from 1337 to 1453.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_047",
+    "question": "Who was Spartacus?",
+    "answer": "A former gladiator and slave who led a major uprising against the Roman Republic.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_048",
+    "question": "In what year did the Battle of Hastings take place?",
+    "answer": "1066.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_049",
+    "question": "What was the Cold War?",
+    "answer": "A period of geopolitical tension between the United States and the Soviet Union from roughly 1947 to 1991.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_050",
+    "question": "In what year did the Cuban Missile Crisis occur?",
+    "answer": "1962.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_051",
+    "question": "Who was Simón Bolívar?",
+    "answer": "A South American military leader who liberated several countries from Spanish colonial rule.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_052",
+    "question": "What was the Marshall Plan?",
+    "answer": "A US economic aid program to help rebuild Western Europe after World War II.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_053",
+    "question": "Who was Martin Luther King Jr.?",
+    "answer": "An American civil rights leader who advocated for racial equality through nonviolent protest.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_054",
+    "question": "What civilization is credited with first developing writing?",
+    "answer": "The Sumerians of ancient Mesopotamia.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_055",
+    "question": "Who was Joan of Arc?",
+    "answer": "A French heroine and military leader who helped France during the Hundred Years' War before being executed in 1431.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_056",
+    "question": "What was the Meiji Restoration in Japan?",
+    "answer": "A 19th-century transformation that rapidly modernized Japan and restored imperial power.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_057",
+    "question": "Who was Abraham Lincoln?",
+    "answer": "The 16th President of the United States, who led the country through the Civil War and abolished slavery.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_058",
+    "question": "What was the significance of the Nuremberg Trials?",
+    "answer": "They were the first international tribunals to hold war criminals accountable after World War II.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_059",
+    "question": "What was the purpose of the Berlin Airlift of 1948-1949?",
+    "answer": "To supply West Berlin after the Soviet Union blockaded the city.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_060",
+    "question": "Who was Atatürk?",
+    "answer": "Mustafa Kemal Atatürk, the founder and first president of the Republic of Turkey.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_061",
+    "question": "Who was the first Emperor of the Roman Empire?",
+    "answer": "Augustus Caesar.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_062",
+    "question": "What was the Trail of Tears?",
+    "answer": "The forced relocation of Native American nations by the US government in the 1830s, during which thousands died.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_063",
+    "question": "Who was Sun Yat-sen?",
+    "answer": "The founding father of the Republic of China.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_064",
+    "question": "What was the Scramble for Africa?",
+    "answer": "The rapid colonization of nearly all of Africa by European powers in the late 19th century.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_065",
+    "question": "In what year did the Ottoman Empire officially dissolve?",
+    "answer": "1922.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_066",
+    "question": "Who was Toussaint Louverture?",
+    "answer": "The leader of the Haitian Revolution, which resulted in the first Black republic.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_067",
+    "question": "What was the first country to grant women the right to vote?",
+    "answer": "New Zealand, in 1893.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_068",
+    "question": "What year did the Korean War end?",
+    "answer": "1953.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_069",
+    "question": "What was the Great Wall of China primarily built for?",
+    "answer": "Defense against invasions from the north.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_070",
+    "question": "What year did South Africa hold its first fully democratic elections?",
+    "answer": "1994.",
+    "category": "historia",
+    "difficulty": "media"
+  },
+  {
+    "id": "his_en_071",
+    "question": "What was the Peloponnesian War?",
+    "answer": "A devastating conflict between Athens and Sparta from 431 to 404 BC that ended Athenian dominance in Greece.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_072",
+    "question": "Who was the last Aztec emperor?",
+    "answer": "Cuauhtémoc.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_073",
+    "question": "In what year was Carthage destroyed by Rome?",
+    "answer": "146 BC.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_074",
+    "question": "Who was Hammurabi?",
+    "answer": "A Babylonian king known for creating one of the earliest written legal codes, around 1754 BC.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_075",
+    "question": "What was the Thirty Years' War?",
+    "answer": "A devastating European conflict from 1618 to 1648, fought mainly in Central Europe over religion and political power.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_076",
+    "question": "Who was Suleiman the Magnificent?",
+    "answer": "The Ottoman sultan who ruled during the empire's peak power in the 16th century.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_077",
+    "question": "What was the Taiping Rebellion?",
+    "answer": "A massive civil war in mid-19th century China that resulted in tens of millions of deaths.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_078",
+    "question": "Who was Tokugawa Ieyasu?",
+    "answer": "The founder of the Tokugawa shogunate that ruled Japan for over 250 years until 1868.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_079",
+    "question": "What was the Congress of Vienna?",
+    "answer": "A conference of European powers in 1814-1815 that redrew European borders after the Napoleonic Wars.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_080",
+    "question": "Who was Ramesses II?",
+    "answer": "An ancient Egyptian pharaoh known for his military campaigns, diplomatic treaties, and monumental building projects.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_081",
+    "question": "What was the Partition of India?",
+    "answer": "The 1947 division of British India into the independent nations of India and Pakistan, accompanied by massive displacement and violence.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_082",
+    "question": "What was the Defenestration of Prague?",
+    "answer": "The 1618 act of throwing royal officials from a window in Prague, which helped spark the Thirty Years' War.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_083",
+    "question": "What empire did Timur, also known as Tamerlane, establish?",
+    "answer": "The Timurid Empire, centered in Central Asia.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_084",
+    "question": "What was the significance of the Battle of Adrianople in 378 AD?",
+    "answer": "The Roman army was defeated by the Visigoths, marking a turning point in Rome's decline.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_085",
+    "question": "In what year did the Protestant Reformation begin?",
+    "answer": "1517, when Martin Luther published his Ninety-Five Theses.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_086",
+    "question": "What was the Boxer Rebellion?",
+    "answer": "A Chinese uprising in 1900 against foreign influence and Christian missionaries, suppressed by an international coalition.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_087",
+    "question": "What was the War of the Roses?",
+    "answer": "A series of civil wars in 15th-century England between the houses of Lancaster and York for the English throne.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_088",
+    "question": "What were the Punic Wars?",
+    "answer": "Three wars fought between Rome and Carthage between 264 and 146 BC, ending in the destruction of Carthage.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_089",
+    "question": "What was the significance of the Battle of Tours in 732 AD?",
+    "answer": "Charles Martel stopped the Muslim advance into Western Europe, preserving Frankish Christian territories.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_090",
+    "question": "Who was Sundiata Keita?",
+    "answer": "The founder of the Mali Empire in West Africa in the 13th century.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_091",
+    "question": "What was the Night of the Long Knives?",
+    "answer": "A 1934 purge in which the Nazi regime killed political rivals within its own ranks.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_092",
+    "question": "Who was Pachacuti?",
+    "answer": "The Inca ruler who transformed a small kingdom into the vast Inca Empire in the 15th century.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_093",
+    "question": "Who was Nzinga of Ndongo?",
+    "answer": "A 17th-century African queen who led fierce resistance against Portuguese colonization in present-day Angola.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_094",
+    "question": "What was the significance of the Edict of Milan in 313 AD?",
+    "answer": "It granted religious tolerance throughout the Roman Empire, ending persecution of Christians.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_095",
+    "question": "Who was Shaka Zulu?",
+    "answer": "The founder and king of the Zulu Kingdom in southern Africa in the early 19th century.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_096",
+    "question": "What was the Opium War between China and Britain about?",
+    "answer": "Britain's insistence on maintaining the lucrative opium trade that China sought to ban, leading to British military intervention.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_097",
+    "question": "What was the Byzantine Empire?",
+    "answer": "The eastern continuation of the Roman Empire, centered in Constantinople, which lasted until 1453.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_098",
+    "question": "Who was Mary I of England, also known as Bloody Mary?",
+    "answer": "The first queen regnant of England, known for her violent persecution of Protestants.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_099",
+    "question": "What was the significance of the first modern Olympic Games?",
+    "answer": "They were held in Athens in 1896, reviving the ancient Greek tradition and launching the modern Olympic movement.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "his_en_100",
+    "question": "What was the Khmer Rouge?",
+    "answer": "A genocidal communist regime that ruled Cambodia from 1975 to 1979, responsible for the deaths of up to two million people.",
+    "category": "historia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_001",
+    "question": "What is the chemical formula for water?",
+    "answer": "H₂O.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_002",
+    "question": "How many planets are in our solar system?",
+    "answer": "Eight.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_003",
+    "question": "What gas do plants absorb from the atmosphere during photosynthesis?",
+    "answer": "Carbon dioxide (CO₂).",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_004",
+    "question": "What is the powerhouse of the cell?",
+    "answer": "The mitochondria.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_005",
+    "question": "What is the boiling point of water at sea level?",
+    "answer": "100°C (212°F).",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_006",
+    "question": "What force keeps planets in orbit around the Sun?",
+    "answer": "Gravity.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_007",
+    "question": "What is the most abundant gas in Earth's atmosphere?",
+    "answer": "Nitrogen.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_008",
+    "question": "Who discovered penicillin?",
+    "answer": "Alexander Fleming.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_009",
+    "question": "What is the atomic number of hydrogen?",
+    "answer": "1.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_010",
+    "question": "What planet is known as the Red Planet?",
+    "answer": "Mars.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_011",
+    "question": "What does DNA stand for?",
+    "answer": "Deoxyribonucleic acid.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_012",
+    "question": "Approximately how fast does light travel in a vacuum?",
+    "answer": "About 300,000 km/s.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_013",
+    "question": "What does the Richter scale measure?",
+    "answer": "The magnitude of earthquakes.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_014",
+    "question": "What is photosynthesis?",
+    "answer": "The process by which plants use sunlight, water, and CO₂ to produce food and oxygen.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_015",
+    "question": "How many bones are in the adult human body?",
+    "answer": "206.",
+    "category": "ciencia",
+    "difficulty": "facil"
+  },
+  {
+    "id": "sci_en_016",
+    "question": "What is Newton's first law of motion?",
+    "answer": "An object at rest stays at rest, and an object in motion stays in motion, unless acted upon by an external force.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_017",
+    "question": "What is a black hole?",
+    "answer": "A region of space where gravity is so strong that nothing, not even light, can escape.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_018",
+    "question": "What does the Heisenberg uncertainty principle state?",
+    "answer": "It is impossible to simultaneously know the exact position and exact momentum of a particle.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_019",
+    "question": "What is the half-life of carbon-14?",
+    "answer": "Approximately 5,730 years.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_020",
+    "question": "What is the theory of plate tectonics?",
+    "answer": "The theory that Earth's outer shell is divided into large plates that move slowly over the mantle.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_021",
+    "question": "What is an isotope?",
+    "answer": "An atom of an element with the same number of protons but a different number of neutrons.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_022",
+    "question": "What is quantum entanglement?",
+    "answer": "A phenomenon where two particles are correlated so that measuring one instantly affects the other, regardless of distance.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_023",
+    "question": "What is the greenhouse effect?",
+    "answer": "The warming of Earth's surface because atmospheric gases trap outgoing heat radiation.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_024",
+    "question": "Who developed the germ theory of disease?",
+    "answer": "Louis Pasteur and Robert Koch.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_025",
+    "question": "What is the Krebs cycle?",
+    "answer": "A series of chemical reactions in the cell used to generate energy from carbohydrates, fats, and proteins.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_026",
+    "question": "What is the main structural difference between DNA and RNA?",
+    "answer": "DNA is double-stranded and contains deoxyribose; RNA is typically single-stranded and contains ribose.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_027",
+    "question": "What is a neutron star?",
+    "answer": "The dense remnant of a massive star after it explodes in a supernova, composed mostly of neutrons.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_028",
+    "question": "What does Pascal's principle state?",
+    "answer": "Pressure applied to an enclosed fluid is transmitted equally in all directions.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_029",
+    "question": "What element has the chemical symbol Fe?",
+    "answer": "Iron.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_030",
+    "question": "What is the Doppler effect?",
+    "answer": "The change in frequency of a wave as its source moves relative to an observer.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_031",
+    "question": "Who formulated the theory of general relativity?",
+    "answer": "Albert Einstein.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_032",
+    "question": "What is osmosis?",
+    "answer": "The movement of water through a semi-permeable membrane from a region of low to high solute concentration.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_033",
+    "question": "What is a catalyst?",
+    "answer": "A substance that speeds up a chemical reaction without being consumed in the process.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_034",
+    "question": "What is entropy?",
+    "answer": "A measure of the disorder or randomness in a thermodynamic system.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_035",
+    "question": "What is the key difference between aerobic and anaerobic respiration?",
+    "answer": "Aerobic respiration requires oxygen; anaerobic respiration does not.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_036",
+    "question": "What is the electromagnetic spectrum?",
+    "answer": "The complete range of all types of electromagnetic radiation, from radio waves to gamma rays.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_037",
+    "question": "What is absolute zero?",
+    "answer": "The lowest possible temperature, -273.15°C or 0 Kelvin, at which particles have minimum thermal motion.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_038",
+    "question": "What is natural selection?",
+    "answer": "The process by which organisms with traits better suited to their environment survive and reproduce more successfully.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_039",
+    "question": "What is the ozone layer?",
+    "answer": "A region of Earth's stratosphere that absorbs most of the Sun's harmful ultraviolet radiation.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_040",
+    "question": "What is terminal velocity?",
+    "answer": "The constant speed a falling object reaches when air resistance equals the gravitational pull.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_041",
+    "question": "What does the pH scale measure?",
+    "answer": "The acidity or alkalinity of a solution, ranging from 0 (most acidic) to 14 (most alkaline).",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_042",
+    "question": "What is CRISPR-Cas9?",
+    "answer": "A gene-editing technology that allows precise modifications to DNA sequences in living organisms.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_043",
+    "question": "What is the Coriolis effect?",
+    "answer": "The apparent deflection of moving objects caused by Earth's rotation, which influences wind and ocean current patterns.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_044",
+    "question": "What is homeostasis?",
+    "answer": "The ability of an organism to maintain stable internal conditions despite changes in the external environment.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_045",
+    "question": "What is the difference between nuclear fission and fusion?",
+    "answer": "Fission splits a heavy atomic nucleus to release energy; fusion combines light nuclei into a heavier one, also releasing energy.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_046",
+    "question": "What is epigenetics?",
+    "answer": "The study of heritable changes in gene expression that do not involve changes to the underlying DNA sequence.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_047",
+    "question": "What is the Big Bang theory?",
+    "answer": "The theory that the universe began from an extremely hot, dense singularity and has been expanding for about 13.8 billion years.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_048",
+    "question": "What does Mendel's law of segregation state?",
+    "answer": "Each organism has two alleles for each trait, and these separate during gamete formation so each gamete carries one allele.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_049",
+    "question": "Who is credited with inventing the telephone?",
+    "answer": "Alexander Graham Bell.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_050",
+    "question": "What is dark matter?",
+    "answer": "A hypothetical form of matter that does not interact with light but is inferred to make up most of the universe's mass.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_051",
+    "question": "What does the Bernoulli principle state?",
+    "answer": "As the speed of a fluid increases, its pressure decreases.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_052",
+    "question": "What is a polymer?",
+    "answer": "A large molecule made up of many repeating smaller units called monomers, such as plastics or proteins.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_053",
+    "question": "What is the standard model in particle physics?",
+    "answer": "A theory describing the fundamental particles and forces of the universe, excluding gravity.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_054",
+    "question": "What is a supernova?",
+    "answer": "A violent stellar explosion that marks the death of a massive star.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_055",
+    "question": "What is the law of conservation of energy?",
+    "answer": "Energy cannot be created or destroyed; it can only be transformed from one form to another.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_056",
+    "question": "What is a quasar?",
+    "answer": "An extremely luminous active galactic nucleus powered by accretion onto a supermassive black hole.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_057",
+    "question": "What is RNA interference?",
+    "answer": "A biological mechanism in which small RNA molecules inhibit gene expression by degrading messenger RNA.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_058",
+    "question": "What is the main difference between a prokaryote and a eukaryote?",
+    "answer": "Prokaryotes lack a membrane-bound nucleus; eukaryotes have a nucleus and membrane-bound organelles.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_059",
+    "question": "What is a semiconductor?",
+    "answer": "A material with electrical conductivity between that of a conductor and an insulator, fundamental to electronics.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_060",
+    "question": "What is the photoelectric effect?",
+    "answer": "The emission of electrons from a material when light of sufficient frequency strikes it.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_061",
+    "question": "What is tectonic plate subduction?",
+    "answer": "The process by which one tectonic plate slides beneath another and sinks into the Earth's mantle.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_062",
+    "question": "What is a prion?",
+    "answer": "A misfolded protein that induces other proteins to misfold, causing fatal neurodegenerative diseases.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_063",
+    "question": "What is the Fibonacci sequence?",
+    "answer": "A sequence where each number is the sum of the two preceding ones: 0, 1, 1, 2, 3, 5, 8, 13...",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_064",
+    "question": "What is a vaccine?",
+    "answer": "A biological preparation that trains the immune system to recognize and fight a specific pathogen.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_065",
+    "question": "What is the Pauli exclusion principle?",
+    "answer": "No two identical fermions can occupy the same quantum state at the same time.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_066",
+    "question": "What is allosteric regulation in enzymes?",
+    "answer": "Regulation of enzyme activity by a molecule binding to a site other than the active site, changing the enzyme's shape and function.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_067",
+    "question": "What is the difference between accuracy and precision in measurement?",
+    "answer": "Accuracy is how close a measurement is to the true value; precision is how consistent repeated measurements are.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_068",
+    "question": "What is the Crick-Watson model of DNA?",
+    "answer": "The double helix model of DNA structure proposed by Francis Crick and James Watson in 1953.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_069",
+    "question": "What is the concept of spacetime?",
+    "answer": "A four-dimensional continuum combining three spatial dimensions with time, as described in Einstein's relativity.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_070",
+    "question": "What type of bond holds the two strands of a DNA double helix together?",
+    "answer": "Hydrogen bonds between complementary base pairs.",
+    "category": "ciencia",
+    "difficulty": "media"
+  },
+  {
+    "id": "sci_en_071",
+    "question": "What is quantum chromodynamics?",
+    "answer": "The theory describing the strong nuclear force that binds quarks together inside protons and neutrons.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_072",
+    "question": "What is the Chandrasekhar limit?",
+    "answer": "The maximum mass (~1.4 solar masses) a white dwarf can have without collapsing into a neutron star or black hole.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_073",
+    "question": "What is the Nernst equation used for in electrochemistry?",
+    "answer": "To calculate the electrode potential of a half-cell as a function of ion concentrations.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_074",
+    "question": "What is the Lorentz transformation?",
+    "answer": "Equations relating the space and time coordinates of two observers moving at constant velocity relative to each other.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_075",
+    "question": "What is proteomics?",
+    "answer": "The large-scale study of the entire complement of proteins expressed by a genome, cell, or organism.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_076",
+    "question": "What is the Drake equation?",
+    "answer": "A probabilistic formula estimating the number of active, communicating extraterrestrial civilizations in the Milky Way.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_077",
+    "question": "What is the Mpemba effect?",
+    "answer": "The observed phenomenon where hot water can under certain conditions freeze faster than cold water.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_078",
+    "question": "What is the Schwarzschild radius?",
+    "answer": "The critical radius below which an object of given mass would form a black hole.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_079",
+    "question": "What is chirality in chemistry?",
+    "answer": "The property of a molecule that is non-superimposable on its mirror image, like left and right hands.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_080",
+    "question": "What is the Hayflick limit?",
+    "answer": "The number of times a normal human somatic cell can divide before entering permanent senescence, roughly 50-70 times.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_081",
+    "question": "What was the 1927 Solvay Conference notable for?",
+    "answer": "A landmark gathering of the world's leading physicists to debate quantum mechanics, featuring the Einstein-Bohr debates.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_082",
+    "question": "What distinguishes a longitudinal wave from a transverse wave?",
+    "answer": "In longitudinal waves the medium vibrates parallel to wave propagation; in transverse waves, perpendicular to it.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_083",
+    "question": "What is a Dyson sphere?",
+    "answer": "A hypothetical megastructure built around a star to capture all of its energy output.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_084",
+    "question": "What is the anthropic principle?",
+    "answer": "The philosophical observation that the universe's physical constants appear fine-tuned to allow the existence of observers.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_085",
+    "question": "What is the Hubble constant?",
+    "answer": "The rate of expansion of the universe, currently measured at roughly 70 km/s per megaparsec.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_086",
+    "question": "What is a neutrino?",
+    "answer": "An elementary particle with near-zero mass and no electric charge that interacts only via the weak force and gravity.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_087",
+    "question": "What did the Stern-Gerlach experiment demonstrate?",
+    "answer": "That the angular momentum of silver atoms is quantized, providing early evidence for quantum spin.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_088",
+    "question": "What is the P vs NP problem in computer science?",
+    "answer": "An unsolved question of whether every problem whose solution can be quickly verified can also be quickly solved.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_089",
+    "question": "What is the difference between a fermion and a boson?",
+    "answer": "Fermions have half-integer spin and obey the Pauli exclusion principle; bosons have integer spin and do not.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_090",
+    "question": "What is the Casimir effect?",
+    "answer": "A tiny attractive force between two uncharged parallel conducting plates arising from quantum vacuum fluctuations.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_091",
+    "question": "What does Hardy-Weinberg equilibrium describe?",
+    "answer": "A state where allele and genotype frequencies remain constant across generations in a non-evolving population.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_092",
+    "question": "What is the Compton effect?",
+    "answer": "The increase in wavelength of X-rays or gamma rays after scattering off electrons, demonstrating the particle nature of light.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_093",
+    "question": "What is abiogenesis?",
+    "answer": "The natural process by which life arose from non-living matter on the early Earth.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_094",
+    "question": "What distinguishes special relativity from general relativity?",
+    "answer": "Special relativity applies to uniform motion; general relativity extends this to include gravity and acceleration.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_095",
+    "question": "What is the cosmic microwave background radiation?",
+    "answer": "Thermal radiation pervading the universe, the afterglow of the Big Bang from about 380,000 years after the event.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_096",
+    "question": "What is a magnetar?",
+    "answer": "A type of neutron star with an extraordinarily strong magnetic field, the most powerful known in the universe.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_097",
+    "question": "What is quantum tunneling?",
+    "answer": "The quantum mechanical phenomenon where a particle passes through a potential energy barrier it could not classically overcome.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_098",
+    "question": "What is the Monod equation in microbiology?",
+    "answer": "A model relating microbial growth rate to substrate concentration, analogous to the Michaelis-Menten equation.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_099",
+    "question": "What is the concept of negentropy in biology?",
+    "answer": "The idea that living organisms maintain low entropy by consuming energy, making themselves locally more ordered than their surroundings.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "sci_en_100",
+    "question": "What is the significance of the Higgs boson?",
+    "answer": "It is the particle associated with the Higgs field, which gives other fundamental particles their mass.",
+    "category": "ciencia",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_001",
+    "question": "Who wrote Romeo and Juliet?",
+    "answer": "William Shakespeare.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_002",
+    "question": "Who painted the ceiling of the Sistine Chapel?",
+    "answer": "Michelangelo.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_003",
+    "question": "What is the title of the first Harry Potter book?",
+    "answer": "Harry Potter and the Philosopher's Stone.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_004",
+    "question": "Who wrote Don Quixote?",
+    "answer": "Miguel de Cervantes.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_005",
+    "question": "Who is the author of The Odyssey?",
+    "answer": "Homer.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_006",
+    "question": "What artistic movement was Salvador Dalí associated with?",
+    "answer": "Surrealism.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_007",
+    "question": "Who wrote 1984?",
+    "answer": "George Orwell.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_008",
+    "question": "Who wrote Pride and Prejudice?",
+    "answer": "Jane Austen.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_009",
+    "question": "What is impressionism in art?",
+    "answer": "An art style focused on capturing fleeting light and color impressions rather than precise detail, developed in 19th-century France.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_010",
+    "question": "Who wrote The Great Gatsby?",
+    "answer": "F. Scott Fitzgerald.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_011",
+    "question": "Who wrote Hamlet?",
+    "answer": "William Shakespeare.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_012",
+    "question": "Who painted the Mona Lisa?",
+    "answer": "Leonardo da Vinci.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_013",
+    "question": "Who wrote Frankenstein?",
+    "answer": "Mary Shelley.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_014",
+    "question": "What is the name of the famous opera house in Sydney, Australia?",
+    "answer": "The Sydney Opera House.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_015",
+    "question": "What instrument does a violinist play?",
+    "answer": "The violin.",
+    "category": "arte_literatura",
+    "difficulty": "facil"
+  },
+  {
+    "id": "art_en_016",
+    "question": "What is the Baroque period in music?",
+    "answer": "A musical era of the 17th and early 18th centuries, characterised by ornate style, counterpoint, and composers like Bach and Handel.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_017",
+    "question": "Who wrote Crime and Punishment?",
+    "answer": "Fyodor Dostoevsky.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_018",
+    "question": "What is magical realism in literature?",
+    "answer": "A style in which fantastical or supernatural elements appear naturally within an otherwise realistic setting.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_019",
+    "question": "Who composed the Ninth Symphony?",
+    "answer": "Ludwig van Beethoven.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_020",
+    "question": "What is cubism?",
+    "answer": "An early-20th-century art movement that depicts subjects from multiple viewpoints simultaneously, pioneered by Picasso and Braque.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_021",
+    "question": "Who wrote the Divine Comedy?",
+    "answer": "Dante Alighieri.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_022",
+    "question": "What is haiku?",
+    "answer": "A traditional form of Japanese poetry consisting of three lines with 5, 7, and 5 syllables respectively.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_023",
+    "question": "Who composed The Four Seasons?",
+    "answer": "Antonio Vivaldi.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_024",
+    "question": "What is stream of consciousness in literature?",
+    "answer": "A narrative technique that presents the continuous, unedited flow of a character's thoughts and perceptions.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_025",
+    "question": "Who wrote One Hundred Years of Solitude?",
+    "answer": "Gabriel García Márquez.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_026",
+    "question": "What artistic movement was Jackson Pollock associated with?",
+    "answer": "Abstract Expressionism.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_027",
+    "question": "Who composed Swan Lake?",
+    "answer": "Pyotr Ilyich Tchaikovsky.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_028",
+    "question": "Who was Leonardo da Vinci?",
+    "answer": "An Italian Renaissance genius who excelled as a painter, sculptor, architect, scientist, and inventor.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_029",
+    "question": "Who wrote Anna Karenina?",
+    "answer": "Leo Tolstoy.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_030",
+    "question": "What is a sonnet?",
+    "answer": "A 14-line poem with a specific rhyme scheme, famously used by Shakespeare and Petrarch.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_031",
+    "question": "Who painted The Birth of Venus?",
+    "answer": "Sandro Botticelli.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_032",
+    "question": "Who wrote Ulysses?",
+    "answer": "James Joyce.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_033",
+    "question": "What is a fugue in music?",
+    "answer": "A compositional technique in which a theme is introduced and developed through multiple interweaving voices or parts.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_034",
+    "question": "Who painted The Persistence of Memory?",
+    "answer": "Salvador Dalí.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_035",
+    "question": "What is Art Nouveau?",
+    "answer": "A decorative art style of the late 19th and early 20th centuries, characterised by flowing organic forms inspired by nature.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_036",
+    "question": "Who wrote Madame Bovary?",
+    "answer": "Gustave Flaubert.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_037",
+    "question": "Who was Pablo Picasso?",
+    "answer": "A Spanish artist who co-founded Cubism and created iconic works such as Guernica.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_038",
+    "question": "Who wrote The Brothers Karamazov?",
+    "answer": "Fyodor Dostoevsky.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_039",
+    "question": "What is Pop Art?",
+    "answer": "An art movement that emerged in the 1950s-60s, drawing imagery from popular culture, advertising, and mass media.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_040",
+    "question": "Who composed The Magic Flute?",
+    "answer": "Wolfgang Amadeus Mozart.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_041",
+    "question": "Who wrote Moby-Dick?",
+    "answer": "Herman Melville.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_042",
+    "question": "What is chiaroscuro in art?",
+    "answer": "The technique of using strong contrasts between light and dark to create depth and volume in a painting.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_043",
+    "question": "Who wrote The Canterbury Tales?",
+    "answer": "Geoffrey Chaucer.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_044",
+    "question": "What is a concerto?",
+    "answer": "A musical composition for a solo instrument accompanied by an orchestra.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_045",
+    "question": "Who was Vincent van Gogh?",
+    "answer": "A Dutch Post-Impressionist painter known for expressive works such as The Starry Night and Sunflowers.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_046",
+    "question": "Who wrote Les Misérables?",
+    "answer": "Victor Hugo.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_047",
+    "question": "What is pointillism?",
+    "answer": "A painting technique that uses small distinct dots of pure colour applied in patterns to form an image.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_048",
+    "question": "Who composed the opera La Traviata?",
+    "answer": "Giuseppe Verdi.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_049",
+    "question": "Who wrote Brave New World?",
+    "answer": "Aldous Huxley.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_050",
+    "question": "What was the Bauhaus?",
+    "answer": "A German art school (1919-1933) that combined fine arts with functional crafts and greatly influenced modern design.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_051",
+    "question": "Who wrote The Trial?",
+    "answer": "Franz Kafka.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_052",
+    "question": "Who painted Guernica?",
+    "answer": "Pablo Picasso, as a protest against the bombing of the Basque town of Guernica in 1937.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_053",
+    "question": "Who wrote War and Peace?",
+    "answer": "Leo Tolstoy.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_054",
+    "question": "Who composed the opera Don Giovanni?",
+    "answer": "Wolfgang Amadeus Mozart.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_055",
+    "question": "Who wrote The Stranger (L'Étranger)?",
+    "answer": "Albert Camus.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_056",
+    "question": "What is minimalism in art?",
+    "answer": "An art movement characterised by extreme simplicity, reducing a work to its most fundamental features.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_057",
+    "question": "Who was Rembrandt?",
+    "answer": "A 17th-century Dutch Golden Age painter celebrated for his portraits, self-portraits, and use of light.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_058",
+    "question": "What is Expressionism in art?",
+    "answer": "An early-20th-century movement that prioritises the artist's emotional response over objective representation.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_059",
+    "question": "Who composed the opera Rigoletto?",
+    "answer": "Giuseppe Verdi.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_060",
+    "question": "Who is known as the father of the symphony?",
+    "answer": "Joseph Haydn.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_061",
+    "question": "Who wrote Middlemarch?",
+    "answer": "George Eliot (Mary Ann Evans).",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_062",
+    "question": "What is free verse in poetry?",
+    "answer": "Poetry that does not follow a regular meter, rhyme scheme, or other formal pattern.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_063",
+    "question": "Who wrote The Iliad?",
+    "answer": "Homer.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_064",
+    "question": "Who was Caravaggio?",
+    "answer": "A 17th-century Italian Baroque painter renowned for his dramatic use of light and shadow (tenebrism).",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_065",
+    "question": "Who composed The Rite of Spring?",
+    "answer": "Igor Stravinsky.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_066",
+    "question": "What is the Harlem Renaissance?",
+    "answer": "A cultural movement of African American art, literature, and music that flourished in 1920s New York.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_067",
+    "question": "What is a limerick?",
+    "answer": "A humorous five-line poem with an AABBA rhyme scheme.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_068",
+    "question": "What is the Uffizi Gallery famous for?",
+    "answer": "It is one of the world's most important art museums, housing Renaissance masterpieces in Florence, Italy.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_069",
+    "question": "Who was Franz Kafka?",
+    "answer": "A Czech writer known for surrealist, existential novels such as The Metamorphosis and The Trial.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_070",
+    "question": "What is the difference between Baroque and Romantic music?",
+    "answer": "Baroque music emphasises counterpoint and ornament; Romantic music emphasises emotional expression and expanded orchestras.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_071",
+    "question": "Who was Frida Kahlo?",
+    "answer": "A Mexican painter known for vivid self-portraits exploring pain, identity, and post-colonial Mexican culture.",
+    "category": "arte_literatura",
+    "difficulty": "media"
+  },
+  {
+    "id": "art_en_072",
+    "question": "What is the Gesamtkunstwerk?",
+    "answer": "Richard Wagner's concept of a total work of art that unifies music, drama, poetry, and visual elements.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_073",
+    "question": "Who wrote The Waste Land?",
+    "answer": "T. S. Eliot.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_074",
+    "question": "What is tenebrism in painting?",
+    "answer": "An extreme form of chiaroscuro in which most of the canvas is in shadow with dramatic bursts of light, associated with Caravaggio.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_075",
+    "question": "Who was George Eliot?",
+    "answer": "The pen name of Mary Ann Evans, a major Victorian novelist whose works include Middlemarch and Silas Marner.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_076",
+    "question": "What is the Oulipo literary movement?",
+    "answer": "A group of writers who use constrained writing techniques and mathematical structures as creative tools.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_077",
+    "question": "Who composed the opera Pelléas et Mélisande?",
+    "answer": "Claude Debussy.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_078",
+    "question": "What is a diptych in art?",
+    "answer": "An artwork consisting of two panels or sections, often hinged together.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_079",
+    "question": "Who wrote The Sound and the Fury?",
+    "answer": "William Faulkner.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_080",
+    "question": "What is Neue Sachlichkeit?",
+    "answer": "New Objectivity, a German art movement of the 1920s that reacted against Expressionism with a cool, realistic style.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_081",
+    "question": "What is a Bildungsroman?",
+    "answer": "A novel tracing the psychological and moral growth of its protagonist from youth to adulthood.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_082",
+    "question": "Who composed the opera Tristan und Isolde?",
+    "answer": "Richard Wagner.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_083",
+    "question": "What is trompe-l'œil?",
+    "answer": "A painting technique that creates the optical illusion of three-dimensional objects or space on a flat surface.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_084",
+    "question": "Who wrote The Man Without Qualities?",
+    "answer": "Robert Musil, an Austrian novelist.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_085",
+    "question": "What is serialism in music?",
+    "answer": "A compositional technique that organises musical elements such as pitch, rhythm, or dynamics into fixed series.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_086",
+    "question": "Who was El Greco?",
+    "answer": "A Greek-born painter who worked in Spain, known for his elongated figures and intense spiritual quality.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_087",
+    "question": "Who was Jan van Eyck?",
+    "answer": "A Flemish painter of the early 15th century, a master of oil painting and one of the founders of Early Netherlandish art.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_088",
+    "question": "What is écriture féminine?",
+    "answer": "A French feminist literary theory advocating writing that expresses female experience and resists patriarchal language structures.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_089",
+    "question": "Who wrote Beloved?",
+    "answer": "Toni Morrison, the first African American woman to receive the Nobel Prize in Literature.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_090",
+    "question": "Who was Paul Cézanne?",
+    "answer": "A French Post-Impressionist painter whose geometric treatment of form directly influenced Cubism and modern art.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_091",
+    "question": "What is concrete poetry?",
+    "answer": "Poetry in which the visual layout of words on the page contributes to or forms part of the meaning.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_092",
+    "question": "Who was Hildegard von Bingen?",
+    "answer": "A 12th-century German abbess, mystic, and composer—one of the earliest known composers in Western music history.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_093",
+    "question": "What is the Suprematist movement?",
+    "answer": "A Russian abstract art movement founded by Kazimir Malevich, focused on pure geometric forms and limited colour.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_094",
+    "question": "Who was Edvard Munch?",
+    "answer": "A Norwegian Expressionist painter known for The Scream, a symbol of existential anxiety.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_095",
+    "question": "What is intertextuality in literature?",
+    "answer": "The relationship between a text and other texts through allusion, quotation, parody, or other forms of reference.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_096",
+    "question": "Who composed the Goldberg Variations?",
+    "answer": "Johann Sebastian Bach.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_097",
+    "question": "What is a picaresque novel?",
+    "answer": "A genre featuring a roguish hero of low social class who survives by wit in a corrupt society, episodic in structure.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_098",
+    "question": "What is the concept of the unreliable narrator?",
+    "answer": "A narrator whose account is not fully credible, forcing the reader to question the truth of the story.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_099",
+    "question": "Who was Wassily Kandinsky?",
+    "answer": "A Russian abstract painter and art theorist, widely credited as one of the pioneers of abstract art.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_100",
+    "question": "What is the literary term 'in medias res'?",
+    "answer": "The narrative technique of beginning a story in the middle of the action rather than from the chronological beginning.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "art_en_101",
+    "question": "Who was Dante Gabriel Rossetti?",
+    "answer": "An English poet and painter who co-founded the Pre-Raphaelite Brotherhood in the mid-19th century.",
+    "category": "arte_literatura",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_001",
+    "question": "Who plays Iron Man in the Marvel Cinematic Universe?",
+    "answer": "Robert Downey Jr.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_002",
+    "question": "Who created Mickey Mouse?",
+    "answer": "Walt Disney.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_003",
+    "question": "What TV show features the character Walter White?",
+    "answer": "Breaking Bad.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_004",
+    "question": "Who sang Thriller?",
+    "answer": "Michael Jackson.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_005",
+    "question": "Which band was Freddie Mercury the lead singer of?",
+    "answer": "Queen.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_006",
+    "question": "Who directed Jurassic Park?",
+    "answer": "Steven Spielberg.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_007",
+    "question": "What are the Academy Awards commonly known as?",
+    "answer": "The Oscars.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_008",
+    "question": "What film featured the song Let It Go?",
+    "answer": "Frozen.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_009",
+    "question": "Who voiced Woody in Toy Story?",
+    "answer": "Tom Hanks.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_010",
+    "question": "What book series is Game of Thrones based on?",
+    "answer": "A Song of Ice and Fire by George R. R. Martin.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_011",
+    "question": "Who sang Imagine?",
+    "answer": "John Lennon.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_012",
+    "question": "Who sang Shape of You?",
+    "answer": "Ed Sheeran.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_013",
+    "question": "Who plays Batman in The Dark Knight trilogy?",
+    "answer": "Christian Bale.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_014",
+    "question": "What streaming platform is Netflix?",
+    "answer": "A subscription-based video streaming service offering films, series, and documentaries.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_015",
+    "question": "Who sang Bohemian Rhapsody?",
+    "answer": "Queen.",
+    "category": "entretenimiento",
+    "difficulty": "facil"
+  },
+  {
+    "id": "ent_en_016",
+    "question": "Who directed Schindler's List?",
+    "answer": "Steven Spielberg.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_017",
+    "question": "What is the Golden Age of Hollywood?",
+    "answer": "A period roughly from the 1930s to the 1960s when the major film studios dominated cinema with classic genres and stars.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_018",
+    "question": "Who created The Simpsons?",
+    "answer": "Matt Groening.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_019",
+    "question": "What South Korean film won the Academy Award for Best Picture in 2020?",
+    "answer": "Parasite, directed by Bong Joon-ho.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_020",
+    "question": "Who plays Hannibal Lecter in The Silence of the Lambs?",
+    "answer": "Anthony Hopkins.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_021",
+    "question": "Who composed the music for the Star Wars films?",
+    "answer": "John Williams.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_022",
+    "question": "What is method acting?",
+    "answer": "An acting technique in which performers fully immerse themselves in their character's psychology and experiences.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_023",
+    "question": "Who directed The Godfather?",
+    "answer": "Francis Ford Coppola.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_024",
+    "question": "Who sang Rolling in the Deep?",
+    "answer": "Adele.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_025",
+    "question": "Who plays James Bond in the Daniel Craig era?",
+    "answer": "Daniel Craig.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_026",
+    "question": "What is the BAFTA award?",
+    "answer": "The British Academy Film and Television Arts award, the UK equivalent of the Academy Awards.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_027",
+    "question": "What is film noir?",
+    "answer": "A style of crime film characterised by cynicism, moral ambiguity, and shadowy black-and-white cinematography, popular in the 1940s-50s.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_028",
+    "question": "Who sang Purple Rain?",
+    "answer": "Prince.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_029",
+    "question": "Who directed Pulp Fiction?",
+    "answer": "Quentin Tarantino.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_030",
+    "question": "Who plays Tony Soprano in The Sopranos?",
+    "answer": "James Gandolfini.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_031",
+    "question": "What is the Sundance Film Festival?",
+    "answer": "An annual independent film festival held in Park City, Utah, founded by Robert Redford.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_032",
+    "question": "Who created the character Sherlock Holmes?",
+    "answer": "Arthur Conan Doyle.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_033",
+    "question": "Who sang Smells Like Teen Spirit?",
+    "answer": "Nirvana.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_034",
+    "question": "Who plays the Joker in The Dark Knight?",
+    "answer": "Heath Ledger.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_035",
+    "question": "Who composed the soundtrack for Inception?",
+    "answer": "Hans Zimmer.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_036",
+    "question": "Who directed 2001: A Space Odyssey?",
+    "answer": "Stanley Kubrick.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_037",
+    "question": "Who plays Daenerys Targaryen in Game of Thrones?",
+    "answer": "Emilia Clarke.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_038",
+    "question": "What is the Cannes Film Festival?",
+    "answer": "A prestigious international film festival held annually on the French Riviera.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_039",
+    "question": "Who sang Like a Prayer?",
+    "answer": "Madonna.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_040",
+    "question": "Who directed The Matrix?",
+    "answer": "The Wachowskis (Lilly and Lana Wachowski).",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_041",
+    "question": "Who directed Citizen Kane?",
+    "answer": "Orson Welles.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_042",
+    "question": "Who plays Sheldon Cooper in The Big Bang Theory?",
+    "answer": "Jim Parsons.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_043",
+    "question": "Who sang Hotel California?",
+    "answer": "The Eagles.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_044",
+    "question": "Who directed Forrest Gump?",
+    "answer": "Robert Zemeckis.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_045",
+    "question": "Who sang Baby One More Time?",
+    "answer": "Britney Spears.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_046",
+    "question": "Who plays Tyrion Lannister in Game of Thrones?",
+    "answer": "Peter Dinklage.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_047",
+    "question": "Who directed The Silence of the Lambs?",
+    "answer": "Jonathan Demme.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_048",
+    "question": "What is anime?",
+    "answer": "A style of animated film and television that originated in Japan, characterised by distinctive artwork.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_049",
+    "question": "Who sang Stairway to Heaven?",
+    "answer": "Led Zeppelin.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_050",
+    "question": "Who plays Don Vito Corleone in The Godfather?",
+    "answer": "Marlon Brando.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_051",
+    "question": "What is the Emmy Award?",
+    "answer": "An award recognising excellence in American television, given by the Television Academy.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_052",
+    "question": "What is reality television?",
+    "answer": "A genre of TV programming that documents unscripted, real-life situations, often featuring non-professional cast members.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_053",
+    "question": "Who sang Born to Run?",
+    "answer": "Bruce Springsteen.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_054",
+    "question": "What is a spin-off in television?",
+    "answer": "A new show or film derived from an existing production, featuring characters or settings from the original.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_055",
+    "question": "Who directed Avatar (2009)?",
+    "answer": "James Cameron.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_056",
+    "question": "Who plays Walter White in Breaking Bad?",
+    "answer": "Bryan Cranston.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_057",
+    "question": "What is the Tony Award?",
+    "answer": "An award honoring excellence in Broadway theatre, considered the highest honour in American theatre.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_058",
+    "question": "Who sang We Will Rock You?",
+    "answer": "Queen.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_059",
+    "question": "What is a pilot episode in television?",
+    "answer": "The first episode of a TV series, made to test the concept and establish the premise for the network.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_060",
+    "question": "Who directed Titanic (1997)?",
+    "answer": "James Cameron.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_061",
+    "question": "Who plays Hermione Granger in the Harry Potter films?",
+    "answer": "Emma Watson.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_062",
+    "question": "What is CGI?",
+    "answer": "Computer-Generated Imagery—digital visual effects created using computers, used extensively in modern filmmaking.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_063",
+    "question": "Who sang Lose Yourself?",
+    "answer": "Eminem.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_064",
+    "question": "What is the Grammy Award?",
+    "answer": "An award presented by the Recording Academy recognising outstanding achievement in the music industry.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_065",
+    "question": "Who directed The Lord of the Rings trilogy?",
+    "answer": "Peter Jackson.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_066",
+    "question": "Who plays Michael Scott in The Office (US)?",
+    "answer": "Steve Carell.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_067",
+    "question": "What is a cliffhanger?",
+    "answer": "A plot device that ends a story or episode at a moment of high tension, leaving the outcome unresolved.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_068",
+    "question": "Who sang Respect?",
+    "answer": "Aretha Franklin.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_069",
+    "question": "Who directed Black Panther?",
+    "answer": "Ryan Coogler.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_070",
+    "question": "Who sang Born This Way?",
+    "answer": "Lady Gaga.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_071",
+    "question": "What is a mockumentary?",
+    "answer": "A genre of film or TV that presents fictional events in documentary style for comedic or satirical effect.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_072",
+    "question": "Who sang Wuthering Heights?",
+    "answer": "Kate Bush.",
+    "category": "entretenimiento",
+    "difficulty": "media"
+  },
+  {
+    "id": "ent_en_073",
+    "question": "What is the Dogme 95 movement?",
+    "answer": "A filmmaking manifesto by Lars von Trier and Thomas Vinterberg demanding naturalistic technique and rejecting artifice.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_074",
+    "question": "What is the Kuleshov effect?",
+    "answer": "A film editing principle showing that viewers derive meaning from the juxtaposition of images rather than from shots in isolation.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_075",
+    "question": "Who directed the experimental film Meshes of the Afternoon (1943)?",
+    "answer": "Maya Deren.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_076",
+    "question": "What is French New Wave cinema?",
+    "answer": "A 1950s-60s French movement rejecting classical filmmaking conventions, associated with directors like Godard and Truffaut.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_077",
+    "question": "What does the Bechdel test measure?",
+    "answer": "Female representation in fiction: a work passes if it has two named women who talk to each other about something other than a man.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_078",
+    "question": "Who directed the film Rashomon (1950)?",
+    "answer": "Akira Kurosawa.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_079",
+    "question": "What is diegetic sound in film?",
+    "answer": "Sound that exists within the world of the story and can be heard by the characters, such as dialogue or music from a radio.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_080",
+    "question": "What is the mise-en-scène in filmmaking?",
+    "answer": "Everything visible within the film frame: sets, lighting, costumes, actor positioning, and props.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_081",
+    "question": "Who directed The 400 Blows (Les Quatre Cents Coups)?",
+    "answer": "François Truffaut.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_082",
+    "question": "What is a MacGuffin in storytelling?",
+    "answer": "A plot device that motivates the characters but has little significance to the story itself, coined by Alfred Hitchcock.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_083",
+    "question": "Who directed Battleship Potemkin (1925)?",
+    "answer": "Sergei Eisenstein.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_084",
+    "question": "What is Kabuki theatre?",
+    "answer": "A classical form of Japanese theatre featuring highly stylised performance, elaborate costumes, and all-male casts.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_085",
+    "question": "Who created the TV drama The Wire?",
+    "answer": "David Simon.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_086",
+    "question": "What is the auteur theory in film criticism?",
+    "answer": "The idea that the director is the primary creative voice of a film, expressed consistently across their body of work.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_087",
+    "question": "Who directed the film Persona (1966)?",
+    "answer": "Ingmar Bergman.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_088",
+    "question": "Who sang Strange Fruit, the protest song about racial violence?",
+    "answer": "Billie Holiday.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_089",
+    "question": "Who directed the German Expressionist film M (1931)?",
+    "answer": "Fritz Lang.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_090",
+    "question": "What does it mean to break the fourth wall?",
+    "answer": "When a performer directly acknowledges or addresses the audience, crossing the imaginary barrier between fiction and viewer.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_091",
+    "question": "Who sang A Change Is Gonna Come?",
+    "answer": "Sam Cooke.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_092",
+    "question": "What is cinéma vérité?",
+    "answer": "A documentary filmmaking style using handheld cameras and naturalistic approach to capture an unmediated reality.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_093",
+    "question": "Who composed the opera Nixon in China?",
+    "answer": "John Adams.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_094",
+    "question": "Who directed the silent masterpiece Metropolis (1927)?",
+    "answer": "Fritz Lang.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_095",
+    "question": "What is neo-noir in cinema?",
+    "answer": "A modern revival of the film noir genre, updating its themes of moral ambiguity and crime with contemporary settings.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_096",
+    "question": "What is Nollywood?",
+    "answer": "The Nigerian film industry, one of the world's largest by volume of output, producing thousands of films annually.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_097",
+    "question": "What is the Zoetrope?",
+    "answer": "An early animation device that creates the illusion of movement from a sequence of static pictures arranged in a rotating drum.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_098",
+    "question": "Who played Nurse Ratched in One Flew Over the Cuckoo's Nest?",
+    "answer": "Louise Fletcher.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_099",
+    "question": "Who directed Spirited Away?",
+    "answer": "Hayao Miyazaki.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_100",
+    "question": "What was the significance of The Birth of a Nation (1915)?",
+    "answer": "It pioneered influential filmmaking techniques but is deeply controversial for glorifying the Ku Klux Klan and its racist portrayal of Black people.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_101",
+    "question": "What is the Kuleshov experiment's broader implication for cinema?",
+    "answer": "That film meaning is created in the editing rather than within individual shots—context changes audience interpretation entirely.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "ent_en_102",
+    "question": "Who sang God Bless the Child?",
+    "answer": "Billie Holiday.",
+    "category": "entretenimiento",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_001",
+    "question": "How many players are on a soccer team on the field?",
+    "answer": "Eleven.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_002",
+    "question": "In what country were the first modern Olympic Games held?",
+    "answer": "Greece, in Athens, in 1896.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_003",
+    "question": "What sport is played at Wimbledon?",
+    "answer": "Tennis.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_004",
+    "question": "How many rings are on the Olympic flag?",
+    "answer": "Five.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_005",
+    "question": "How many players does each side have on the court in basketball?",
+    "answer": "Five.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_006",
+    "question": "What sport uses a shuttlecock?",
+    "answer": "Badminton.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_007",
+    "question": "In what sport do you score a touchdown?",
+    "answer": "American football.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_008",
+    "question": "What is the distance of a marathon?",
+    "answer": "42.195 km (26.2 miles).",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_009",
+    "question": "How many holes are in a standard round of golf?",
+    "answer": "18.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_010",
+    "question": "What sport is Roger Federer famous for?",
+    "answer": "Tennis.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_011",
+    "question": "How many players are on a volleyball team on the court?",
+    "answer": "Six.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_012",
+    "question": "What is a hat trick in soccer?",
+    "answer": "When a player scores three goals in a single match.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_013",
+    "question": "How many points is a touchdown worth in American football?",
+    "answer": "Six points.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_014",
+    "question": "Which country has won the most FIFA World Cup titles?",
+    "answer": "Brazil, with five titles.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_015",
+    "question": "In what athletics event is Usain Bolt most celebrated?",
+    "answer": "The 100-metre sprint.",
+    "category": "deportes",
+    "difficulty": "facil"
+  },
+  {
+    "id": "spo_en_016",
+    "question": "Who holds the record for the most Olympic gold medals?",
+    "answer": "Michael Phelps, with 23 gold medals.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_017",
+    "question": "What is the Grand Slam in tennis?",
+    "answer": "Winning all four major tournaments—Australian Open, French Open, Wimbledon, and US Open—in the same calendar year.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_018",
+    "question": "In what city were the 2008 Summer Olympics held?",
+    "answer": "Beijing, China.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_019",
+    "question": "What is the Tour de France?",
+    "answer": "An annual long-distance road cycling race held mainly in France, considered the most prestigious in the sport.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_020",
+    "question": "In what year was the NBA founded?",
+    "answer": "1946.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_021",
+    "question": "What is the Ashes in cricket?",
+    "answer": "A series of test cricket matches between England and Australia, one of the oldest sporting rivalries.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_022",
+    "question": "Who is widely considered the greatest boxer of all time?",
+    "answer": "Muhammad Ali.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_023",
+    "question": "What is the Super Bowl?",
+    "answer": "The annual championship game of the National Football League (NFL).",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_024",
+    "question": "In what year were women first allowed to compete in the modern Olympics?",
+    "answer": "1900, at the Paris Games.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_025",
+    "question": "Which country has won the most Olympic gold medals of all time?",
+    "answer": "The United States.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_026",
+    "question": "What is a birdie in golf?",
+    "answer": "Completing a hole in one stroke fewer than par.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_027",
+    "question": "In what sport is the Ryder Cup contested?",
+    "answer": "Golf.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_028",
+    "question": "Which country won the 2022 FIFA World Cup?",
+    "answer": "Argentina.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_029",
+    "question": "What is the Ironman Triathlon?",
+    "answer": "An endurance race comprising a 3.8 km swim, 180 km bike ride, and a full marathon run.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_030",
+    "question": "Who is Pelé?",
+    "answer": "A Brazilian soccer player widely regarded as one of the greatest of all time, winning three World Cups.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_031",
+    "question": "Who is Tiger Woods?",
+    "answer": "An American professional golfer considered one of the greatest players in history, with 15 major championships.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_032",
+    "question": "What is a slam dunk in basketball?",
+    "answer": "A shot where the player jumps and forcefully pushes the ball downward through the basket from above the rim.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_033",
+    "question": "In what country was the sport of rugby union invented?",
+    "answer": "England, at Rugby School in 1823, according to tradition.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_034",
+    "question": "Who is Serena Williams?",
+    "answer": "An American tennis player who won 23 Grand Slam singles titles, the most by any player in the Open Era.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_035",
+    "question": "In what country is the Roland Garros tournament held?",
+    "answer": "France.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_036",
+    "question": "What is the NHL?",
+    "answer": "The National Hockey League, the top professional ice hockey league in North America.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_037",
+    "question": "Who is Lionel Messi?",
+    "answer": "An Argentine soccer player who has won a record number of Ballon d'Or awards and the 2022 World Cup.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_038",
+    "question": "In what year were the first Winter Olympics held?",
+    "answer": "1924, in Chamonix, France.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_039",
+    "question": "What is the Masters Tournament in golf?",
+    "answer": "One of the four golf majors, played annually at Augusta National Golf Club in Georgia, USA.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_040",
+    "question": "Who is Michael Jordan?",
+    "answer": "An American basketball player widely considered the greatest NBA player of all time, with six championships.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_041",
+    "question": "What does a yellow card in soccer mean?",
+    "answer": "A formal warning to a player for a foul or unsporting behaviour; two yellow cards result in a red card and ejection.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_042",
+    "question": "In what sport is the Stanley Cup awarded?",
+    "answer": "Ice hockey (NHL).",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_043",
+    "question": "What is the Heisman Trophy?",
+    "answer": "An annual award presented to the most outstanding player in American college football.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_044",
+    "question": "Who is Cristiano Ronaldo?",
+    "answer": "A Portuguese soccer player and multiple Ballon d'Or winner, known for his prolific scoring record.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_045",
+    "question": "What is a double fault in tennis?",
+    "answer": "When a player fails both serve attempts, losing the point.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_046",
+    "question": "What is the decathlon?",
+    "answer": "A combined athletics event comprising 10 disciplines over two days, including sprints, jumps, throws, and a long run.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_047",
+    "question": "What is a power play in ice hockey?",
+    "answer": "A situation where one team has a numerical advantage on the ice because an opponent is serving a penalty.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_048",
+    "question": "Who is Simone Biles?",
+    "answer": "An American gymnast widely considered the greatest of all time, with a record number of World Championship medals.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_049",
+    "question": "In what year did Diego Maradona score the Hand of God goal?",
+    "answer": "1986, in the FIFA World Cup quarter-final in Mexico.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_050",
+    "question": "What is parkour?",
+    "answer": "A training discipline involving moving rapidly through environments by running, jumping, and climbing over obstacles.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_051",
+    "question": "In fencing, what are the three weapons used in competition?",
+    "answer": "The foil, the épée, and the sabre.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_052",
+    "question": "What is the UEFA Champions League?",
+    "answer": "The top European club football competition, organised by UEFA and contested by the leading clubs from each country.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_053",
+    "question": "What is curling?",
+    "answer": "A winter sport where players slide heavy granite stones on ice toward a target area called the house.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_054",
+    "question": "In what year was the first FIFA World Cup held?",
+    "answer": "1930, in Uruguay.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_055",
+    "question": "What surface is Wimbledon played on?",
+    "answer": "Grass.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_056",
+    "question": "Who is Kobe Bryant?",
+    "answer": "An American basketball player who won five NBA championships with the Los Angeles Lakers.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_057",
+    "question": "In what year did Muhammad Ali defeat George Foreman in the Rumble in the Jungle?",
+    "answer": "1974, in Kinshasa, Zaire.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_058",
+    "question": "What is the offside rule in soccer?",
+    "answer": "A player is offside if they are nearer to the opponent's goal line than both the ball and the second-last defender when the ball is played to them.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_059",
+    "question": "Who is Nadia Comaneci?",
+    "answer": "A Romanian gymnast who achieved the first perfect score of 10 in Olympic history at the 1976 Montreal Games.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_060",
+    "question": "What is the penalty shootout in soccer?",
+    "answer": "A tiebreaking procedure in which players alternately take penalty kicks to determine a winner after a draw.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_061",
+    "question": "Who is Marta?",
+    "answer": "A Brazilian soccer player regarded as the greatest female footballer of all time, with six FIFA World Player of the Year awards.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_062",
+    "question": "What is the Dakar Rally?",
+    "answer": "A gruelling long-distance off-road endurance race originally held from Paris to Dakar, now run in South America.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_063",
+    "question": "Who is Jesse Owens?",
+    "answer": "An American sprinter and long jumper who won four gold medals at the 1936 Berlin Olympics.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_064",
+    "question": "What is a balk in baseball?",
+    "answer": "An illegal pitching motion that entitles all base runners to advance one base.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_065",
+    "question": "What is the key difference between freestyle and butterfly stroke in swimming?",
+    "answer": "Freestyle allows any stroke; butterfly uses a synchronised double-arm pull with a dolphin kick.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_066",
+    "question": "What is the Davis Cup?",
+    "answer": "An international team tennis competition between national associations, the most prestigious team event in men's tennis.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_067",
+    "question": "Who is Wilt Chamberlain?",
+    "answer": "An American basketball player who famously scored 100 points in a single NBA game in 1962.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_068",
+    "question": "What does synchronized swimming involve?",
+    "answer": "Teams or pairs performing choreographed routines in water, combining elements of swimming, dance, and gymnastics.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_069",
+    "question": "What is the penalty area in soccer?",
+    "answer": "The rectangular zone in front of each goal where the goalkeeper can handle the ball and where fouls result in penalty kicks.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_070",
+    "question": "Who is Mia Hamm?",
+    "answer": "An American soccer player who won two Olympic gold medals and two FIFA World Cup titles, one of the greatest female players.",
+    "category": "deportes",
+    "difficulty": "media"
+  },
+  {
+    "id": "spo_en_071",
+    "question": "What is the Fosbury Flop?",
+    "answer": "A high jump technique in which the athlete arches over the bar backwards and headfirst, pioneered by Dick Fosbury at the 1968 Olympics.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_072",
+    "question": "Who holds the record for the most confirmed Tour de France victories?",
+    "answer": "Chris Froome, with four victories (Lance Armstrong's seven were stripped due to doping).",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_073",
+    "question": "Who has won the most men's Wimbledon singles titles?",
+    "answer": "Novak Djokovic, with eight titles.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_074",
+    "question": "What is the Pythagorean expectation in baseball?",
+    "answer": "A formula estimating a team's win percentage from runs scored and allowed: Win% = RS² / (RS² + RA²).",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_075",
+    "question": "Who is Jim Thorpe?",
+    "answer": "A Native American athlete who won both the pentathlon and decathlon at the 1912 Stockholm Olympics and is considered one of the greatest all-round athletes.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_076",
+    "question": "What is VO₂ max?",
+    "answer": "The maximum rate at which the body can consume oxygen during sustained intense exercise, a key indicator of aerobic fitness.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_077",
+    "question": "What is the Moneyball strategy in baseball?",
+    "answer": "A data-driven approach to building a team by identifying undervalued statistical metrics, made famous by the Oakland Athletics.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_078",
+    "question": "Who is Haile Gebrselassie?",
+    "answer": "An Ethiopian long-distance runner who set 27 world records and was a dominant force in distance running during the 1990s and 2000s.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_079",
+    "question": "Who is Mark Spitz?",
+    "answer": "An American swimmer who won seven gold medals at the 1972 Munich Olympics, each in a world-record time.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_080",
+    "question": "What is the Duckworth-Lewis-Stern method in cricket?",
+    "answer": "A mathematical system used to set revised run targets in rain-affected limited-overs cricket matches.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_081",
+    "question": "Who is Paavo Nurmi?",
+    "answer": "A Finnish long-distance runner known as the Flying Finn, who won nine Olympic gold medals in the 1920s.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_082",
+    "question": "Who was Roger Bannister?",
+    "answer": "The British runner who became the first person to break the four-minute mile barrier, in 1954.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_083",
+    "question": "What is the transfer window in soccer?",
+    "answer": "A designated period during which clubs can register new player contracts from other clubs.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_084",
+    "question": "What is the Wingate test?",
+    "answer": "An all-out sprint test performed on a stationary bicycle to measure peak anaerobic power and capacity.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_085",
+    "question": "Who is Emil Zátopek?",
+    "answer": "A Czech long-distance runner who won three gold medals at the 1952 Helsinki Olympics and set 18 world records.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_086",
+    "question": "What is a perfect game in baseball?",
+    "answer": "A game in which a pitcher retires all 27 opposing batters in order with no hits, walks, or errors.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_087",
+    "question": "Who was Muhammad Ali's chief trainer throughout most of his career?",
+    "answer": "Angelo Dundee.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_088",
+    "question": "What distinguishes the ATP tour from the WTA tour?",
+    "answer": "The ATP tour organises professional men's tennis; the WTA tour organises professional women's tennis.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_089",
+    "question": "What is an albatross in golf?",
+    "answer": "Completing a hole in three strokes under par—also called a double eagle.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_090",
+    "question": "Who is Yogi Berra?",
+    "answer": "An American baseball catcher and manager for the New York Yankees, famous for his wit and his Yogi-isms.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_091",
+    "question": "What is the Cruyff turn?",
+    "answer": "A dribbling feint in soccer invented by Dutch legend Johan Cruyff, used to wrong-foot a defender.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_092",
+    "question": "Who is Gerd Müller?",
+    "answer": "A West German striker nicknamed Der Bomber, who scored 68 international goals and is one of the most prolific finishers in history.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_093",
+    "question": "What is skeleton in the Winter Olympics?",
+    "answer": "A sliding sport in which the athlete lies face-down on a small sled and descends a frozen track headfirst at high speed.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_094",
+    "question": "Who is Kelly Slater?",
+    "answer": "An American professional surfer who won the World Surf League championship eleven times.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_095",
+    "question": "What was the Miracle on Ice?",
+    "answer": "The 1980 Winter Olympics ice hockey upset in which the US team defeated the heavily favoured Soviet Union at Lake Placid.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_096",
+    "question": "What is the concept of dead ball in sport?",
+    "answer": "A state in which the ball is not in play and action is paused, such as after a foul, boundary, or rule stoppage.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_097",
+    "question": "Who is Bob Beamon?",
+    "answer": "An American long jumper who shattered the world record by nearly 55 cm at the 1968 Mexico City Olympics.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_098",
+    "question": "What is the difference between a sprint and a middle-distance race in athletics?",
+    "answer": "Sprints are up to 400 m run at maximum speed; middle-distance races (800 m and 1500 m) require a blend of speed and endurance.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_099",
+    "question": "Who is Eliud Kipchoge?",
+    "answer": "A Kenyan marathon runner who became the first person to run a marathon in under two hours (1:59:40) in the INEOS 1:59 Challenge in 2019.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  },
+  {
+    "id": "spo_en_100",
+    "question": "What is the significance of the Battle of the Sexes tennis match in 1973?",
+    "answer": "Billie Jean King defeated Bobby Riggs in a high-profile match that became a landmark moment for gender equality in sport.",
+    "category": "deportes",
+    "difficulty": "dificil"
+  }
+]

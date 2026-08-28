@@ -43,10 +43,9 @@ struct CategoryQuestionListView: View {
                 } label: {
                     Image(systemName: "plus")
                 }
-                .accessibilityLabel("Añadir pregunta")
+                .accessibilityLabel("Add question")
             }
         }
-        // Sheet: add new question in this category.
         .sheet(isPresented: $showAddQuestion) {
             QuestionEditorView(
                 categories: pack.categories,
@@ -56,7 +55,6 @@ struct CategoryQuestionListView: View {
                 questionStore.add(question, packID: pack.id)
             }
         }
-        // Sheet: edit an existing question.
         .sheet(item: $questionToEdit) { question in
             QuestionEditorView(
                 categories: pack.categories,
@@ -66,18 +64,17 @@ struct CategoryQuestionListView: View {
                 handleUpdate(updated, original: question)
             }
         }
-        // Alert: confirm delete.
-        .alert("Eliminar pregunta", isPresented: Binding(
+        .alert("Delete question", isPresented: Binding(
             get: { questionToDelete != nil },
             set: { if !$0 { questionToDelete = nil } }
         )) {
-            Button("Eliminar", role: .destructive) {
+            Button("Delete", role: .destructive) {
                 if let q = questionToDelete { deleteQuestion(q) }
                 questionToDelete = nil
             }
-            Button("Cancelar", role: .cancel) { questionToDelete = nil }
+            Button("Cancel", role: .cancel) { questionToDelete = nil }
         } message: {
-            Text("Esta acción no se puede deshacer.")
+            Text("This action cannot be undone.")
         }
     }
 
@@ -86,7 +83,7 @@ struct CategoryQuestionListView: View {
     private var emptyState: some View {
         VStack(spacing: 16) {
             Spacer()
-            Text("Aún no hay preguntas en esta categoría")
+            Text("No questions in this category yet")
                 .font(.headline)
                 .foregroundStyle(AppTheme.secondaryText)
                 .multilineTextAlignment(.center)
@@ -94,7 +91,7 @@ struct CategoryQuestionListView: View {
             Button {
                 showAddQuestion = true
             } label: {
-                Label("Añadir pregunta", systemImage: "plus.circle.fill")
+                Label("Add question", systemImage: "plus.circle.fill")
                     .font(.body.weight(.medium))
                     .foregroundStyle(AppTheme.secondaryText)
             }
@@ -118,15 +115,15 @@ struct CategoryQuestionListView: View {
                     Button(role: .destructive) {
                         questionToDelete = question
                     } label: {
-                        Label("Eliminar", systemImage: "trash")
+                        Label("Delete", systemImage: "trash")
                     }
                     Button { questionToEdit = question } label: {
-                        Label("Editar", systemImage: "pencil")
+                        Label("Edit", systemImage: "pencil")
                     }
                     .tint(.orange)
                 }
                 .accessibilityLabel(question.question)
-                .accessibilityHint("Toca para editar, desliza para más opciones")
+                .accessibilityHint("Tap to edit, swipe for more options")
             }
         }
         .listStyle(.plain)
@@ -159,13 +156,13 @@ struct CategoryQuestionListView: View {
     }
 
     private func difficultyBadge(for difficulty: String) -> some View {
-        let (label, color): (String, Color) = switch difficulty {
-        case "facil":   ("Fácil", Color.green)
-        case "media":   ("Media", Color.orange)
-        case "dificil": ("Difícil", Color.red)
+        let (labelKey, color): (String, Color) = switch difficulty {
+        case "facil":   ("Easy",   Color.green)
+        case "media":   ("Medium", Color.orange)
+        case "dificil": ("Hard",   Color.red)
         default:        (difficulty, Color.gray)
         }
-        return Text(label)
+        return Text(LocalizedStringKey(labelKey))
             .font(.caption.weight(.semibold))
             .foregroundStyle(.white)
             .padding(.horizontal, 8)
@@ -176,8 +173,6 @@ struct CategoryQuestionListView: View {
     // MARK: - Actions
 
     private func handleUpdate(_ updated: TriviaQuestion, original: TriviaQuestion) {
-        // If the question moved to a different category, clear its history entry
-        // in the old category so it can be drawn normally in the new one.
         if updated.category != original.category {
             historyStore.removeUsedID(
                 id: original.id,

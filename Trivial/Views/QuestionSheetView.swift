@@ -3,7 +3,6 @@
 //  Trivial
 //
 //  Modal shown after a category is selected: question, countdown, answer.
-//  Timer duration is configured externally (default 45 s).
 //
 
 import SwiftUI
@@ -62,7 +61,7 @@ struct QuestionSheetView: View {
                 .frame(width: 88, height: 88)
                 .background(category.color, in: Circle())
                 .shadow(color: category.color.opacity(0.6), radius: 12, y: 4)
-            Text(category.displayName)
+            Text(category.localizedName)
                 .font(.title2.bold())
                 .foregroundStyle(AppTheme.primaryText)
         }
@@ -72,14 +71,16 @@ struct QuestionSheetView: View {
 
     private var timerView: some View {
         VStack(spacing: 8) {
-            Text(revealed ? "Respuesta revelada" : "\(remaining) s")
+            Text(revealed ? "Answer revealed" : "\(remaining) s")
                 .font(.headline.monospacedDigit())
                 .foregroundStyle(revealed ? AppTheme.secondaryText : AppTheme.primaryText)
             ProgressView(value: Double(remaining), total: Double(timerDuration))
                 .tint(category.color)
         }
         .accessibilityLabel(
-            revealed ? "Respuesta revelada" : "Quedan \(remaining) segundos"
+            revealed
+                ? Text("Answer revealed")
+                : Text("\(remaining) seconds remaining")
         )
     }
 
@@ -99,7 +100,7 @@ struct QuestionSheetView: View {
 
     private var answerCard: some View {
         VStack(spacing: 8) {
-            Text("Respuesta")
+            Text("Answer")
                 .font(.caption.bold())
                 .foregroundStyle(AppTheme.secondaryText)
             Text(question.answer)
@@ -120,22 +121,22 @@ struct QuestionSheetView: View {
     private var actionButton: some View {
         if revealed {
             Button(action: onClose) {
-                Text("Cerrar")
+                Text("Close")
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
             .controlSize(.large)
             .tint(category.color)
-            .accessibilityLabel("Cerrar la pregunta")
+            .accessibilityLabel("Close the question")
         } else {
             Button { reveal() } label: {
-                Text("Mostrar respuesta")
+                Text("Reveal answer")
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
             .controlSize(.large)
             .tint(category.color)
-            .accessibilityLabel("Mostrar la respuesta")
+            .accessibilityLabel("Reveal the answer")
         }
     }
 

@@ -4,15 +4,6 @@
 //
 //  Management screen for user-created trivia packs.
 //
-//  Classic-based packs:
-//    - Six fixed classic categories (not renameable from this screen).
-//    - Shows only the count of user-created ("propias") questions per category.
-//    - "Jugar" is always enabled because bundled classic questions are available.
-//
-//  Fully-custom packs:
-//    - User-defined categories.
-//    - "Jugar" requires at least one question.
-//
 
 import SwiftUI
 
@@ -34,7 +25,6 @@ struct CustomPackDetailView: View {
         questionStore.totalCount(forPackID: pack.id)
     }
 
-    /// Classic-based packs are always playable (bundled questions exist even with 0 custom ones).
     private var isPlayable: Bool {
         pack.packType == .classicBased || customCount > 0
     }
@@ -61,21 +51,21 @@ struct CustomPackDetailView: View {
             ToolbarItem(placement: .topBarTrailing) {
                 Menu {
                     Button { showAddQuestion = true } label: {
-                        Label("Añadir pregunta", systemImage: "plus")
+                        Label("Add question", systemImage: "plus")
                     }
                     Divider()
                     Button { buildAndShare() } label: {
-                        Label("Compartir trivial", systemImage: "square.and.arrow.up")
+                        Label("Share trivia", systemImage: "square.and.arrow.up")
                     }
-                    .accessibilityLabel("Compartir trivial")
+                    .accessibilityLabel("Share trivia")
                 } label: {
                     Image(systemName: "ellipsis.circle")
                 }
-                .accessibilityLabel("Opciones")
+                .accessibilityLabel("Options")
             }
         }
-        .alert("Error al exportar", isPresented: $showExportError) {
-            Button("Aceptar", role: .cancel) { exportErrorMessage = nil }
+        .alert("Export error", isPresented: $showExportError) {
+            Button("Accept", role: .cancel) { exportErrorMessage = nil }
         } message: {
             Text(exportErrorMessage ?? "")
         }
@@ -109,10 +99,10 @@ struct CustomPackDetailView: View {
                         .font(.system(size: 48, weight: .bold, design: .rounded))
                         .foregroundStyle(AppTheme.primaryText)
                         .monospacedDigit()
-                    Text(customCount == 1 ? "pregunta propia" : "preguntas propias")
+                    Text(customCount == 1 ? "own question" : "own questions")
                         .font(.subheadline)
                         .foregroundStyle(AppTheme.secondaryText)
-                    Text("Incluye las preguntas del Trivial clásico")
+                    Text("Includes Classic Trivia questions")
                         .font(.caption)
                         .foregroundStyle(AppTheme.secondaryText.opacity(0.7))
                         .padding(.top, 2)
@@ -121,7 +111,7 @@ struct CustomPackDetailView: View {
                         .font(.system(size: 48, weight: .bold, design: .rounded))
                         .foregroundStyle(AppTheme.primaryText)
                         .monospacedDigit()
-                    Text(customCount == 1 ? "pregunta en total" : "preguntas en total")
+                    Text(customCount == 1 ? "question in total" : "questions in total")
                         .font(.subheadline)
                         .foregroundStyle(AppTheme.secondaryText)
                 }
@@ -138,7 +128,7 @@ struct CustomPackDetailView: View {
     private var playButton: some View {
         VStack(spacing: 8) {
             Button { onPlay(pack) } label: {
-                Text("Jugar")
+                Text("Play")
                     .font(.headline.weight(.semibold))
                     .foregroundStyle(isPlayable ? AppTheme.backgroundBottom : AppTheme.secondaryText)
                     .frame(maxWidth: .infinity)
@@ -152,7 +142,7 @@ struct CustomPackDetailView: View {
             .disabled(!isPlayable)
 
             if !isPlayable {
-                Text("Añade alguna pregunta para empezar a jugar")
+                Text("Add some questions to start playing")
                     .font(.footnote)
                     .foregroundStyle(AppTheme.secondaryText)
                     .multilineTextAlignment(.center)
@@ -165,7 +155,7 @@ struct CustomPackDetailView: View {
 
     private var categoriesSection: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("PREGUNTAS")
+            Text("QUESTIONS")
                 .font(.caption.bold())
                 .foregroundStyle(AppTheme.secondaryText)
                 .tracking(1.2)
@@ -182,6 +172,7 @@ struct CustomPackDetailView: View {
     // MARK: - Export / share
 
     private func buildAndShare() {
+        let lm = LanguageManager.shared
         let questions = questionStore.questions(forPackID: pack.id)
         let frequency: CustomQuestionFrequency? = pack.packType == .classicBased
             ? settingsStore.settings(for: pack.id).customFrequency
@@ -192,14 +183,14 @@ struct CustomPackDetailView: View {
             questions: questions,
             customFrequency: frequency
         ) else {
-            exportErrorMessage = "No se ha podido preparar el archivo de exportación."
+            exportErrorMessage = lm.localizedString("error.export.prepareFailed")
             showExportError    = true
             return
         }
 
         let ok = ShareSheetPresenter.present(data: item.data, filename: item.filename)
         if !ok {
-            exportErrorMessage = "No se ha podido abrir el menú de compartir."
+            exportErrorMessage = lm.localizedString("error.export.shareSheetFailed")
             showExportError    = true
         }
     }
@@ -210,7 +201,7 @@ struct CustomPackDetailView: View {
         let count = questionStore.count(forPackID: pack.id, categoryID: category.id)
         let countLabel: String = switch pack.packType {
         case .classicBased:
-            "\(count) \(count == 1 ? "propia" : "propias")"
+            "\(count) \(count == 1 ? LanguageManager.shared.localizedString("own") : LanguageManager.shared.localizedString("own_plural"))"
         case .fullyCustom:
             "\(count)"
         }
@@ -219,7 +210,7 @@ struct CustomPackDetailView: View {
                 .fill(category.color)
                 .frame(width: 12, height: 12)
 
-            Text(category.displayName)
+            Text(category.localizedName)
                 .font(.body)
                 .foregroundStyle(AppTheme.primaryText)
                 .lineLimit(1)
@@ -240,8 +231,8 @@ struct CustomPackDetailView: View {
         .accessibilityElement(children: .combine)
         .accessibilityLabel(
             pack.packType == .classicBased
-                ? "\(category.displayName), \(count) \(count == 1 ? "pregunta propia" : "preguntas propias")"
-                : "\(category.displayName), \(count) \(count == 1 ? "pregunta" : "preguntas")"
+                ? "\(category.displayName), \(count) \(count == 1 ? LanguageManager.shared.localizedString("own question") : LanguageManager.shared.localizedString("own questions"))"
+                : "\(category.displayName), \(count) \(count == 1 ? LanguageManager.shared.localizedString("question") : LanguageManager.shared.localizedString("questions"))"
         )
     }
 }

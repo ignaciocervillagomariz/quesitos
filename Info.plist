@@ -48,7 +48,7 @@
 	<array>
 		<dict>
 			<key>CFBundleTypeName</key>
-			<string>Quesitos Trivia</string>
+			<string>Quesitos Trivia Pack</string>
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>LSHandlerRank</key>

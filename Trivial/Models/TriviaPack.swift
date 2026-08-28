@@ -27,6 +27,7 @@ struct TriviaPack: Identifiable, Hashable {
     /// True for bundled, hardcoded packs that cannot be renamed or deleted.
     let isBuiltIn: Bool
     /// Name of the JSON file in the app bundle (nil for custom packs).
+    /// LocalQuestionProvider appends a language suffix before loading.
     let resourceName: String?
     let createdAt: Date
     /// Determines question sourcing behaviour for user-created packs.
@@ -41,16 +42,18 @@ struct TriviaPack: Identifiable, Hashable {
 
 extension TriviaPack {
 
+    /// The name and subtitle are String Catalog keys looked up at the call site
+    /// via `Text(LocalizedStringKey(pack.name))`.
     static let classic = TriviaPack(
-        id: "classic",
-        name: "Trivial clásico",
-        subtitle: "Las seis categorías del trivial de siempre",
-        iconName: "globe.americas.fill",
-        categories: TriviaCategory.classicCategories,
-        isBuiltIn: true,
+        id:           "classic",
+        name:         "Classic Trivia",
+        subtitle:     "The six classic trivia categories",
+        iconName:     "globe.americas.fill",
+        categories:   TriviaCategory.classicCategories,
+        isBuiltIn:    true,
         resourceName: "classic_questions",
-        createdAt: .distantPast,
-        packType: .fullyCustom      // unused for built-in packs
+        createdAt:    .distantPast,
+        packType:     .fullyCustom   // unused for built-in packs
     )
 }
 
@@ -75,10 +78,10 @@ extension TriviaPack {
     static func makeCategories(packID: String, names: [String]) -> [TriviaCategory] {
         names.enumerated().map { idx, name in
             TriviaCategory(
-                id: "\(packID)_cat_\(idx)",
+                id:          "\(packID)_cat_\(idx)",
                 displayName: name,
-                iconName: customSlotIcons[idx % customSlotIcons.count],
-                color: customSlotColors[idx % customSlotColors.count]
+                iconName:    customSlotIcons[idx % customSlotIcons.count],
+                color:       customSlotColors[idx % customSlotColors.count]
             )
         }
     }

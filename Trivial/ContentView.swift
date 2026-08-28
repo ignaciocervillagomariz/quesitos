@@ -10,14 +10,11 @@ import SwiftUI
 
 // MARK: - Navigation routes
 
-/// Top-level navigation destinations pushed onto the root NavigationStack.
 enum AppRoute: Hashable {
     case game(TriviaPack)
     case customDetail(TriviaPack)
 }
 
-/// Identifies a category inside a custom pack; used for drill-down within
-/// CustomPackDetailView's registered navigationDestination.
 struct CategoryRoute: Hashable {
     let pack: TriviaPack
     let category: TriviaCategory
@@ -27,7 +24,7 @@ struct CategoryRoute: Hashable {
 
 struct ContentView: View {
 
-    @State private var store        = TriviaStore()
+    @State private var store         = TriviaStore()
     @State private var questionStore = CustomQuestionStore()
     @State private var path: [AppRoute] = []
 
@@ -35,14 +32,13 @@ struct ContentView: View {
     private let settingsStore = GameSettingsStore()
     private let importService = TriviaImportService()
 
-    // Import flow state.
-    @State private var pendingPackage:    TriviaExportPackage? = nil
-    @State private var importPreview:     TriviaImportPreview? = nil
-    @State private var resolvedImportName = ""
-    @State private var importIsDuplicate  = false
-    @State private var showImportPreview  = false
+    @State private var pendingPackage:     TriviaExportPackage? = nil
+    @State private var importPreview:      TriviaImportPreview? = nil
+    @State private var resolvedImportName  = ""
+    @State private var importIsDuplicate   = false
+    @State private var showImportPreview   = false
     @State private var importErrorMessage: String? = nil
-    @State private var showImportError    = false
+    @State private var showImportError     = false
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -73,9 +69,7 @@ struct ContentView: View {
                 }
             }
         }
-        // Handle .queso files opened from Files, AirDrop, etc.
         .onOpenURL { url in processImport(url: url) }
-        // Import preview sheet.
         .sheet(isPresented: $showImportPreview) {
             if let preview = importPreview, let package = pendingPackage {
                 TriviaImportPreviewView(
@@ -89,9 +83,8 @@ struct ContentView: View {
                 }
             }
         }
-        // Import error alert.
-        .alert("No se puede importar este trivial", isPresented: $showImportError) {
-            Button("Aceptar", role: .cancel) { importErrorMessage = nil }
+        .alert("Cannot import this trivia", isPresented: $showImportError) {
+            Button("Accept", role: .cancel) { importErrorMessage = nil }
         } message: {
             Text(importErrorMessage ?? "")
         }
@@ -106,8 +99,8 @@ struct ContentView: View {
                 for: preview.packName,
                 in: store
             )
-            pendingPackage    = package
-            importPreview     = preview
+            pendingPackage     = package
+            importPreview      = preview
             resolvedImportName = resolved
             importIsDuplicate  = isDuplicate
             showImportPreview  = true
@@ -121,9 +114,9 @@ struct ContentView: View {
         showImportPreview = false
         do {
             try importService.persist(
-                package:      package,
-                resolvedName: name,
-                store:        store,
+                package:       package,
+                resolvedName:  name,
+                store:         store,
                 questionStore: questionStore,
                 settingsStore: settingsStore
             )

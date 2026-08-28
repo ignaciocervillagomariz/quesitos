@@ -18,7 +18,6 @@ struct TriviaImportPreviewView: View {
     var body: some View {
         NavigationStack {
             List {
-                // Pack identity
                 Section {
                     VStack(alignment: .leading, spacing: 6) {
                         Text(preview.packName)
@@ -30,8 +29,7 @@ struct TriviaImportPreviewView: View {
                     .padding(.vertical, 4)
                 }
 
-                // Question summary
-                Section("Contenido") {
+                Section("Content") {
                     HStack {
                         Label(questionSummaryLabel, systemImage: "questionmark.circle")
                         Spacer()
@@ -41,7 +39,7 @@ struct TriviaImportPreviewView: View {
 
                     if let freq = preview.customFrequency {
                         HStack {
-                            Label("Frecuencia personalizada", systemImage: "slider.horizontal.3")
+                            Label("Custom frequency", systemImage: "slider.horizontal.3")
                             Spacer()
                             Text(freq.displayName)
                                 .foregroundStyle(.secondary)
@@ -49,8 +47,7 @@ struct TriviaImportPreviewView: View {
                     }
                 }
 
-                // Per-category breakdown
-                Section("Categorías") {
+                Section("Categories") {
                     ForEach(Array(preview.categories.enumerated()), id: \.offset) { _, cat in
                         HStack {
                             Text(cat.name)
@@ -62,11 +59,10 @@ struct TriviaImportPreviewView: View {
                     }
                 }
 
-                // Duplicate-name warning
                 if isDuplicate {
                     Section {
                         Label {
-                            Text("Ya existe un trivial llamado \"\(preview.packName)\". Se importará como \"\(resolvedName)\".")
+                            Text("Already exists a trivia named \"\(preview.packName)\". It will be imported as \"\(resolvedName)\".")
                                 .font(.footnote)
                         } icon: {
                             Image(systemName: "exclamationmark.triangle.fill")
@@ -75,38 +71,39 @@ struct TriviaImportPreviewView: View {
                     }
                 }
             }
-            .navigationTitle("Importar trivial")
+            .navigationTitle("Import trivia")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    Button("Cancelar", role: .cancel, action: onCancel)
+                    Button("Cancel", role: .cancel, action: onCancel)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button("Importar") { onConfirm() }
+                    Button("Import") { onConfirm() }
                         .bold()
-                        .accessibilityLabel("Confirmar importación")
+                        .accessibilityLabel("Confirm import")
                 }
             }
         }
-        .accessibilityLabel("Vista previa de importación")
+        .accessibilityLabel("Import trivia preview")
     }
 
     // MARK: - Helpers
 
     private var packTypeLabel: String {
         switch preview.packType {
-        case .fullyCustom:  return "Personalizado desde cero"
-        case .classicBased: return "Basado en el clásico"
+        case .fullyCustom:  return LanguageManager.shared.localizedString("Custom from scratch")
+        case .classicBased: return LanguageManager.shared.localizedString("Based on the classic")
         }
     }
 
     private var questionSummaryLabel: String {
         let n = preview.totalQuestions
+        let lm = LanguageManager.shared
         switch preview.packType {
         case .fullyCustom:
-            return "\(n) \(n == 1 ? "pregunta" : "preguntas")"
+            return "\(n) \(n == 1 ? lm.localizedString("question") : lm.localizedString("questions"))"
         case .classicBased:
-            return "\(n) \(n == 1 ? "pregunta propia" : "preguntas propias")"
+            return "\(n) \(n == 1 ? lm.localizedString("own question") : lm.localizedString("own questions"))"
         }
     }
 }

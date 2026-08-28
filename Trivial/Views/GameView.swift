@@ -10,7 +10,6 @@ import SwiftUI
 struct GameView: View {
 
     @State private var viewModel: GameViewModel
-    /// Retained to pass custom-question availability info to the settings sheet.
     private let questionStore: CustomQuestionStore
 
     init(pack: TriviaPack, historyStore: QuestionHistoryStore, questionStore: CustomQuestionStore) {
@@ -35,7 +34,7 @@ struct GameView: View {
                 .padding(.horizontal, 16)
                 .frame(maxWidth: 600, maxHeight: .infinity)
 
-                Text("Arrastra para elegir o lanza la rueda al azar")
+                Text("Drag to choose or spin the wheel randomly")
                     .font(.callout)
                     .multilineTextAlignment(.center)
                     .foregroundStyle(AppTheme.secondaryText)
@@ -46,8 +45,6 @@ struct GameView: View {
         }
         .navigationTitle(viewModel.pack.name)
         .navigationBarTitleDisplayMode(.inline)
-        // Force dark appearance on the navigation bar so title and back button
-        // remain white against the dark gradient that extends behind the bar.
         .toolbarColorScheme(.dark, for: .navigationBar)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
@@ -55,25 +52,23 @@ struct GameView: View {
                     Button {
                         viewModel.showSettingsSheet = true
                     } label: {
-                        Label("Ajustes", systemImage: "gearshape")
+                        Label("Settings", systemImage: "gearshape")
                     }
                     Divider()
                     Button(role: .destructive) {
                         viewModel.resetAllQuestions()
                     } label: {
-                        Label("Reiniciar preguntas usadas", systemImage: "arrow.counterclockwise")
+                        Label("Reset used questions", systemImage: "arrow.counterclockwise")
                     }
                 } label: {
                     Image(systemName: "ellipsis.circle")
                 }
-                .accessibilityLabel("Opciones")
+                .accessibilityLabel("Options")
             }
         }
-        // Save settings whenever they change.
         .onChange(of: viewModel.settings) { _, _ in
             viewModel.saveSettings()
         }
-        // Settings sheet.
         .sheet(isPresented: $viewModel.showSettingsSheet) {
             GameSettingsView(
                 settings: $viewModel.settings,
@@ -83,7 +78,6 @@ struct GameView: View {
             )
             .presentationDetents([.medium, .large])
         }
-        // Question sheet – passes the configured timer duration.
         .sheet(isPresented: $viewModel.showQuestionSheet) {
             if let category = viewModel.currentCategory,
                let question = viewModel.currentQuestion {
@@ -97,21 +91,21 @@ struct GameView: View {
                 .presentationDetents([.large])
             }
         }
-        .alert("No quedan preguntas", isPresented: $viewModel.showEmptyCategoryAlert) {
-            Button("Reiniciar categoría") { viewModel.resetEmptyCategory() }
-            Button("Cancelar", role: .cancel) { }
+        .alert("No questions left", isPresented: $viewModel.showEmptyCategoryAlert) {
+            Button("Reset category") { viewModel.resetEmptyCategory() }
+            Button("Cancel", role: .cancel) { }
         } message: {
-            Text("Has usado todas las preguntas de esta categoría con la dificultad seleccionada.")
+            Text("You've used all questions in this category with the selected difficulty.")
         }
-        .alert("Sin preguntas", isPresented: $viewModel.showNoCategoryQuestionsAlert) {
-            Button("Aceptar", role: .cancel) { }
+        .alert("No questions", isPresented: $viewModel.showNoCategoryQuestionsAlert) {
+            Button("Accept", role: .cancel) { }
         } message: {
-            Text("Esta categoría no tiene preguntas todavía.")
+            Text("This category has no questions yet.")
         }
-        .alert("Sin preguntas de esta dificultad", isPresented: $viewModel.showDifficultyEmptyAlert) {
-            Button("Aceptar", role: .cancel) { }
+        .alert("No questions with this difficulty", isPresented: $viewModel.showDifficultyEmptyAlert) {
+            Button("Accept", role: .cancel) { }
         } message: {
-            Text("No hay preguntas de esta dificultad en la categoría seleccionada. Prueba con otra dificultad.")
+            Text("There are no questions with this difficulty in the selected category. Try another difficulty.")
         }
     }
 }

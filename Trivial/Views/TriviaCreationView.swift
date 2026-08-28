@@ -3,7 +3,7 @@
 //  Trivial
 //
 //  Multi-step sheet for creating a new user-defined trivia pack.
-//  Step 1: choose between "Basado en el clásico" or "Personalizado desde cero".
+//  Step 1: choose between "Based on the classic" or "Custom from scratch".
 //  Step 2a (classic-based): enter the trivia name only. Categories are fixed.
 //  Step 2b (fully custom):  enter the trivia name and six category names.
 //
@@ -16,17 +16,13 @@ struct TriviaCreationView: View {
 
     @Environment(\.dismiss) private var dismiss
 
-    // Navigation state inside the sheet.
     private enum CreationRoute: Hashable {
         case classicBasedName
         case fullyCustom
     }
     @State private var navPath: [CreationRoute] = []
 
-    // Fields for the classic-based name form.
     @State private var classicPackName = ""
-
-    // Fields for the fully-custom form (preserves existing flow and validation).
     @State private var packName = ""
     @State private var categoryNames: [String] = Array(repeating: "", count: 6)
 
@@ -60,34 +56,34 @@ struct TriviaCreationView: View {
         List {
             Section {
                 typeOptionButton(
-                    title:    "Basado en el clásico",
-                    subtitle: "Combina las preguntas clásicas con las tuyas",
+                    title:    "Based on the classic",
+                    subtitle: "Combines classic questions with yours",
                     iconName: "crown.fill"
                 ) {
                     navPath.append(.classicBasedName)
                 }
 
                 typeOptionButton(
-                    title:    "Personalizado desde cero",
-                    subtitle: "Crea tus propias categorías y preguntas",
+                    title:    "Custom from scratch",
+                    subtitle: "Create your own categories and questions",
                     iconName: "pencil.and.list.clipboard"
                 ) {
                     navPath.append(.fullyCustom)
                 }
             }
         }
-        .navigationTitle("Nuevo trivial")
+        .navigationTitle("New trivia")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .cancellationAction) {
-                Button("Cancelar") { dismiss() }
+                Button("Cancel") { dismiss() }
             }
         }
     }
 
     private func typeOptionButton(
-        title: String,
-        subtitle: String,
+        title: LocalizedStringKey,
+        subtitle: LocalizedStringKey,
         iconName: String,
         action: @escaping () -> Void
     ) -> some View {
@@ -121,8 +117,8 @@ struct TriviaCreationView: View {
 
     private var classicNameForm: some View {
         Form {
-            Section("Nombre del trivial") {
-                TextField("Mi trivial", text: $classicPackName)
+            Section("Trivia name") {
+                TextField("My trivia", text: $classicPackName)
                     .focused($focusedField, equals: .classicName)
                     .submitLabel(.done)
                     .onSubmit { focusedField = nil }
@@ -134,21 +130,21 @@ struct TriviaCreationView: View {
                         Image(systemName: cat.iconName)
                             .foregroundStyle(cat.color)
                             .frame(width: 24)
-                        Text(cat.displayName)
+                        Text(cat.localizedName)
                             .foregroundStyle(.primary)
                     }
                 }
             } header: {
-                Text("Categorías")
+                Text("Categories")
             } footer: {
-                Text("Las categorías del trivial clásico no se pueden personalizar.")
+                Text("Classic trivia categories cannot be customized.")
             }
         }
-        .navigationTitle("Basado en el clásico")
+        .navigationTitle("Based on the classic")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .confirmationAction) {
-                Button("Crear") { createClassicBased() }
+                Button("Create") { createClassicBased() }
                     .disabled(classicPackName.trimmingCharacters(in: .whitespaces).isEmpty)
             }
         }
@@ -159,12 +155,12 @@ struct TriviaCreationView: View {
     private var fullyCustomForm: some View {
         Form {
             Section {
-                TextField("Mi trivial", text: $packName)
+                TextField("My trivia", text: $packName)
                     .focused($focusedField, equals: .packName)
                     .submitLabel(.next)
                     .onSubmit { focusedField = .category(0) }
             } header: {
-                Text("Nombre del trivial")
+                Text("Trivia name")
             }
 
             Section {
@@ -173,7 +169,7 @@ struct TriviaCreationView: View {
                         Image(systemName: TriviaPack.customSlotIcons[idx])
                             .foregroundStyle(TriviaPack.customSlotColors[idx])
                             .frame(width: 24)
-                        TextField("Categoría \(idx + 1)", text: $categoryNames[idx])
+                        TextField("Category \(idx + 1)", text: $categoryNames[idx])
                             .focused($focusedField, equals: .category(idx))
                             .submitLabel(idx < 5 ? .next : .done)
                             .onSubmit {
@@ -186,14 +182,14 @@ struct TriviaCreationView: View {
                     }
                 }
             } header: {
-                Text("Categorías")
+                Text("Categories")
             }
         }
-        .navigationTitle("Personalizado desde cero")
+        .navigationTitle("Custom from scratch")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .confirmationAction) {
-                Button("Crear") { createFullyCustom() }
+                Button("Create") { createFullyCustom() }
                     .disabled(!isFullyCustomValid)
             }
         }
